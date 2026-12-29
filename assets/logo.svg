@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72" width="256" height="256" role="img" aria-label="Grundnorm Daily">
+  <rect x="18" y="18" width="72" height="72" fill="#FAF9F6"/>
+  <!-- Crisp editorial hairline frame -->
+  <path d="M26,26h56v56h-56z" fill="none" stroke="#141413" stroke-width="2.0"/>
+  <!-- Serif G -->
+  <path d="M51.5,43.2c-0.7,-2.9 -3.3,-4.9 -7.2,-4.9c-5.4,0 -8.7,4.2 -8.7,11.1c0,7.2 3.4,11.2 8.7,11.2c2.5,0 4.6,-0.7 5.6,-1.6v-6.4h-4.7v-2.1h9.6v2.1h-1.8v7.6c-2.2,1.6 -5.5,2.6 -9.0,2.6c-7.4,0 -12.6,-5.1 -12.6,-13.3c0,-8.1 5.3,-13.4 12.8,-13.4c3.4,0 6.0,1.0 7.5,2.2l0.5,-1.9h1.9v7.0h-2.6z" fill="#141413"/>
+  <!-- Serif D -->
+  <path d="M57.0,36.6h10.0c7.6,0 12.2,4.7 12.2,12.8c0,8.2 -4.7,12.9 -12.3,12.9h-9.9v-2.1h2.5v-21.5h-2.5v-2.1zM63.1,38.8v21.3h3.6c5.4,0 8.5,-3.6 8.5,-10.7c0,-7.0 -3.1,-10.6 -8.5,-10.6h-3.6z" fill="#141413"/>
+  <!-- Crisp Editorial Slate Navy horizontal rule beneath GD -->
+  <path d="M32,69.5h44v3.8h-44z" fill="#1E3A5F"/>
+</svg>
