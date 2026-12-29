@@ -1,566 +1,556 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#FAF9F6" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#09090B" media="(prefers-color-scheme: dark)">
-  <meta name="description" content="Grundnorm Daily is a calm, local-first multilingual RSS reader, podcast hub, and vocabulary desk for Android covering Law, Politics, Medicine, Natural Sciences, and Tech & Engineering.">
-  <title>Grundnorm Daily — Calm Multilingual Reader, Podcast Hub &amp; Vocabulary Desk</title>
+  <meta name="description" content="Grundnorm Daily is an independent, local-first Android RSS reader, podcast player, and multilingual vocabulary study desk covering Law, Politics, Medicine, Natural Sciences, and Tech & Engineering.">
+  <title>Grundnorm Daily — Calm Multilingual Reader, Podcast Hub &amp; Study Desk</title>
+  <script>(function(){try{var t=localStorage.getItem('gd_theme');if(t==='light'||t==='dark'){document.documentElement.setAttribute('data-theme',t);}var m=location.search.match(/[?&]lang=(en|lt|ru)\b/i);var l=m?m[1].toLowerCase():localStorage.getItem('gd_lang');if(!l){var n=(navigator.language||'en').toLowerCase().slice(0,2);if(n==='lt'||n==='ru')l=n;}if(l==='en'||l==='lt'||l==='ru'){document.documentElement.setAttribute('data-lang',l);document.documentElement.setAttribute('lang',l);}}catch(_){}})();</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      color-scheme: light dark;
-      --bg: #FAF9F6;
-      --surface: #F3F1EC;
-      --fg: #18181B;
-      --muted: #52525B;
-      --border: #E2DFD7;
-      --accent: #1E3A5F;
-      --accent-hover: #142945;
-      --accent-tint: rgba(30, 58, 95, 0.07);
-      --serif: "Newsreader", Georgia, "Times New Roman", serif;
-      --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      --measure: 680px;
-    }
-
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #09090B;
-        --surface: #121216;
-        --fg: #F4F4F5;
-        --muted: #A1A1AA;
-        --border: #27272A;
-        --accent: #7DA3D1;
-        --accent-hover: #A4C1E3;
-        --accent-tint: rgba(125, 163, 209, 0.11);
-      }
-    }
-
-    *, *::before, *::after {
-      box-sizing: border-box;
-    }
-
-    html {
-      -webkit-text-size-adjust: 100%;
-    }
-
-    body {
-      margin: 0;
-      background-color: var(--bg);
-      color: var(--fg);
-      font-family: var(--sans);
-      font-size: 16px;
-      line-height: 1.7;
-      text-rendering: optimizeLegibility;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    .container {
-      max-width: var(--measure);
-      margin: 0 auto;
-      padding: 0 1.5rem;
-    }
-
-    a {
-      color: var(--accent);
-      text-decoration: underline;
-      text-decoration-thickness: 1px;
-      text-underline-offset: 0.2em;
-      transition: color 0.15s ease, opacity 0.15s ease;
-    }
-
-    a:hover {
-      color: var(--accent-hover);
-    }
-
-    a:focus-visible {
-      outline: 2px solid var(--accent);
-      outline-offset: 3px;
-      border-radius: 2px;
-    }
-
-    /* Header & Navigation */
-    .site-header {
-      border-bottom: 1px solid var(--border);
-    }
-
-    .header-inner {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: baseline;
-      justify-content: space-between;
-      gap: 0.75rem 1.5rem;
-      padding: 1.35rem 0;
-    }
-
-    .brand {
-      font-family: var(--serif);
-      font-size: 1.25rem;
-      font-weight: 600;
-      letter-spacing: -0.01em;
-      color: var(--fg);
-      text-decoration: none;
-    }
-
-    .brand:hover {
-      color: var(--accent);
-    }
-
-    .site-nav {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 0.35rem 0.65rem;
-      font-size: 0.9rem;
-      font-weight: 500;
-    }
-
-    .site-nav a {
-      color: var(--muted);
-      text-decoration: none;
-      padding-bottom: 0.1rem;
-      border-bottom: 1px solid transparent;
-    }
-
-    .site-nav a:hover {
-      color: var(--fg);
-    }
-
-    .site-nav a[aria-current="page"] {
-      color: var(--accent);
-      border-bottom-color: var(--accent);
-    }
-
-    .nav-sep {
-      color: var(--border);
-      user-select: none;
-    }
-
-    /* Hero */
-    main {
-      padding: 3.25rem 0 4rem;
-    }
-
-    .eyebrow {
-      font-size: 0.78rem;
-      font-weight: 600;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin: 0 0 0.85rem;
-    }
-
-    h1 {
-      font-family: var(--serif);
-      font-size: clamp(2.1rem, 5vw, 2.75rem);
-      font-weight: 500;
-      line-height: 1.15;
-      letter-spacing: -0.02em;
-      margin: 0 0 1.1rem;
-      color: var(--fg);
-    }
-
-    .lead {
-      font-family: var(--serif);
-      font-size: 1.22rem;
-      line-height: 1.6;
-      color: var(--muted);
-      margin: 0 0 2rem;
-    }
-
-    .stat-bar {
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 1rem;
-      padding: 1.25rem 0;
-      border-top: 1px solid var(--border);
-      border-bottom: 1px solid var(--border);
-      margin-bottom: 2.75rem;
-    }
-
-    .stat-item {
-      display: flex;
-      flex-direction: column;
-      gap: 0.15rem;
-    }
-
-    .stat-value {
-      font-family: var(--serif);
-      font-size: 1.35rem;
-      font-weight: 600;
-      line-height: 1.2;
-      color: var(--fg);
-    }
-
-    .stat-label {
-      font-size: 0.8rem;
-      color: var(--muted);
-    }
-
-    /* Sections */
-    section {
-      padding: 2.25rem 0;
-      border-top: 1px solid var(--border);
-    }
-
-    section:first-of-type {
-      border-top: none;
-      padding-top: 0;
-    }
-
-    h2 {
-      font-family: var(--serif);
-      font-size: 1.5rem;
-      font-weight: 500;
-      letter-spacing: -0.015em;
-      line-height: 1.3;
-      margin: 0 0 1rem;
-      color: var(--fg);
-    }
-
-    h3 {
-      font-family: var(--serif);
-      font-size: 1.15rem;
-      font-weight: 500;
-      line-height: 1.35;
-      margin: 0 0 0.35rem;
-      color: var(--fg);
-    }
-
-    p {
-      margin: 0 0 1rem;
-      color: var(--fg);
-    }
-
-    p:last-child {
-      margin-bottom: 0;
-    }
-
-    .muted {
-      color: var(--muted);
-    }
-
-    /* Editorial list */
-    .feature-list {
-      list-style: none;
-      margin: 1.25rem 0 0;
-      padding: 0;
-    }
-
-    .feature-list li {
-      padding: 1.1rem 0;
-      border-top: 1px solid var(--border);
-    }
-
-    .feature-list li:first-child {
-      border-top: none;
-      padding-top: 0.25rem;
-    }
-
-    .feature-list p {
-      font-size: 0.95rem;
-      color: var(--muted);
-      margin: 0;
-    }
-
-    /* Disciplines list */
-    .tracks-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 1rem 1.75rem;
-      margin-top: 1.25rem;
-    }
-
-    .track-card {
-      padding-top: 0.85rem;
-      border-top: 1px solid var(--border);
-    }
-
-    .track-card h3 {
-      font-size: 1.08rem;
-      margin-bottom: 0.25rem;
-    }
-
-    .track-card p {
-      font-size: 0.9rem;
-      line-height: 1.55;
-      color: var(--muted);
-    }
-
-    /* Callout */
-    .callout {
-      background-color: var(--surface);
-      border: 1px solid var(--border);
-      border-left: 3px solid var(--accent);
-      padding: 1.25rem 1.4rem;
-      border-radius: 2px;
-      margin-top: 1.25rem;
-    }
-
-    .callout-title {
-      font-size: 0.82rem;
-      font-weight: 600;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin: 0 0 0.45rem;
-    }
-
-    .callout p {
-      font-size: 0.95rem;
-      color: var(--fg);
-    }
-
-    /* Resource rows */
-    .resource-list {
-      list-style: none;
-      margin: 1rem 0 0;
-      padding: 0;
-      border-top: 1px solid var(--border);
-    }
-
-    .resource-list li {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: baseline;
-      gap: 0.25rem 1rem;
-      padding: 0.85rem 0;
-      border-bottom: 1px solid var(--border);
-      font-size: 0.95rem;
-    }
-
-    .resource-label {
-      font-weight: 500;
-    }
-
-    .resource-meta {
-      font-size: 0.85rem;
-      color: var(--muted);
-    }
-
-    .mono {
-      font-family: var(--mono);
-      font-size: 0.88em;
-    }
-
-    /* Footer */
-    .site-footer {
-      border-top: 1px solid var(--border);
-      padding: 2rem 0 3rem;
-      font-size: 0.85rem;
-      color: var(--muted);
-    }
-
-    .footer-inner {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: baseline;
-      gap: 0.75rem 1.5rem;
-    }
-
-    .footer-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.5rem 1.15rem;
-    }
-
-    .footer-links a {
-      color: var(--muted);
-      text-decoration: none;
-    }
-
-    .footer-links a:hover {
-      color: var(--fg);
-      text-decoration: underline;
-    }
-
-    @media (max-width: 560px) {
-      .stat-bar {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-
-      .tracks-grid {
-        grid-template-columns: 1fr;
-      }
-
-      main {
-        padding: 2.25rem 0 3rem;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="./assets/site.css">
 </head>
-<body>
+<body data-page="home">
+  <a class="skip-link" href="#main-content" data-i18n="skipToContent">Skip to content</a>
+
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="index.html">Grundnorm Daily</a>
+      <a class="brand" href="./index.html">
+        <span class="brand-monogram" aria-hidden="true">GD</span>
+        <span class="brand-name">Grundnorm Daily</span>
+      </a>
+
       <nav class="site-nav" aria-label="Primary navigation">
-        <a href="index.html" aria-current="page">Home</a>
+        <a href="./index.html" aria-current="page" data-i18n="navHome">Home</a>
         <span class="nav-sep" aria-hidden="true">&middot;</span>
-        <a href="privacy.html">Privacy</a>
+        <a href="./privacy.html" data-i18n="navPrivacy">Privacy</a>
         <span class="nav-sep" aria-hidden="true">&middot;</span>
-        <a href="terms.html">Terms</a>
+        <a href="./terms.html" data-i18n="navTerms">Terms</a>
         <span class="nav-sep" aria-hidden="true">&middot;</span>
-        <a href="catalog.json">Catalog</a>
+        <a href="./catalog.json" data-i18n="navCatalog">Catalog</a>
       </nav>
+
+      <div class="header-controls">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-set-lang="lt" aria-pressed="false">LT</button>
+          <button type="button" class="lang-btn" data-set-lang="ru" aria-pressed="false">RU</button>
+        </div>
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
     </div>
   </header>
 
-  <main>
-    <div class="container">
-      <p class="eyebrow">Android Reader &amp; Public Feed Catalog</p>
-      <h1>Calm multilingual reading, listening, and study.</h1>
-      <p class="lead">
-        <strong>Grundnorm Daily</strong> is an independent RSS reader, podcast hub, and
-        vocabulary desk for Android&mdash;built for thoughtful daily engagement across
-        European and international publications without algorithms, ads, or accounts.
-      </p>
-
-      <div class="stat-bar" aria-label="Catalog overview">
-        <div class="stat-item">
-          <span class="stat-value">222</span>
-          <span class="stat-label">Verified feeds</span>
-        </div>
-        <div class="stat-item">
-          <span class="stat-value">5</span>
-          <span class="stat-label">Disciplines</span>
-        </div>
-        <div class="stat-item">
-          <span class="stat-value">4</span>
-          <span class="stat-label">Languages</span>
-        </div>
-        <div class="stat-item">
-          <span class="stat-value">0</span>
-          <span class="stat-label">Trackers or ads</span>
-        </div>
-      </div>
-
-      <section aria-labelledby="pillars-heading">
-        <h2 id="pillars-heading">Designed for Depth, Not Distraction</h2>
-        <ul class="feature-list">
-          <li>
-            <h3>Multilingual RSS &amp; Atom Reader</h3>
-            <p>
-              Follow curated official feeds across <strong>English, Lithuanian, German, and
-              Russian</strong> (strictly independent and exile journalism; state-controlled and
-              EU-sanctioned outlets are excluded). Filter by region and discipline, or add your
-              own custom feeds.
-            </p>
-          </li>
-          <li>
-            <h3>Integrated Podcast Hub</h3>
-            <p>
-              Stream or download 69 curated news, legal, policy, medical, and scientific
-              podcasts alongside written reporting&mdash;with local playback progress and
-              chapter-friendly listening.
-            </p>
-          </li>
-          <li>
-            <h3>Personal Vocabulary Desk</h3>
-            <p>
-              Read in a second or third language without losing flow. Look up unfamiliar terms
-              via Wiktionary and the Free Dictionary API, save underlines and context sentences,
-              and review your own flashcards offline.
-            </p>
-          </li>
-        </ul>
-      </section>
-
-      <section aria-labelledby="disciplines-heading">
-        <h2 id="disciplines-heading">Five Editorial Disciplines</h2>
-        <p class="muted">
-          Every publication and podcast in the public catalog is organized by region&mdash;spanning
-          Europe &amp; EU, Lithuania &amp; Baltics, DACH, UK &amp; Ireland, North America,
-          Australia &amp; New Zealand, and independent Russian/Belarusian exile media&mdash;across
-          five tracks:
-        </p>
-        <div class="tracks-grid">
-          <div class="track-card">
-            <h3>Law</h3>
-            <p>Constitutional, European, international, and national legal scholarship and reporting.</p>
-          </div>
-          <div class="track-card">
-            <h3>Politics &amp; Global Affairs</h3>
-            <p>European affairs, foreign policy, public broadcasting, and independent analysis.</p>
-          </div>
-          <div class="track-card">
-            <h3>Medicine</h3>
-            <p>Clinical medicine, public health, epidemiology, and peer-reviewed medical journals.</p>
-          </div>
-          <div class="track-card">
-            <h3>Natural Sciences</h3>
-            <p>Physics, biology, earth sciences, and research coverage from leading institutions.</p>
-          </div>
-          <div class="track-card">
-            <h3>Tech &amp; Engineering</h3>
-            <p>Software engineering, systems architecture, digital policy, and technical journalism.</p>
-          </div>
-        </div>
-      </section>
-
-      <section aria-labelledby="privacy-heading">
-        <h2 id="privacy-heading">Local-First Privacy</h2>
-        <p>
-          Grundnorm Daily runs without a central user backend. Your reading history, bookmarks,
-          underlines, flashcards, and podcast playback state remain strictly on your device, with
-          optional JSON and CSV export whenever you want a backup.
-        </p>
-        <div class="callout">
-          <p class="callout-title">Publisher Respect</p>
-          <p>
-            All entries reference official publisher feeds checked daily for availability and
-            valid RSS/Atom XML. Paywalled publications are clearly labeled, never bypassed, and
-            open directly on the publisher&rsquo;s website in Chrome Custom Tabs.
+  <main id="main-content">
+    <!-- ENGLISH -->
+    <div class="lang-pane" data-lang="en">
+      <div class="container">
+        <section class="section-first" aria-labelledby="en-hero-title">
+          <p class="eyebrow">Independent Android Reader &middot; Lithuania, EU</p>
+          <h1 id="en-hero-title">Calm multilingual reading, listening, and study.</h1>
+          <p class="lead">
+            <strong>Grundnorm Daily</strong> is an independent, local-first Android news reader,
+            podcast player, and multilingual vocabulary study desk&mdash;built for thoughtful daily
+            briefings without algorithms, tracking, ads, or user accounts.
           </p>
-        </div>
-      </section>
+          <div class="hero-actions">
+            <a class="btn-primary" href="./catalog.json">Inspect Live Catalog JSON</a>
+            <a class="btn-secondary" href="./privacy.html">Privacy Policy</a>
+            <a class="btn-secondary" href="./terms.html">Terms of Service</a>
+          </div>
 
-      <section aria-labelledby="resources-heading">
-        <h2 id="resources-heading">Documentation, Catalog &amp; Support</h2>
-        <ul class="resource-list">
-          <li>
-            <span class="resource-label"><a href="catalog.json">Public Source Catalog</a></span>
-            <span class="resource-meta"><span class="mono">catalog.json</span> &middot; 153 publications, 69 podcasts</span>
-          </li>
-          <li>
-            <span class="resource-label"><a href="privacy.html">Privacy Policy</a></span>
-            <span class="resource-meta">GDPR &amp; Google Play Data Safety disclosures</span>
-          </li>
-          <li>
-            <span class="resource-label"><a href="terms.html">Terms of Service</a></span>
-            <span class="resource-meta">Publisher rights, CC-BY-SA 4.0, subscriptions</span>
-          </li>
-          <li>
-            <span class="resource-label"><a href="https://github.com/vilniusdroid/grundnorm-catalog">GitHub Repository</a></span>
-            <span class="resource-meta">Source catalog &amp; daily automated feed health checks</span>
-          </li>
-          <li>
-            <span class="resource-label"><a href="mailto:grundnorm.daily@gmail.com">Support &amp; Inquiries</a></span>
-            <span class="resource-meta"><span class="mono">grundnorm.daily@gmail.com</span></span>
-          </li>
-        </ul>
-      </section>
+          <div class="stat-bar" aria-label="Live catalog statistics">
+            <div class="stat-item">
+              <span class="stat-value" data-live="articles">&mdash;</span>
+              <span class="stat-label">Publications</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value" data-live="podcasts">&mdash;</span>
+              <span class="stat-label">Podcasts</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value" data-live="disciplines">&mdash;</span>
+              <span class="stat-label">Disciplines</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value" data-live="languages">&mdash;</span>
+              <span class="stat-label">Languages</span>
+            </div>
+          </div>
+
+          <div class="verified-line">
+            <span class="live-badge">
+              <span class="live-dot" aria-hidden="true"></span>
+              <span>Live from <span class="mono">catalog.json</span> (<span data-live="total">&mdash;</span> verified sources)</span>
+            </span>
+            <span>Last verified: <strong data-live="updatedAt">&mdash;</strong></span>
+          </div>
+
+          <details class="breakdown-details" open>
+            <summary>
+              <span>Live Breakdown by Discipline</span>
+              <span class="breakdown-chevron" aria-hidden="true">&#9662;</span>
+            </summary>
+            <div class="breakdown-body">
+              <ul class="track-rows" data-live-breakdown>
+                <li class="track-row muted">Loading live counts from catalog.json&hellip;</li>
+              </ul>
+            </div>
+          </details>
+        </section>
+
+        <section class="section" aria-labelledby="en-features-title">
+          <h2 id="en-features-title">Built for Focused Reading &amp; Language Mastery</h2>
+          <div class="feature-grid">
+            <div class="feature-card">
+              <p class="feature-kicker">01 &middot; Editorial Curation</p>
+              <h3>Curated Official Feeds</h3>
+              <p>
+                Every source references an official publisher RSS or Atom feed across English,
+                Lithuanian, German, and Russian (independent, Baltic/European, and non-state
+                science/tech sources only; all state-controlled and EU-sanctioned outlets are
+                excluded). Health-checked automatically every day.
+              </p>
+            </div>
+            <div class="feature-card">
+              <p class="feature-kicker">02 &middot; Reading &amp; Study</p>
+              <h3>Clean Reader &amp; Browser Lookup</h3>
+              <p>
+                Read full-text feeds in a calm typographic layout, tap any term for instant
+                Wiktionary and Free Dictionary definitions, save underlines and flashcards locally,
+                and open paywalled articles directly on the publisher&rsquo;s site in Chrome Custom
+                Tabs.
+              </p>
+            </div>
+            <div class="feature-card">
+              <p class="feature-kicker">03 &middot; Audio Briefings</p>
+              <h3>Integrated Podcasts</h3>
+              <p>
+                Stream or download curated daily news, legal, medical, scientific, and engineering
+                podcasts directly alongside written journalism, with local playback progress and
+                offline listening.
+              </p>
+            </div>
+            <div class="feature-card">
+              <p class="feature-kicker">04 &middot; Architecture</p>
+              <h3>Local-First Privacy</h3>
+              <p>
+                No accounts, no ads, no analytics SDKs, and no developer server. Your reading
+                history, bookmarks, highlights, flashcards, and podcast progress remain strictly on
+                your device, with one-tap local JSON/CSV export.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" aria-labelledby="en-pricing-title">
+          <h2 id="en-pricing-title">Transparent Pricing</h2>
+          <p class="muted">
+            Sustained purely by readers&mdash;never by advertisers or data brokers. All plans are
+            billed securely via Google Play.
+          </p>
+          <div class="pricing-grid">
+            <div class="price-card">
+              <span class="price-plan">Monthly</span>
+              <span class="price-amount">&euro;1.99 <span class="price-unit">/ month</span></span>
+              <p class="price-note">Starts with a <strong>7-day free trial</strong>. Cancel anytime in Google Play.</p>
+            </div>
+            <div class="price-card featured">
+              <span class="price-plan">Annual</span>
+              <span class="price-amount">&euro;14.99 <span class="price-unit">/ year</span></span>
+              <p class="price-note">Starts with a <strong>7-day free trial</strong>. Best value for ongoing study.</p>
+            </div>
+            <div class="price-card">
+              <span class="price-plan">Lifetime Unlock</span>
+              <span class="price-amount">&euro;29.99 <span class="price-unit">one-time</span></span>
+              <p class="price-note">Single non-renewing purchase for permanent access with no recurring bills.</p>
+            </div>
+          </div>
+          <p class="pricing-footnote">
+            Prices include applicable EU VAT as shown in Google Play at checkout. See full trial,
+            auto-renewal, and EU 14-day withdrawal terms in our
+            <a href="./terms.html">Terms of Service</a>.
+          </p>
+        </section>
+
+        <section class="section" aria-labelledby="en-contact-title">
+          <h2 id="en-contact-title">Contact, Support &amp; Public Catalog</h2>
+          <div class="contact-card">
+            <p>
+              Questions, publisher feed updates, billing support, or GDPR requests? Reach the
+              developer directly:
+            </p>
+            <ul class="contact-list">
+              <li>
+                <span class="contact-key">Email</span>
+                <span class="contact-val"><a href="mailto:grundnorm.daily@gmail.com">grundnorm.daily@gmail.com</a></span>
+              </li>
+              <li>
+                <span class="contact-key">Phone</span>
+                <span class="contact-val"><a href="tel:+37066388185">+370 663 88185</a></span>
+              </li>
+              <li>
+                <span class="contact-key">Public Catalog JSON</span>
+                <span class="contact-val"><a href="./catalog.json" class="mono">catalog.json</a></span>
+              </li>
+              <li>
+                <span class="contact-key">Source &amp; Daily Health Checks</span>
+                <span class="contact-val"><a href="https://github.com/vilniusdroid/grundnorm-catalog" rel="noopener noreferrer">github.com/vilniusdroid/grundnorm-catalog</a></span>
+              </li>
+            </ul>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <!-- LITHUANIAN -->
+    <div class="lang-pane" data-lang="lt">
+      <div class="container">
+        <section class="section-first" aria-labelledby="lt-hero-title">
+          <p class="eyebrow">Nepriklausoma „Android“ skaityklė &middot; Lietuva, ES</p>
+          <h1 id="lt-hero-title">Ramus daugiakalbis skaitymas, klausymasis ir mokymasis.</h1>
+          <p class="lead">
+            <strong>„Grundnorm Daily“</strong> &ndash; nepriklausoma, lokaliai jūsų įrenginyje
+            veikianti „Android“ naujienų skaityklė, tinklalaidžių grotuvas ir daugiakalbio žodyno
+            darbo stalas. Be algoritmų, be sekimo, be reklamų ir be privalomų paskyrų.
+          </p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="./catalog.json">Peržiūrėti katalogą (JSON)</a>
+            <a class="btn-secondary" href="./privacy.html">Privatumo politika</a>
+            <a class="btn-secondary" href="./terms.html">Naudojimosi sąlygos</a>
+          </div>
+
+          <div class="stat-bar" aria-label="Aktualūs katalogo rodikliai">
+            <div class="stat-item">
+              <span class="stat-value" data-live="articles">&mdash;</span>
+              <span class="stat-label">Leidinių</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value" data-live="podcasts">&mdash;</span>
+              <span class="stat-label">Tinklalaidžių</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value" data-live="disciplines">&mdash;</span>
+              <span class="stat-label">Sritis</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value" data-live="languages">&mdash;</span>
+              <span class="stat-label">Kalbos</span>
+            </div>
+          </div>
+
+          <div class="verified-line">
+            <span class="live-badge">
+              <span class="live-dot" aria-hidden="true"></span>
+              <span>Gyvi duomenys iš <span class="mono">catalog.json</span> (<span data-live="total">&mdash;</span> patikrintų šaltinių)</span>
+            </span>
+            <span>Paskutinį kartą tikrinta: <strong data-live="updatedAt">&mdash;</strong></span>
+          </div>
+
+          <details class="breakdown-details" open>
+            <summary>
+              <span>Aktualus pasiskirstymas pagal sritis</span>
+              <span class="breakdown-chevron" aria-hidden="true">&#9662;</span>
+            </summary>
+            <div class="breakdown-body">
+              <ul class="track-rows" data-live-breakdown>
+                <li class="track-row muted">Įkeliami duomenys iš catalog.json&hellip;</li>
+              </ul>
+            </div>
+          </details>
+        </section>
+
+        <section class="section" aria-labelledby="lt-features-title">
+          <h2 id="lt-features-title">Sukurta giliam skaitymui ir kalbų lavinimui</h2>
+          <div class="feature-grid">
+            <div class="feature-card">
+              <p class="feature-kicker">01 &middot; Redakcinė atranka</p>
+              <h3>Atrinkti oficialūs srautai</h3>
+              <p>
+                Visi šaltiniai remiasi oficialiais leidėjų RSS arba Atom srautais anglų, lietuvių,
+                vokiečių ir rusų kalbomis (tik nepriklausoma, Baltijos/Europos ir nevalstybinė
+                mokslo bei IT spauda; visi valstybiniai ir ES sankcionuoti šaltiniai griežtai
+                neįtraukiami). Automatiškai tikrinama kasdien.
+              </p>
+            </div>
+            <div class="feature-card">
+              <p class="feature-kicker">02 &middot; Skaitymas ir žodynas</p>
+              <h3>Švari skaityklė ir momentinis žodynas</h3>
+              <p>
+                Skaitykite straipsnius ramioje tipografinėje aplinkoje, palietę žodį iškart
+                matykite „Wiktionary“ ir „Free Dictionary“ apibrėžtis, išsaugokite pabraukimus bei
+                korteles, o mokamus leidinius atidarykite tiesiogiai leidėjo svetainėje per
+                „Chrome Custom Tabs“.
+              </p>
+            </div>
+            <div class="feature-card">
+              <p class="feature-kicker">03 &middot; Garso apžvalgos</p>
+              <h3>Integruotos tinklalaidės</h3>
+              <p>
+                Klausykitės arba atsisiųskite atrinktas teisės, politikos, medicinos, gamtos mokslų
+                ir technologijų tinklalaides greta rašytinės spaudos &ndash; su lokaliu perklausos
+                progreso išsaugojimu.
+              </p>
+            </div>
+            <div class="feature-card">
+              <p class="feature-kicker">04 &middot; Architektūra</p>
+              <h3>Privatumas pirmiausia įrenginyje</h3>
+              <p>
+                Jokių paskyrų, jokių reklamų, jokios analitikos SDK ir jokio kūrėjo serverio. Jūsų
+                skaitymo istorija, žymės, pabraukimai, žodyno kortelės ir nustatymai lieka tik jūsų
+                įrenginyje su galimybe eksportuoti JSON/CSV formatu.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" aria-labelledby="lt-pricing-title">
+          <h2 id="lt-pricing-title">Skaidri kainodara</h2>
+          <p class="muted">
+            Programėlę išlaiko tik jos skaitytojai &ndash; ne reklamos tinklai ir ne duomenų
+            tarpininkai. Visi atsiskaitymai vykdomi saugiai per „Google Play“.
+          </p>
+          <div class="pricing-grid">
+            <div class="price-card">
+              <span class="price-plan">Mėnesinė</span>
+              <span class="price-amount">1,99 &euro; <span class="price-unit">/ mėn.</span></span>
+              <p class="price-note">Pradedama nuo <strong>7 dienų nemokamo bandymo</strong>. Atšaukite bet kada „Google Play“.</p>
+            </div>
+            <div class="price-card featured">
+              <span class="price-plan">Metinė</span>
+              <span class="price-amount">14,99 &euro; <span class="price-unit">/ metus</span></span>
+              <p class="price-note">Pradedama nuo <strong>7 dienų nemokamo bandymo</strong>. Geriausias pasirinkimas nuolatiniam skaitymui.</p>
+            </div>
+            <div class="price-card">
+              <span class="price-plan">Neribota prieiga</span>
+              <span class="price-amount">29,99 &euro; <span class="price-unit">vienkartinis</span></span>
+              <p class="price-note">Vienkartinis neatsinaujinantis mokėjimas visam laikui be pasikartojančių mokesčių.</p>
+            </div>
+          </div>
+          <p class="pricing-footnote">
+            Kainos nurodytos įskaitant taikomą ES PVM, kaip pateikiama „Google Play“ atsiskaitymo
+            lange. Išsami informacija apie bandomąjį laikotarpį, automatinį pratęsimą ir 14 dienų ES
+            atsisakymo teisę pateikta <a href="./terms.html">Naudojimosi sąlygose</a>.
+          </p>
+        </section>
+
+        <section class="section" aria-labelledby="lt-contact-title">
+          <h2 id="lt-contact-title">Kontaktai, pagalba ir viešas katalogas</h2>
+          <div class="contact-card">
+            <p>
+              Turite klausimų, norite atnaujinti leidėjo RSS srautą, kreiptis dėl mokėjimų ar BDAR
+              teisių? Susisiekite tiesiogiai su kūrėju:
+            </p>
+            <ul class="contact-list">
+              <li>
+                <span class="contact-key">El. paštas</span>
+                <span class="contact-val"><a href="mailto:grundnorm.daily@gmail.com">grundnorm.daily@gmail.com</a></span>
+              </li>
+              <li>
+                <span class="contact-key">Telefonas</span>
+                <span class="contact-val"><a href="tel:+37066388185">+370 663 88185</a></span>
+              </li>
+              <li>
+                <span class="contact-key">Viešas katalogas (JSON)</span>
+                <span class="contact-val"><a href="./catalog.json" class="mono">catalog.json</a></span>
+              </li>
+              <li>
+                <span class="contact-key">Šaltinių kodas ir kasdienė patikra</span>
+                <span class="contact-val"><a href="https://github.com/vilniusdroid/grundnorm-catalog" rel="noopener noreferrer">github.com/vilniusdroid/grundnorm-catalog</a></span>
+              </li>
+            </ul>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <!-- RUSSIAN -->
+    <div class="lang-pane" data-lang="ru">
+      <div class="container">
+        <section class="section-first" aria-labelledby="ru-hero-title">
+          <p class="eyebrow">Независимый ридер для Android &middot; Литва, ЕС</p>
+          <h1 id="ru-hero-title">Спокойное многоязычное чтение, подкасты и словарь.</h1>
+          <p class="lead">
+            <strong>Grundnorm Daily</strong> &mdash; независимый локальный RSS-ридер,
+            подкаст-плеер и многоязычный рабочий стол для изучения лексики на Android. Без
+            алгоритмов, рекламы, слежки и регистрации.
+          </p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="./catalog.json">Открыть каталог JSON</a>
+            <a class="btn-secondary" href="./privacy.html">Политика конфиденциальности</a>
+            <a class="btn-secondary" href="./terms.html">Условия использования</a>
+          </div>
+
+          <div class="stat-bar" aria-label="Актуальная статистика каталога">
+            <div class="stat-item">
+              <span class="stat-value" data-live="articles">&mdash;</span>
+              <span class="stat-label">Изданий</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value" data-live="podcasts">&mdash;</span>
+              <span class="stat-label">Подкастов</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value" data-live="disciplines">&mdash;</span>
+              <span class="stat-label">Дисциплин</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value" data-live="languages">&mdash;</span>
+              <span class="stat-label">Языка</span>
+            </div>
+          </div>
+
+          <div class="verified-line">
+            <span class="live-badge">
+              <span class="live-dot" aria-hidden="true"></span>
+              <span>В реальном времени из <span class="mono">catalog.json</span> (<span data-live="total">&mdash;</span> проверенных источников)</span>
+            </span>
+            <span>Проверено: <strong data-live="updatedAt">&mdash;</strong></span>
+          </div>
+
+          <details class="breakdown-details" open>
+            <summary>
+              <span>Разбивка каталога по дисциплинам</span>
+              <span class="breakdown-chevron" aria-hidden="true">&#9662;</span>
+            </summary>
+            <div class="breakdown-body">
+              <ul class="track-rows" data-live-breakdown>
+                <li class="track-row muted">Загрузка данных из catalog.json&hellip;</li>
+              </ul>
+            </div>
+          </details>
+        </section>
+
+        <section class="section" aria-labelledby="ru-features-title">
+          <h2 id="ru-features-title">Создано для вдумчивого чтения и языков</h2>
+          <div class="feature-grid">
+            <div class="feature-card">
+              <p class="feature-kicker">01 &middot; Редакционный отбор</p>
+              <h3>Проверенные официальные ленты</h3>
+              <p>
+                Каждый источник ссылается на официальный RSS/Atom-фид на английском, литовском,
+                немецком и русском языках (только независимые, балтийские/европейские и
+                негосударственные научные и IT-издания; государственные и подсанкционные источники
+                ЕС строго исключены). Доступность проверяется ежедневно.
+              </p>
+            </div>
+            <div class="feature-card">
+              <p class="feature-kicker">02 &middot; Чтение и лексика</p>
+              <h3>Чистый ридер и мгновенный словарь</h3>
+              <p>
+                Читайте материалы без визуального шума, нажимайте на незнакомые слова для поиска в
+                Wiktionary и Free Dictionary API, сохраняйте подчёркивания и карточки локально, а
+                статьи с пейволлом открывайте напрямую на сайте издателя через Chrome Custom Tabs.
+              </p>
+            </div>
+            <div class="feature-card">
+              <p class="feature-kicker">03 &middot; Аудиодайджесты</p>
+              <h3>Встроенные подкасты</h3>
+              <p>
+                Слушайте онлайн или загружайте отобранные подкасты по праву, политике, медицине,
+                естественным наукам и технологиям рядом с текстовыми изданиями &mdash; с локальным
+                сохранением прогресса.
+              </p>
+            </div>
+            <div class="feature-card">
+              <p class="feature-kicker">04 &middot; Архитектура</p>
+              <h3>Локальная приватность</h3>
+              <p>
+                Без аккаунтов, рекламы, аналитических SDK и серверной базы пользователей. История
+                чтения, закладки, выделения, словарь и прогресс подкастов хранятся исключительно на
+                вашем устройстве с возможностью экспорта в JSON/CSV.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" aria-labelledby="ru-pricing-title">
+          <h2 id="ru-pricing-title">Прозрачные тарифы</h2>
+          <p class="muted">
+            Проект поддерживается исключительно читателями &mdash; без рекламы и продажи данных.
+            Все платежи безопасно обрабатываются через Google Play.
+          </p>
+          <div class="pricing-grid">
+            <div class="price-card">
+              <span class="price-plan">Месячная</span>
+              <span class="price-amount">&euro;1,99 <span class="price-unit">/ мес.</span></span>
+              <p class="price-note">Включает <strong>7-дневный бесплатный период</strong>. Отмена в любой момент в Google Play.</p>
+            </div>
+            <div class="price-card featured">
+              <span class="price-plan">Годовая</span>
+              <span class="price-amount">&euro;14,99 <span class="price-unit">/ год</span></span>
+              <p class="price-note">Включает <strong>7-дневный бесплатный период</strong>. Оптимально для ежедневного чтения.</p>
+            </div>
+            <div class="price-card">
+              <span class="price-plan">Пожизненный доступ</span>
+              <span class="price-amount">&euro;29,99 <span class="price-unit">разово</span></span>
+              <p class="price-note">Единоразовая покупка без продлений и регулярных списаний.</p>
+            </div>
+          </div>
+          <p class="pricing-footnote">
+            Цены указаны с учётом применимого НДС ЕС, отображаемого в Google Play при оформлении.
+            Подробные правила пробного периода, автопродления и 14-дневного права отказа в ЕС
+            смотрите в <a href="./terms.html">Условиях использования</a>.
+          </p>
+        </section>
+
+        <section class="section" aria-labelledby="ru-contact-title">
+          <h2 id="ru-contact-title">Контакты, поддержка и открытый каталог</h2>
+          <div class="contact-card">
+            <p>
+              Вопросы по работе приложения, запросы издателей, помощь с оплатой или обращения по
+              GDPR &mdash; свяжитесь с разработчиком напрямую:
+            </p>
+            <ul class="contact-list">
+              <li>
+                <span class="contact-key">Эл. почта</span>
+                <span class="contact-val"><a href="mailto:grundnorm.daily@gmail.com">grundnorm.daily@gmail.com</a></span>
+              </li>
+              <li>
+                <span class="contact-key">Телефон</span>
+                <span class="contact-val"><a href="tel:+37066388185">+370 663 88185</a></span>
+              </li>
+              <li>
+                <span class="contact-key">Публичный каталог JSON</span>
+                <span class="contact-val"><a href="./catalog.json" class="mono">catalog.json</a></span>
+              </li>
+              <li>
+                <span class="contact-key">Репозиторий и ежедневная проверка</span>
+                <span class="contact-val"><a href="https://github.com/vilniusdroid/grundnorm-catalog" rel="noopener noreferrer">github.com/vilniusdroid/grundnorm-catalog</a></span>
+              </li>
+            </ul>
+          </div>
+        </section>
+      </div>
     </div>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>&copy; 2026 Grundnorm Daily</span>
+      <span data-i18n="footerCopy">&copy; 2026 Grundnorm Daily &middot; Lithuania, EU</span>
       <div class="footer-links">
-        <a href="index.html">Home</a>
-        <a href="privacy.html">Privacy</a>
-        <a href="terms.html">Terms</a>
-        <a href="catalog.json">Catalog</a>
-        <a href="https://github.com/vilniusdroid/grundnorm-catalog">GitHub</a>
-        <a href="mailto:grundnorm.daily@gmail.com">Contact</a>
+        <a href="./index.html" data-i18n="navHome">Home</a>
+        <a href="./privacy.html" data-i18n="navPrivacy">Privacy</a>
+        <a href="./terms.html" data-i18n="navTerms">Terms</a>
+        <a href="./catalog.json" data-i18n="navCatalog">Catalog</a>
+        <a href="https://github.com/vilniusdroid/grundnorm-catalog" rel="noopener noreferrer" data-i18n="footerGitHub">GitHub</a>
+        <a href="mailto:grundnorm.daily@gmail.com" data-i18n="footerContact">Contact</a>
       </div>
     </div>
   </footer>
+
+  <script src="./assets/site.js" defer></script>
 </body>
 </html>

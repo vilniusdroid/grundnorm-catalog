@@ -1,590 +1,713 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#FAF9F6" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#09090B" media="(prefers-color-scheme: dark)">
-  <meta name="description" content="Privacy Policy for Grundnorm Daily: local-first storage, no accounts, no ads, no analytics SDKs, direct publisher connections, and Google Play Billing disclosures.">
+  <meta name="description" content="GDPR and Google Play Data Safety compliant Privacy Policy for Grundnorm Daily: local-first Android Room & DataStore storage, zero accounts, zero ads, zero tracking, direct publisher connections.">
   <title>Privacy Policy — Grundnorm Daily</title>
+  <script>(function(){try{var t=localStorage.getItem('gd_theme');if(t==='light'||t==='dark'){document.documentElement.setAttribute('data-theme',t);}var m=location.search.match(/[?&]lang=(en|lt|ru)\b/i);var l=m?m[1].toLowerCase():localStorage.getItem('gd_lang');if(!l){var n=(navigator.language||'en').toLowerCase().slice(0,2);if(n==='lt'||n==='ru')l=n;}if(l==='en'||l==='lt'||l==='ru'){document.documentElement.setAttribute('data-lang',l);document.documentElement.setAttribute('lang',l);}}catch(_){}})();</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      color-scheme: light dark;
-      --bg: #FAF9F6;
-      --surface: #F3F1EC;
-      --fg: #18181B;
-      --muted: #52525B;
-      --border: #E2DFD7;
-      --accent: #1E3A5F;
-      --accent-hover: #142945;
-      --serif: "Newsreader", Georgia, "Times New Roman", serif;
-      --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      --measure: 680px;
-    }
-
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #09090B;
-        --surface: #121216;
-        --fg: #F4F4F5;
-        --muted: #A1A1AA;
-        --border: #27272A;
-        --accent: #7DA3D1;
-        --accent-hover: #A4C1E3;
-      }
-    }
-
-    *, *::before, *::after {
-      box-sizing: border-box;
-    }
-
-    html {
-      -webkit-text-size-adjust: 100%;
-    }
-
-    body {
-      margin: 0;
-      background-color: var(--bg);
-      color: var(--fg);
-      font-family: var(--sans);
-      font-size: 16px;
-      line-height: 1.72;
-      text-rendering: optimizeLegibility;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    .container {
-      max-width: var(--measure);
-      margin: 0 auto;
-      padding: 0 1.5rem;
-    }
-
-    a {
-      color: var(--accent);
-      text-decoration: underline;
-      text-decoration-thickness: 1px;
-      text-underline-offset: 0.2em;
-      transition: color 0.15s ease;
-    }
-
-    a:hover {
-      color: var(--accent-hover);
-    }
-
-    a:focus-visible {
-      outline: 2px solid var(--accent);
-      outline-offset: 3px;
-      border-radius: 2px;
-    }
-
-    /* Header & Navigation */
-    .site-header {
-      border-bottom: 1px solid var(--border);
-    }
-
-    .header-inner {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: baseline;
-      justify-content: space-between;
-      gap: 0.75rem 1.5rem;
-      padding: 1.35rem 0;
-    }
-
-    .brand {
-      font-family: var(--serif);
-      font-size: 1.25rem;
-      font-weight: 600;
-      letter-spacing: -0.01em;
-      color: var(--fg);
-      text-decoration: none;
-    }
-
-    .brand:hover {
-      color: var(--accent);
-    }
-
-    .site-nav {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 0.35rem 0.65rem;
-      font-size: 0.9rem;
-      font-weight: 500;
-    }
-
-    .site-nav a {
-      color: var(--muted);
-      text-decoration: none;
-      padding-bottom: 0.1rem;
-      border-bottom: 1px solid transparent;
-    }
-
-    .site-nav a:hover {
-      color: var(--fg);
-    }
-
-    .site-nav a[aria-current="page"] {
-      color: var(--accent);
-      border-bottom-color: var(--accent);
-    }
-
-    .nav-sep {
-      color: var(--border);
-      user-select: none;
-    }
-
-    /* Document Header */
-    main {
-      padding: 3.25rem 0 4rem;
-    }
-
-    .eyebrow {
-      font-size: 0.78rem;
-      font-weight: 600;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin: 0 0 0.75rem;
-    }
-
-    h1 {
-      font-family: var(--serif);
-      font-size: clamp(2rem, 4.5vw, 2.5rem);
-      font-weight: 500;
-      line-height: 1.18;
-      letter-spacing: -0.02em;
-      margin: 0 0 1rem;
-      color: var(--fg);
-    }
-
-    .doc-meta {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.4rem 1.5rem;
-      padding: 0.95rem 0;
-      margin-bottom: 2rem;
-      border-top: 1px solid var(--border);
-      border-bottom: 1px solid var(--border);
-      font-size: 0.875rem;
-      color: var(--muted);
-    }
-
-    .doc-meta strong {
-      color: var(--fg);
-      font-weight: 500;
-    }
-
-    /* Summary Callout */
-    .summary-box {
-      background-color: var(--surface);
-      border: 1px solid var(--border);
-      border-left: 3px solid var(--accent);
-      padding: 1.25rem 1.4rem;
-      border-radius: 2px;
-      margin: 0 0 2.5rem;
-    }
-
-    .summary-box-title {
-      font-size: 0.8rem;
-      font-weight: 600;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin: 0 0 0.6rem;
-    }
-
-    .summary-box ul {
-      margin: 0;
-      padding-left: 1.15rem;
-    }
-
-    .summary-box li {
-      margin-bottom: 0.35rem;
-      font-size: 0.95rem;
-    }
-
-    .summary-box li:last-child {
-      margin-bottom: 0;
-    }
-
-    /* Sections */
-    article section {
-      padding: 1.85rem 0;
-      border-top: 1px solid var(--border);
-    }
-
-    article section:first-of-type {
-      border-top: none;
-      padding-top: 0;
-    }
-
-    h2 {
-      font-family: var(--serif);
-      font-size: 1.4rem;
-      font-weight: 500;
-      letter-spacing: -0.015em;
-      line-height: 1.3;
-      margin: 0 0 0.85rem;
-      color: var(--fg);
-    }
-
-    p {
-      margin: 0 0 1rem;
-    }
-
-    p:last-child {
-      margin-bottom: 0;
-    }
-
-    ul {
-      margin: 0 0 1rem;
-      padding-left: 1.25rem;
-    }
-
-    ul:last-child {
-      margin-bottom: 0;
-    }
-
-    li {
-      margin-bottom: 0.45rem;
-    }
-
-    li:last-child {
-      margin-bottom: 0;
-    }
-
-    .data-table {
-      width: 100%;
-      border-collapse: collapse;
-      margin: 1rem 0;
-      font-size: 0.92rem;
-    }
-
-    .data-table th,
-    .data-table td {
-      text-align: left;
-      padding: 0.65rem 0.75rem 0.65rem 0;
-      border-bottom: 1px solid var(--border);
-      vertical-align: top;
-    }
-
-    .data-table th {
-      font-weight: 600;
-      color: var(--fg);
-      border-bottom-color: var(--fg);
-    }
-
-    .data-table td {
-      color: var(--muted);
-    }
-
-    .data-table td:first-child {
-      color: var(--fg);
-      font-weight: 500;
-      white-space: nowrap;
-      padding-right: 1.25rem;
-    }
-
-    .mono {
-      font-family: var(--mono);
-      font-size: 0.88em;
-    }
-
-    /* Footer */
-    .site-footer {
-      border-top: 1px solid var(--border);
-      padding: 2rem 0 3rem;
-      font-size: 0.85rem;
-      color: var(--muted);
-    }
-
-    .footer-inner {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: baseline;
-      gap: 0.75rem 1.5rem;
-    }
-
-    .footer-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.5rem 1.15rem;
-    }
-
-    .footer-links a {
-      color: var(--muted);
-      text-decoration: none;
-    }
-
-    .footer-links a:hover {
-      color: var(--fg);
-      text-decoration: underline;
-    }
-
-    @media (max-width: 560px) {
-      main {
-        padding: 2.25rem 0 3rem;
-      }
-
-      .data-table td:first-child {
-        white-space: normal;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="./assets/site.css">
 </head>
-<body>
+<body data-page="privacy">
+  <a class="skip-link" href="#main-content" data-i18n="skipToContent">Skip to content</a>
+
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="index.html">Grundnorm Daily</a>
+      <a class="brand" href="./index.html">
+        <span class="brand-monogram" aria-hidden="true">GD</span>
+        <span class="brand-name">Grundnorm Daily</span>
+      </a>
+
       <nav class="site-nav" aria-label="Primary navigation">
-        <a href="index.html">Home</a>
+        <a href="./index.html" data-i18n="navHome">Home</a>
         <span class="nav-sep" aria-hidden="true">&middot;</span>
-        <a href="privacy.html" aria-current="page">Privacy</a>
+        <a href="./privacy.html" aria-current="page" data-i18n="navPrivacy">Privacy</a>
         <span class="nav-sep" aria-hidden="true">&middot;</span>
-        <a href="terms.html">Terms</a>
+        <a href="./terms.html" data-i18n="navTerms">Terms</a>
         <span class="nav-sep" aria-hidden="true">&middot;</span>
-        <a href="catalog.json">Catalog</a>
+        <a href="./catalog.json" data-i18n="navCatalog">Catalog</a>
       </nav>
+
+      <div class="header-controls">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-set-lang="lt" aria-pressed="false">LT</button>
+          <button type="button" class="lang-btn" data-set-lang="ru" aria-pressed="false">RU</button>
+        </div>
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
     </div>
   </header>
 
-  <main>
-    <div class="container">
-      <p class="eyebrow">Legal &amp; Data Protection</p>
-      <h1>Privacy Policy</h1>
-      <div class="doc-meta">
-        <span><strong>Effective Date:</strong> December 29, 2026</span>
-        <span><strong>Last Updated:</strong> December 29, 2026</span>
-        <span><strong>Controller Contact:</strong> <a href="mailto:grundnorm.daily@gmail.com">grundnorm.daily@gmail.com</a></span>
+  <main id="main-content">
+    <!-- ENGLISH -->
+    <div class="lang-pane" data-lang="en">
+      <div class="prose-container">
+        <p class="eyebrow">Legal &amp; Data Protection (GDPR)</p>
+        <h1>Privacy Policy</h1>
+        <div class="doc-meta">
+          <span><strong>Effective Date:</strong> December 29, 2026</span>
+          <span><strong>Jurisdiction:</strong> Lithuania, European Union</span>
+          <span><strong>Contact:</strong> <a href="mailto:grundnorm.daily@gmail.com">grundnorm.daily@gmail.com</a> &middot; <a href="tel:+37066388185">+370 663 88185</a></span>
+        </div>
+
+        <div class="summary-box" role="region" aria-label="Privacy summary">
+          <p class="summary-box-title">At a Glance</p>
+          <ul>
+            <li><strong>Zero accounts:</strong> No registration, login, or personal user profile required.</li>
+            <li><strong>Zero ads &amp; tracking:</strong> No ad networks, no analytics SDKs, no crash telemetry, and no backend user database.</li>
+            <li><strong>Local-first storage:</strong> All reading, vocabulary, and podcast data stays strictly in local device storage (Android Room &amp; DataStore).</li>
+            <li><strong>Direct connections:</strong> Feeds, podcasts, and dictionary lookups connect directly from your device to the publisher or dictionary API.</li>
+          </ul>
+        </div>
+
+        <nav class="toc-box" aria-label="Table of contents">
+          <p class="toc-title">Contents</p>
+          <ol class="toc-list">
+            <li><a href="#en-1">Data Controller &amp; Contact Information</a></li>
+            <li><a href="#en-2">Core Principle &mdash; Zero Accounts, Zero Ads, Zero Tracking</a></li>
+            <li><a href="#en-3">Data Stored Locally on Your Device</a></li>
+            <li><a href="#en-4">Direct Network Connections &amp; Third-Party Services</a></li>
+            <li><a href="#en-5">Subscriptions &amp; Payments (Google Play Billing)</a></li>
+            <li><a href="#en-6">Your Rights Under GDPR (EU Regulation 2016/679, Articles 15&ndash;22)</a></li>
+            <li><a href="#en-7">Children&rsquo;s Privacy, Policy Updates &amp; Contact</a></li>
+          </ol>
+        </nav>
+
+        <article class="legal-article">
+          <section id="en-1">
+            <h2>1. Data Controller &amp; Contact Information</h2>
+            <p>
+              This Privacy Policy explains how <strong>Grundnorm Daily</strong> (the Android
+              application and this companion public catalog website) handles information in
+              accordance with the EU General Data Protection Regulation (<strong>GDPR</strong>,
+              Regulation (EU) 2016/679) and Google Play Data Safety requirements.
+            </p>
+            <p>
+              The data controller responsible for Grundnorm Daily is the independent developer of
+              Grundnorm Daily, operating in <strong>Lithuania, European Union</strong>:
+            </p>
+            <ul>
+              <li><strong>Email:</strong> <a href="mailto:grundnorm.daily@gmail.com">grundnorm.daily@gmail.com</a></li>
+              <li><strong>Phone:</strong> <a href="tel:+37066388185">+370 663 88185</a></li>
+            </ul>
+          </section>
+
+          <section id="en-2">
+            <h2>2. Core Principle &mdash; Zero Accounts, Zero Ads, Zero Tracking</h2>
+            <p>
+              Grundnorm Daily is engineered on a strict privacy-by-design architecture. The
+              application does <strong>not</strong> require user registration, builds no personal
+              profile, includes <strong>zero third-party analytics SDKs</strong>, integrates
+              <strong>zero advertising networks</strong>, and operates <strong>no backend user
+              database</strong>.
+            </p>
+
+            <table class="data-table" aria-label="Google Play Data Safety summary">
+              <thead>
+                <tr>
+                  <th>Google Play Data Safety Category</th>
+                  <th>Practice in Grundnorm Daily</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Personal data collected by developer</td>
+                  <td>None. The app transmits no personal, behavioral, or usage data to the developer.</td>
+                </tr>
+                <tr>
+                  <td>Data shared with third parties</td>
+                  <td>None by the developer. External requests go directly from your device to publishers and APIs you use (Section 4).</td>
+                </tr>
+                <tr>
+                  <td>User study &amp; reading data</td>
+                  <td>Stored exclusively on your device inside private local app storage.</td>
+                </tr>
+              </tbody>
+            </table>
+
+            <p>
+              <strong>Voluntary support communications:</strong> If you contact us by email
+              (<a href="mailto:grundnorm.daily@gmail.com">grundnorm.daily@gmail.com</a>) or phone
+              (<a href="tel:+37066388185">+370 663 88185</a>), we process your contact details and
+              message strictly to handle your inquiry (GDPR Art. 6(1)(b) and Art. 6(1)(f)). We
+              never use support contacts for marketing and delete correspondence once resolved or
+              upon your request.
+            </p>
+          </section>
+
+          <section id="en-3">
+            <h2>3. Data Stored Locally on Your Device</h2>
+            <p>
+              All data generated while reading, listening, or studying in Grundnorm Daily stays
+              strictly inside private local storage on your Android device
+              (<strong>Android Room</strong> relational database and <strong>Android DataStore</strong>),
+              including:
+            </p>
+            <ul>
+              <li>Reading history, read/unread status, and reading progress;</li>
+              <li>Saved bookmarks, highlights, and article underlines;</li>
+              <li>Personal dictionary entries, saved definitions, flashcards, and review progress;</li>
+              <li>Podcast playback progress, queues, and locally downloaded audio files;</li>
+              <li>Language, region, typography, theme, and custom feed preferences.</li>
+            </ul>
+            <p>
+              <strong>Immediate deletion &amp; manual export:</strong> All locally stored app data
+              is deleted immediately when you clear app storage in Android Settings or uninstall
+              Grundnorm Daily, unless you have manually exported a local <strong>JSON or CSV
+              backup</strong> to a folder of your choice using the built-in export tool.
+            </p>
+          </section>
+
+          <section id="en-4">
+            <h2>4. Direct Network Connections &amp; Third-Party Services</h2>
+            <p>
+              Because Grundnorm Daily operates no intermediary proxy server, your device connects
+              directly to external services when you request network content. Grundnorm Daily never
+              intercepts, proxies, or logs your reading, listening, or lookup activity. External
+              endpoints receive standard technical request data (such as your IP address and HTTP
+              User-Agent) governed by their own privacy policies:
+            </p>
+            <ul>
+              <li>
+                <strong>Official Publishers &amp; Podcast Hosts:</strong> When refreshing RSS/Atom
+                feeds, loading Clean Reader View, streaming or downloading podcast audio, or
+                opening publisher websites in Chrome Custom Tabs.
+              </li>
+              <li>
+                <strong>GitHub Pages (<span class="mono">catalog.json</span>):</strong> When the
+                app periodically checks this static public repository for updated feed URLs and
+                catalog metadata.
+              </li>
+              <li>
+                <strong>Wiktionary REST API &amp; Free Dictionary API:</strong> Only when you
+                explicitly look up a word inside the app. Only the queried word is sent directly to
+                the Wikimedia Foundation (Wiktionary) and/or Free Dictionary API.
+              </li>
+              <li>
+                <strong>External Dictionaries:</strong> Links to Cambridge Dictionary, eKalba,
+                DWDS, or Gramota.ru are opened in Chrome Custom Tabs only when you explicitly tap
+                them.
+              </li>
+            </ul>
+          </section>
+
+          <section id="en-5">
+            <h2>5. Subscriptions &amp; Payments (Google Play Billing)</h2>
+            <p>
+              All 7-day free trials, Monthly and Annual subscriptions, and one-time Lifetime
+              Unlock purchases are processed exclusively by <strong>Google Play</strong>
+              (Google Ireland Limited for EEA/UK/Swiss users; Google LLC elsewhere).
+            </p>
+            <p>
+              Grundnorm Daily receives only anonymous purchase/entitlement verification tokens from
+              the Google Play Billing client on your device to unlock paid features. We never see,
+              receive, or store your payment card numbers, bank account information, or billing
+              address. Payment processing is governed by the
+              <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google Privacy Policy</a>.
+            </p>
+          </section>
+
+          <section id="en-6">
+            <h2>6. Your Rights Under GDPR (EU Regulation 2016/679, Articles 15&ndash;22)</h2>
+            <p>
+              If you reside in the European Economic Area (EEA), the United Kingdom, or
+              Switzerland, you have the following rights regarding personal data:
+            </p>
+            <ul>
+              <li><strong>Right of access (Art. 15)</strong> and <strong>rectification (Art. 16)</strong>;</li>
+              <li><strong>Right to erasure (Art. 17):</strong> Exercise directly on your device at any time by clearing app data or uninstalling Grundnorm Daily, or contact us to erase any support correspondence;</li>
+              <li><strong>Right to restriction of processing (Art. 18)</strong> and <strong>objection (Art. 21)</strong>;</li>
+              <li><strong>Right to data portability (Art. 20):</strong> Export your local reading and vocabulary data directly from the app in open JSON or CSV format;</li>
+              <li>
+                <strong>Right to lodge a complaint (Art. 77):</strong> You have the right to lodge
+                a complaint with your national data protection authority. In Lithuania, the
+                supervisory authority is the <strong>State Data Protection Inspectorate</strong>
+                (<em>Valstybinė duomenų apsaugos inspekcija</em>),
+                <a href="https://vdai.lrv.lt/" rel="noopener noreferrer">vdai.lrv.lt</a>.
+              </li>
+            </ul>
+          </section>
+
+          <section id="en-7">
+            <h2>7. Children&rsquo;s Privacy, Policy Updates &amp; Contact</h2>
+            <p>
+              <strong>Children&rsquo;s privacy:</strong> Grundnorm Daily is a general-audience
+              news, academic, and vocabulary reader not directed at children under 13 (or under 16
+              where applicable under EU member-state law). Because the app requires no account and
+              collects no personal data, we do not knowingly collect personal information from
+              children. If a child has sent personal data via email or phone, please contact us for
+              immediate erasure.
+            </p>
+            <p>
+              <strong>Policy updates:</strong> Any material changes to this Privacy Policy will be
+              published on this page with an updated effective date and recorded in the public
+              commit history of our
+              <a href="https://github.com/vilniusdroid/grundnorm-catalog" rel="noopener noreferrer">GitHub repository</a>.
+            </p>
+            <p>
+              <strong>Contact the Data Controller:</strong><br>
+              Grundnorm Daily (Lithuania, EU)<br>
+              Email: <a href="mailto:grundnorm.daily@gmail.com">grundnorm.daily@gmail.com</a><br>
+              Phone: <a href="tel:+37066388185">+370 663 88185</a>
+            </p>
+          </section>
+        </article>
       </div>
+    </div>
 
-      <div class="summary-box" role="region" aria-label="Privacy summary">
-        <p class="summary-box-title">At a Glance</p>
-        <ul>
-          <li><strong>No accounts:</strong> You never have to register, sign in, or share personal details to use Grundnorm Daily.</li>
-          <li><strong>No ads or tracking:</strong> The app contains zero advertisements, zero analytics SDKs, and zero third-party behavioral tracking.</li>
-          <li><strong>Local-first storage:</strong> Reading history, bookmarks, underlines, flashcards, podcast progress, and settings stay strictly on your device.</li>
-          <li><strong>No developer backend:</strong> Feed refreshes, podcast streams, and dictionary lookups connect directly from your device to the relevant publisher or API.</li>
-        </ul>
+    <!-- LITHUANIAN -->
+    <div class="lang-pane" data-lang="lt">
+      <div class="prose-container">
+        <p class="eyebrow">Teisinė informacija ir duomenų apsauga (BDAR)</p>
+        <h1>Privatumo politika</h1>
+        <div class="doc-meta">
+          <span><strong>Įsigaliojimo data:</strong> 2026 m. gruodžio 29 d.</span>
+          <span><strong>Jurisdikcija:</strong> Lietuva, Europos Sąjunga</span>
+          <span><strong>Kontaktai:</strong> <a href="mailto:grundnorm.daily@gmail.com">grundnorm.daily@gmail.com</a> &middot; <a href="tel:+37066388185">+370 663 88185</a></span>
+        </div>
+
+        <div class="summary-box" role="region" aria-label="Privatumo santrauka">
+          <p class="summary-box-title">Trumpai</p>
+          <ul>
+            <li><strong>Jokių paskyrų:</strong> Nereikia registruotis, prisijungti ar kurti asmeninio profilio.</li>
+            <li><strong>Jokių reklamų ir sekimo:</strong> Programėlėje nėra reklamos tinklų, trečiųjų šalių analitikos SDK, gedimų telemetrijos ir jokios naudotojų duomenų bazės serveriuose.</li>
+            <li><strong>Saugojimas tik įrenginyje:</strong> Visi skaitymo, žodyno ir tinklalaidžių duomenys saugomi tik lokaliai jūsų įrenginyje („Android Room“ ir „DataStore“).</li>
+            <li><strong>Tiesioginiai ryšiai:</strong> RSS srautai, tinklalaidės ir žodynų užklausos jungiasi tiesiogiai iš jūsų įrenginio prie atitinkamų leidėjų ar API.</li>
+          </ul>
+        </div>
+
+        <nav class="toc-box" aria-label="Turinys">
+          <p class="toc-title">Turinys</p>
+          <ol class="toc-list">
+            <li><a href="#lt-1">Duomenų valdytojas ir kontaktinė informacija</a></li>
+            <li><a href="#lt-2">Pagrindinis principas &ndash; jokių paskyrų, reklamų ir sekimo</a></li>
+            <li><a href="#lt-3">Jūsų įrenginyje lokaliai saugomi duomenys</a></li>
+            <li><a href="#lt-4">Tiesioginiai tinklo ryšiai ir trečiųjų šalių paslaugos</a></li>
+            <li><a href="#lt-5">Prenumeratos ir mokėjimai („Google Play Billing“)</a></li>
+            <li><a href="#lt-6">Jūsų teisės pagal BDAR (ES reglamentas 2016/679, 15&ndash;22 str.)</a></li>
+            <li><a href="#lt-7">Vaikų privatumas, politikos pakeitimai ir kontaktai</a></li>
+          </ol>
+        </nav>
+
+        <article class="legal-article">
+          <section id="lt-1">
+            <h2>1. Duomenų valdytojas ir kontaktinė informacija</h2>
+            <p>
+              Ši Privatumo politika paaiškina, kaip <strong>„Grundnorm Daily“</strong> („Android“
+              programėlė ir ši viešo katalogo svetainė) tvarko informaciją laikydamasi Europos
+              Sąjungos Bendrojo duomenų apsaugos reglamento (<strong>BDAR</strong>, Reglamentas
+              (ES) 2016/679) bei „Google Play“ duomenų saugos reikalavimų.
+            </p>
+            <p>
+              Duomenų valdytojas yra nepriklausomas „Grundnorm Daily“ kūrėjas, veikiantis
+              <strong>Lietuvos Respublikoje, Europos Sąjungoje</strong>:
+            </p>
+            <ul>
+              <li><strong>El. paštas:</strong> <a href="mailto:grundnorm.daily@gmail.com">grundnorm.daily@gmail.com</a></li>
+              <li><strong>Telefonas:</strong> <a href="tel:+37066388185">+370 663 88185</a></li>
+            </ul>
+          </section>
+
+          <section id="lt-2">
+            <h2>2. Pagrindinis principas &ndash; jokių paskyrų, reklamų ir sekimo</h2>
+            <p>
+              „Grundnorm Daily“ sukurta pagal griežtą pritaikytosios duomenų apsaugos architektūrą.
+              Programėlė nereikalauja registracijos, nerenka asmeninio profilio, nenaudoja jokių
+              trečiųjų šalių analitikos SDK, neturi reklamos tinklų ir nelaiko jokios naudotojų
+              duomenų bazės nuotoliniuose serveriuose.
+            </p>
+
+            <table class="data-table" aria-label="Google Play duomenų saugos santrauka">
+              <thead>
+                <tr>
+                  <th>„Google Play“ duomenų saugos kategorija</th>
+                  <th>Praktika „Grundnorm Daily“ programėlėje</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Kūrėjo renkami asmens duomenys</td>
+                  <td>Nerenkami. Programėlė nesiunčia jokių asmens ar naudojimo duomenų kūrėjui.</td>
+                </tr>
+                <tr>
+                  <td>Duomenų perdavimas trečiosioms šalims</td>
+                  <td>Kūrėjas duomenų neperduoda. Tinklo užklausos siunčiamos tiesiogiai iš jūsų įrenginio leidėjams ir API (4 sk.).</td>
+                </tr>
+                <tr>
+                  <td>Skaitymo ir mokymosi duomenys</td>
+                  <td>Saugomi tik privačioje lokaliai jūsų įrenginyje esančioje saugykloje.</td>
+                </tr>
+              </tbody>
+            </table>
+
+            <p>
+              <strong>Savanoriškas susisiekimas dėl pagalbos:</strong> Jei parašote mums el. paštu
+              (<a href="mailto:grundnorm.daily@gmail.com">grundnorm.daily@gmail.com</a>) ar
+              paskambinate (<a href="tel:+37066388185">+370 663 88185</a>), jūsų kontaktinius
+              duomenis ir žinutės turinį tvarkome tik tam, kad atsakytume į užklausą (BDAR 6 str.
+              1 d. b ir f p.). Šių duomenų niekada nenaudojame rinkodarai ir ištriname išsprendus
+              klausimą arba jūsų prašymu.
+            </p>
+          </section>
+
+          <section id="lt-3">
+            <h2>3. Jūsų įrenginyje lokaliai saugomi duomenys</h2>
+            <p>
+              Visi duomenys, sukuriami naudojantis „Grundnorm Daily“, saugomi tik privačioje
+              lokalioje jūsų „Android“ įrenginio saugykloje (<strong>„Android Room“</strong> ir
+              <strong>„Android DataStore“</strong>):
+            </p>
+            <ul>
+              <li>Skaitymo istorija, perskaitytų straipsnių žymos ir skaitymo pažanga;</li>
+              <li>Išsaugotos žymės, paryškinimai ir pabraukimai;</li>
+              <li>Asmeninio žodyno įrašai, apibrėžtys, mokymosi kortelės ir kartojimo pažanga;</li>
+              <li>Tinklalaidžių perklausos eiga, eilės ir lokaliai atsisiųsti garso failai;</li>
+              <li>Kalbos, regionų, šriftų, temos ir rankiniu būdu pridėtų srautų nustatymai.</li>
+            </ul>
+            <p>
+              <strong>Momentinis ištrynimas ir rankinis eksportas:</strong> Išvalius programėlės
+              duomenis „Android“ nustatymuose arba išdiegus „Grundnorm Daily“, visi lokaliai
+              saugomi duomenys nedelsiant ištrinami iš įrenginio (išskyrus atvejus, kai patys
+              rankiniu būdu eksportavote lokalią <strong>JSON arba CSV</strong> atsarginę kopiją).
+            </p>
+          </section>
+
+          <section id="lt-4">
+            <h2>4. Tiesioginiai tinklo ryšiai ir trečiųjų šalių paslaugos</h2>
+            <p>
+              „Grundnorm Daily“ neturi tarpinio serverio ir niekada neregistruoja jūsų skaitymo,
+              klausymosi ar žodžių paieškos veiklos. Kai naudojatės tinklo funkcijomis, jūsų
+              įrenginys jungiasi tiesiogiai prie išorinių paslaugų teikėjų, kurie gauna įprastus
+              techninius užklausos duomenis (pvz., IP adresą ir naršyklės / programėlės
+              „User-Agent“ antraštę) pagal savo privatumo politikas:
+            </p>
+            <ul>
+              <li>
+                <strong>Oficialūs leidėjų ir tinklalaidžių serveriai:</strong> Atnaujinant
+                RSS/Atom srautus, naudojant švarų skaitymo režimą (<em>Clean Reader View</em>),
+                klausantis ar atsisiunčiant tinklalaides bei atveriant leidėjų svetaines per
+                „Chrome Custom Tabs“.
+              </li>
+              <li>
+                <strong>„GitHub Pages“ (<span class="mono">catalog.json</span>):</strong> Kai
+                programėlė periodiškai patikrina atnaujintus srautų adresus viešame kataloge.
+              </li>
+              <li>
+                <strong>„Wiktionary REST API“ ir „Free Dictionary API“:</strong> Tik tada, kai
+                patys paspaudžiate ieškoti žodžio reikšmės. Tiesiogiai „Wikimedia Foundation“
+                („Wiktionary“) ir (arba) „Free Dictionary API“ siunčiamas tik ieškomas žodis.
+              </li>
+              <li>
+                <strong>Išoriniai žodynai:</strong> „Cambridge Dictionary“, „eKalba“, „DWDS“ ar
+                „Gramota.ru“ atveriami „Chrome Custom Tabs“ tik tada, kai patys paspaudžiate
+                nuorodą.
+              </li>
+            </ul>
+          </section>
+
+          <section id="lt-5">
+            <h2>5. Prenumeratos ir mokėjimai („Google Play Billing“)</h2>
+            <p>
+              Visus 7 dienų bandomuosius laikotarpius, mėnesines bei metines prenumeratas ir
+              vienkartinį neribotos prieigos pirkimą tvarko išskirtinai
+              <strong>„Google Play“</strong> (EEE, JK ir Šveicarijos naudotojams &ndash;
+              „Google Ireland Limited“, kituose regionuose &ndash; „Google LLC“).
+            </p>
+            <p>
+              „Grundnorm Daily“ iš jūsų įrenginyje esančio „Google Play Billing“ kliento gauna tik
+              anoniminį pirkimo / teisių patvirtinimo žetoną mokamoms funkcijoms atrakinti. Kūrėjas
+              niekada nemato, negauna ir nesaugo jūsų mokėjimo kortelės, banko sąskaitos ar
+              atsiskaitymo adreso duomenų. Mokėjimams taikoma
+              <a href="https://policies.google.com/privacy" rel="noopener noreferrer">„Google“ privatumo politika</a>.
+            </p>
+          </section>
+
+          <section id="lt-6">
+            <h2>6. Jūsų teisės pagal BDAR (ES reglamentas 2016/679, 15&ndash;22 str.)</h2>
+            <p>
+              Jei esate Europos ekonominėje erdvėje (EEE), Jungtinėje Karalystėje ar Šveicarijoje,
+              pagal duomenų apsaugos teisę turite šias teises:
+            </p>
+            <ul>
+              <li><strong>Teisę susipažinti su duomenimis (15 str.)</strong> ir <strong>reikalauti juos ištaisyti (16 str.)</strong>;</li>
+              <li><strong>Teisę į duomenų ištrynimą (17 str.):</strong> Ją galite įgyvendinti tiesiogiai savo įrenginyje (išvalę programėlės duomenis arba ją išdiegę) arba parašę mums dėl pagalbos susirašinėjimo ištrynimo;</li>
+              <li><strong>Teisę apriboti tvarkymą (18 str.)</strong> ir <strong>nesutikti su tvarkymu (21 str.)</strong>;</li>
+              <li><strong>Teisę į duomenų perkeliamumą (20 str.):</strong> Naudodamiesi integruotu JSON/CSV eksportu bet kada išsikelkite savo skaitymo ir žodyno duomenis;</li>
+              <li>
+                <strong>Teisę pateikti skundą priežiūros institucijai (77 str.):</strong> Lietuvos
+                Respublikoje tai yra <strong>Valstybinė duomenų apsaugos inspekcija</strong>
+                (<a href="https://vdai.lrv.lt/" rel="noopener noreferrer">vdai.lrv.lt</a>).
+              </li>
+            </ul>
+          </section>
+
+          <section id="lt-7">
+            <h2>7. Vaikų privatumas, politikos pakeitimai ir kontaktai</h2>
+            <p>
+              <strong>Vaikų privatumas:</strong> „Grundnorm Daily“ yra bendrajai auditorijai skirta
+              naujienų, mokslo ir kalbų skaityklė, neskirta vaikams iki 13 metų (arba iki 16 metų,
+              kur taikoma pagal ES valstybių narių teisę). Kadangi programėlė nerenka asmens
+              duomenų ir nereikalauja paskyros, sąmoningai nerenkame jokių duomenų apie vaikus. Jei
+              vaikas atsiuntė asmens duomenis el. paštu ar telefonu, susisiekite su mumis dėl
+              skubaus ištrynimo.
+            </p>
+            <p>
+              <strong>Politikos pakeitimai:</strong> Apie reikšmingus pakeitimus pranešime šiame
+              puslapyje atnaujindami įsigaliojimo datą; visa pakeitimų istorija viešai matoma
+              <a href="https://github.com/vilniusdroid/grundnorm-catalog" rel="noopener noreferrer">„GitHub“ saugykloje</a>.
+            </p>
+            <p>
+              <strong>Duomenų valdytojo kontaktai:</strong><br>
+              „Grundnorm Daily“ (Lietuva, ES)<br>
+              El. paštas: <a href="mailto:grundnorm.daily@gmail.com">grundnorm.daily@gmail.com</a><br>
+              Telefonas: <a href="tel:+37066388185">+370 663 88185</a>
+            </p>
+          </section>
+        </article>
       </div>
+    </div>
 
-      <article>
-        <section aria-labelledby="controller">
-          <h2 id="controller">1. Who We Are &amp; Scope</h2>
-          <p>
-            This Privacy Policy describes how <strong>Grundnorm Daily</strong> (the Android
-            application and its companion public catalog website) handles information in
-            accordance with the EU General Data Protection Regulation (GDPR, Regulation (EU)
-            2016/679) and Google Play Data Safety requirements.
-          </p>
-          <p>
-            The data controller responsible for Grundnorm Daily is the independent developer of
-            Grundnorm Daily, reachable at
-            <a href="mailto:grundnorm.daily@gmail.com">grundnorm.daily@gmail.com</a>.
-          </p>
-        </section>
+    <!-- RUSSIAN -->
+    <div class="lang-pane" data-lang="ru">
+      <div class="prose-container">
+        <p class="eyebrow">Правовая информация и защита данных (GDPR)</p>
+        <h1>Политика конфиденциальности</h1>
+        <div class="doc-meta">
+          <span><strong>Дата вступления в силу:</strong> 29 декабря 2026 г.</span>
+          <span><strong>Юрисдикция:</strong> Литва, Европейский союз</span>
+          <span><strong>Контакты:</strong> <a href="mailto:grundnorm.daily@gmail.com">grundnorm.daily@gmail.com</a> &middot; <a href="tel:+37066388185">+370 663 88185</a></span>
+        </div>
 
-        <section aria-labelledby="no-collection">
-          <h2 id="no-collection">2. Data We Do Not Collect</h2>
-          <p>
-            Grundnorm Daily is engineered so that the developer does not collect, access, sell,
-            or share your personal data. Specifically, the application does <strong>not</strong>
-            include:
-          </p>
+        <div class="summary-box" role="region" aria-label="Краткое содержание">
+          <p class="summary-box-title">Коротко о главном</p>
           <ul>
-            <li>User account registration, cloud profile syncing, or login credentials;</li>
-            <li>Advertising networks, ad identifiers (AAID), or marketing attribution SDKs;</li>
-            <li>Third-party analytics, telemetry, session replay, or crash-tracking SDKs;</li>
-            <li>Location tracking, contacts access, microphone, or camera collection.</li>
+            <li><strong>Без аккаунтов:</strong> Не требуется регистрация, вход или создание личного профиля.</li>
+            <li><strong>Без рекламы и слежки:</strong> В приложении нет рекламных сетей, сторонних аналитических SDK, телеметрии сбоев и серверной базы пользователей.</li>
+            <li><strong>Локальное хранение:</strong> Все данные чтения, словаря и подкастов хранятся исключительно на вашем устройстве (Android Room и DataStore).</li>
+            <li><strong>Прямые запросы:</strong> Ленты новостей, подкасты и словари загружаются напрямую с вашего устройства без прокси-сервера разработчика.</li>
           </ul>
+        </div>
 
-          <table class="data-table" aria-label="Google Play Data Safety summary">
-            <thead>
-              <tr>
-                <th>Category</th>
-                <th>Status in Grundnorm Daily</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>Data collected by developer</td>
-                <td>None. The app sends no personal or usage data to the developer.</td>
-              </tr>
-              <tr>
-                <td>Data shared with third parties</td>
-                <td>None by the developer. Direct network requests are initiated solely by your device as described in Section 4.</td>
-              </tr>
-              <tr>
-                <td>App data storage</td>
-                <td>Stored locally on your device only.</td>
-              </tr>
-            </tbody>
-          </table>
+        <nav class="toc-box" aria-label="Содержание">
+          <p class="toc-title">Содержание</p>
+          <ol class="toc-list">
+            <li><a href="#ru-1">Контролёр данных и контактная информация</a></li>
+            <li><a href="#ru-2">Главный принцип &mdash; без аккаунтов, рекламы и отслеживания</a></li>
+            <li><a href="#ru-3">Данные, хранящиеся локально на вашем устройстве</a></li>
+            <li><a href="#ru-4">Прямые сетевые подключения и сторонние сервисы</a></li>
+            <li><a href="#ru-5">Подписки и платежи (Google Play Billing)</a></li>
+            <li><a href="#ru-6">Ваши права по GDPR (Регламент ЕС 2016/679, ст. 15&ndash;22)</a></li>
+            <li><a href="#ru-7">Конфиденциальность детей, обновления и контакты</a></li>
+          </ol>
+        </nav>
 
-          <p>
-            <strong>Support emails:</strong> If you choose to email us at
-            <a href="mailto:grundnorm.daily@gmail.com">grundnorm.daily@gmail.com</a>, we process
-            your email address and the contents of your message solely to respond to your inquiry
-            (GDPR Art. 6(1)(b) and Art. 6(1)(f)). We do not use support correspondence for
-            marketing and delete emails once resolved or upon your request.
-          </p>
-        </section>
+        <article class="legal-article">
+          <section id="ru-1">
+            <h2>1. Контролёр данных и контактная информация</h2>
+            <p>
+              Настоящая Политика конфиденциальности объясняет, как <strong>Grundnorm Daily</strong>
+              (приложение для Android и данный сайт публичного каталога) обрабатывает информацию в
+              соответствии с Общим регламентом ЕС по защите данных (<strong>GDPR</strong>,
+              Регламент (ЕС) 2016/679) и требованиями безопасности данных Google Play.
+            </p>
+            <p>
+              Контролёром данных является независимый разработчик Grundnorm Daily, ведущий
+              деятельность в <strong>Литве, Европейский союз</strong>:
+            </p>
+            <ul>
+              <li><strong>Эл. почта:</strong> <a href="mailto:grundnorm.daily@gmail.com">grundnorm.daily@gmail.com</a></li>
+              <li><strong>Телефон:</strong> <a href="tel:+37066388185">+370 663 88185</a></li>
+            </ul>
+          </section>
 
-        <section aria-labelledby="local-storage">
-          <h2 id="local-storage">3. Local-First Storage &amp; User Exports</h2>
-          <p>
-            All personal study and reading data created while using Grundnorm Daily is stored
-            exclusively in private local storage on your Android device, including:
-          </p>
-          <ul>
-            <li>Reading history, read/unread states, and custom feed selections;</li>
-            <li>Saved bookmarks, article underlines, and contextual excerpts;</li>
-            <li>Vocabulary desk entries, saved definitions, flashcards, and review progress;</li>
-            <li>Podcast playback positions, queues, and locally downloaded audio episodes;</li>
-            <li>Language, region, typography, and app preferences.</li>
-          </ul>
-          <p>
-            <strong>Optional export:</strong> You may initiate a local <strong>JSON or CSV
-            export</strong> of your data at any time and save or share the resulting file using
-            Android&rsquo;s system storage picker. You control where exported files are stored.
-          </p>
-          <p>
-            <strong>Deletion:</strong> Clearing the app&rsquo;s storage in Android Settings or
-            uninstalling Grundnorm Daily permanently removes all locally stored app data from
-            your device.
-          </p>
-        </section>
+          <section id="ru-2">
+            <h2>2. Главный принцип &mdash; без аккаунтов, рекламы и отслеживания</h2>
+            <p>
+              Grundnorm Daily спроектировано по принципу встроенной приватности. Приложение
+              <strong>не</strong> требует регистрации, не формирует персональный профиль, не
+              содержит сторонних аналитических SDK, не подключает рекламные сети и не использует
+              серверную базу данных пользователей.
+            </p>
 
-        <section aria-labelledby="direct-requests">
-          <h2 id="direct-requests">4. Direct Network Requests &amp; External Services</h2>
-          <p>
-            Grundnorm Daily operates <strong>no backend server</strong> and never logs, proxies,
-            or inspects your browsing, listening, or dictionary history. When you trigger
-            network features, your device connects directly to independent external servers,
-            which necessarily receive standard network metadata (such as your IP address and
-            HTTP request headers) under their own privacy policies:
-          </p>
-          <ul>
-            <li>
-              <strong>Public Source Catalog:</strong> Periodically fetching
-              <span class="mono">catalog.json</span> hosted on GitHub Pages
-              (<span class="mono">vilniusdroid.github.io/grundnorm-catalog</span>) to refresh
-              verified feed metadata.
-            </li>
-            <li>
-              <strong>Publishers &amp; Podcast Hosts:</strong> Refreshing RSS/Atom feeds,
-              loading article thumbnails, and streaming or downloading podcast audio directly
-              from each publisher&rsquo;s server.
-            </li>
-            <li>
-              <strong>Chrome Custom Tabs:</strong> Opening full articles or paywalled content
-              launches Chrome Custom Tabs (or your default Android browser) directly on the
-              publisher&rsquo;s website. Cookies, logins, and browsing sessions inside Custom
-              Tabs are controlled by your browser and the respective publisher.
-            </li>
-            <li>
-              <strong>Dictionary Lookups:</strong> Looking up a word queries
-              <strong>Wiktionary</strong> (Wikimedia Foundation) and/or the
-              <strong>Free Dictionary API</strong> directly from your device. If you tap an
-              external dictionary shortcut (such as Cambridge Dictionary, eKalba, DWDS, or
-              Gramota.ru), that site opens directly in your browser.
-            </li>
-          </ul>
-        </section>
+            <table class="data-table" aria-label="Сводка Google Play Data Safety">
+              <thead>
+                <tr>
+                  <th>Категория Google Play Data Safety</th>
+                  <th>Практика в Grundnorm Daily</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Сбор персональных данных разработчиком</td>
+                  <td>Отсутствует. Приложение не передаёт разработчику личные или поведенческие данные.</td>
+                </tr>
+                <tr>
+                  <td>Передача данных третьим лицам</td>
+                  <td>Не осуществляется разработчиком. Сетевые запросы идут напрямую с вашего устройства к издателям и API (раздел 4).</td>
+                </tr>
+                <tr>
+                  <td>Данные чтения и словаря</td>
+                  <td>Хранятся исключительно локально в закрытом хранилище вашего устройства.</td>
+                </tr>
+              </tbody>
+            </table>
 
-        <section aria-labelledby="billing">
-          <h2 id="billing">5. Subscriptions, Trials &amp; Purchases</h2>
-          <p>
-            All subscriptions (Monthly and Annual), 7-day free trials, and one-time Lifetime
-            Unlocks are processed solely by <strong>Google LLC</strong> through
-            <strong>Google Play Billing</strong>.
-          </p>
-          <p>
-            Grundnorm Daily never receives, processes, or stores your credit card details, bank
-            information, or billing address. The app communicates with the Google Play Billing
-            client on your device solely to verify your active entitlement and unlock paid
-            features. Your payment relationship is governed by the
-            <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google Privacy Policy</a>
-            and Google Play Terms of Service.
-          </p>
-        </section>
+            <p>
+              <strong>Добровольные обращения в поддержку:</strong> Если вы пишете нам на
+              <a href="mailto:grundnorm.daily@gmail.com">grundnorm.daily@gmail.com</a> или звоните
+              по телефону <a href="tel:+37066388185">+370 663 88185</a>, мы обрабатываем ваши
+              контактные данные и содержание обращения исключительно для ответа на запрос (ст.
+              6(1)(b) и 6(1)(f) GDPR). Мы не используем обращения для маркетинга и удаляем
+              переписку после решения вопроса или по вашему требованию.
+            </p>
+          </section>
 
-        <section aria-labelledby="gdpr-rights">
-          <h2 id="gdpr-rights">6. Your Rights Under GDPR</h2>
-          <p>
-            If you are located in the European Economic Area (EEA), the United Kingdom, or
-            Switzerland, you have rights under data protection law including access,
-            rectification, erasure, restriction of processing, data portability, objection, and
-            the right to lodge a complaint with your local data protection supervisory authority.
-          </p>
-          <p>
-            Because Grundnorm Daily stores all reading and study data solely on your device, you
-            can exercise direct access, portability (via JSON/CSV export), and erasure (via
-            in-app deletion or uninstalling) at any time without needing to submit a request. For
-            any personal data contained in support emails you have sent us, write to
-            <a href="mailto:grundnorm.daily@gmail.com">grundnorm.daily@gmail.com</a> and we will
-            respond without undue delay.
-          </p>
-        </section>
+          <section id="ru-3">
+            <h2>3. Данные, хранящиеся локально на вашем устройстве</h2>
+            <p>
+              Все данные, создаваемые во время чтения, прослушивания подкастов и изучения слов,
+              хранятся строго в локальном хранилище вашего Android-устройства
+              (<strong>Android Room</strong> и <strong>Android DataStore</strong>):
+            </p>
+            <ul>
+              <li>История чтения, статусы прочитанного и прогресс чтения;</li>
+              <li>Закладки, выделения и подчёркивания в статьях;</li>
+              <li>Личный словарь, сохранённые определения, карточки и прогресс повторений;</li>
+              <li>Прогресс воспроизведения подкастов, очереди и загруженные аудиофайлы;</li>
+              <li>Языковые, региональные, типографские настройки, тема и пользовательские ленты.</li>
+            </ul>
+            <p>
+              <strong>Немедленное удаление и ручной экспорт:</strong> При очистке данных приложения
+              в настройках Android или удалении Grundnorm Daily все локальные данные немедленно
+              удаляются с устройства (за исключением локальных резервных копий
+              <strong>JSON/CSV</strong>, которые вы экспортировали вручную).
+            </p>
+          </section>
 
-        <section aria-labelledby="children">
-          <h2 id="children">7. Children&rsquo;s Privacy</h2>
-          <p>
-            Grundnorm Daily is a general-audience news, academic, and language-study reader and
-            is not directed to children under the age of 13 (or under 16 where required by EU
-            member-state law). Because the application requires no account and collects no
-            personal information, we do not knowingly collect personal data from children. If you
-            are a parent or guardian and believe a child has contacted us by email with personal
-            information, please write to
-            <a href="mailto:grundnorm.daily@gmail.com">grundnorm.daily@gmail.com</a> so we can
-            delete it immediately.
-          </p>
-        </section>
+          <section id="ru-4">
+            <h2>4. Прямые сетевые подключения и сторонние сервисы</h2>
+            <p>
+              Grundnorm Daily не использует промежуточный сервер и никогда не проксирует и не
+              журналирует вашу активность. При использовании сетевых функций ваше устройство
+              обращается напрямую к внешним серверам, которые получают стандартные технические
+              параметры запроса (например, IP-адрес и заголовок User-Agent) в соответствии с их
+              собственными политиками конфиденциальности:
+            </p>
+            <ul>
+              <li>
+                <strong>Официальные серверы издателей и подкастов:</strong> При обновлении
+                RSS/Atom-лент, загрузке чистого режима чтения (<em>Clean Reader View</em>),
+                прослушивании/загрузке подкастов и открытии сайтов издателей в Chrome Custom Tabs.
+              </li>
+              <li>
+                <strong>GitHub Pages (<span class="mono">catalog.json</span>):</strong> При
+                периодической проверке обновлённых адресов лент в данном публичном каталоге.
+              </li>
+              <li>
+                <strong>Wiktionary REST API и Free Dictionary API:</strong> Только когда вы явно
+                запрашиваете определение слова внутри приложения. В Wikimedia Foundation
+                (Wiktionary) и/или Free Dictionary API отправляется только искомое слово.
+              </li>
+              <li>
+                <strong>Внешние словари:</strong> Cambridge Dictionary, eKalba, DWDS или
+                Грамота.ру открываются в Chrome Custom Tabs только по вашему явному нажатию.
+              </li>
+            </ul>
+          </section>
 
-        <section aria-labelledby="updates">
-          <h2 id="updates">8. Changes to This Policy</h2>
-          <p>
-            We may update this Privacy Policy if the app&rsquo;s functionality or applicable
-            legal requirements change. Any update will be published on this page with a revised
-            effective date and tracked publicly in our
-            <a href="https://github.com/vilniusdroid/grundnorm-catalog">GitHub repository</a>.
-          </p>
-        </section>
+          <section id="ru-5">
+            <h2>5. Подписки и платежи (Google Play Billing)</h2>
+            <p>
+              Все 7-дневные бесплатные пробные периоды, месячные и годовые подписки, а также
+              разовая покупка пожизненного доступа обрабатываются исключительно через
+              <strong>Google Play</strong> (Google Ireland Limited для пользователей из ЕЭЗ,
+              Великобритании и Швейцарии; Google LLC в остальных регионах).
+            </p>
+            <p>
+              Grundnorm Daily получает от клиента Google Play Billing на устройстве только
+              анонимные токены подтверждения статуса доступа для разблокировки функций. Мы никогда
+              не видим и не храним номера банковских карт, реквизиты счёта или платёжный адрес.
+              Обработка платежей регулируется
+              <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Политикой конфиденциальности Google</a>.
+            </p>
+          </section>
 
-        <section aria-labelledby="contact">
-          <h2 id="contact">9. Contact</h2>
-          <p>
-            Questions, privacy inquiries, or data deletion requests regarding support
-            correspondence may be directed to:
-          </p>
-          <p>
-            <strong>Grundnorm Daily</strong><br>
-            Email: <a href="mailto:grundnorm.daily@gmail.com">grundnorm.daily@gmail.com</a>
-          </p>
-        </section>
-      </article>
+          <section id="ru-6">
+            <h2>6. Ваши права по GDPR (Регламент ЕС 2016/679, ст. 15&ndash;22)</h2>
+            <p>
+              Если вы находитесь в Европейской экономической зоне (ЕЭЗ), Великобритании или
+              Швейцарии, вам гарантированы следующие права в отношении персональных данных:
+            </p>
+            <ul>
+              <li><strong>Право на доступ (ст. 15)</strong> и <strong>исправление данных (ст. 16)</strong>;</li>
+              <li><strong>Право на удаление (ст. 17):</strong> Вы можете удалить все локальные данные прямо на устройстве (очистив хранилище или удалив приложение) либо запросить у нас удаление вашей переписки со службой поддержки;</li>
+              <li><strong>Право на ограничение обработки (ст. 18)</strong> и <strong>возражение (ст. 21)</strong>;</li>
+              <li><strong>Право на переносимость данных (ст. 20):</strong> Встроенный экспорт в открытые форматы JSON и CSV;</li>
+              <li>
+                <strong>Право подать жалобу в надзорный орган (ст. 77):</strong> В Литве надзорным
+                органом является <strong>Государственная инспекция по защите данных</strong>
+                (<em>Valstybinė duomenų apsaugos inspekcija</em>),
+                <a href="https://vdai.lrv.lt/" rel="noopener noreferrer">vdai.lrv.lt</a>.
+              </li>
+            </ul>
+          </section>
+
+          <section id="ru-7">
+            <h2>7. Конфиденциальность детей, обновления и контакты</h2>
+            <p>
+              <strong>Конфиденциальность детей:</strong> Grundnorm Daily предназначено для широкой
+              аудитории читателей и не ориентировано на детей младше 13 лет (или младше 16 лет,
+              если применимо по законодательству страны ЕС). Поскольку приложение не требует
+              аккаунта и не собирает персональные данные, мы не собираем сведения о детях. Если
+              ребёнок направил нам личные данные по электронной почте или телефону, свяжитесь с
+              нами для их немедленного удаления.
+            </p>
+            <p>
+              <strong>Обновления политики:</strong> Существенные изменения публикуются на этой
+              странице с новой датой вступления в силу и отражаются в открытой истории изменений
+              <a href="https://github.com/vilniusdroid/grundnorm-catalog" rel="noopener noreferrer">репозитория GitHub</a>.
+            </p>
+            <p>
+              <strong>Контакты контролёра данных:</strong><br>
+              Grundnorm Daily (Литва, ЕС)<br>
+              Эл. почта: <a href="mailto:grundnorm.daily@gmail.com">grundnorm.daily@gmail.com</a><br>
+              Телефон: <a href="tel:+37066388185">+370 663 88185</a>
+            </p>
+          </section>
+        </article>
+      </div>
     </div>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>&copy; 2026 Grundnorm Daily</span>
+      <span data-i18n="footerCopy">&copy; 2026 Grundnorm Daily &middot; Lithuania, EU</span>
       <div class="footer-links">
-        <a href="index.html">Home</a>
-        <a href="privacy.html">Privacy</a>
-        <a href="terms.html">Terms</a>
-        <a href="catalog.json">Catalog</a>
-        <a href="https://github.com/vilniusdroid/grundnorm-catalog">GitHub</a>
-        <a href="mailto:grundnorm.daily@gmail.com">Contact</a>
+        <a href="./index.html" data-i18n="navHome">Home</a>
+        <a href="./privacy.html" data-i18n="navPrivacy">Privacy</a>
+        <a href="./terms.html" data-i18n="navTerms">Terms</a>
+        <a href="./catalog.json" data-i18n="navCatalog">Catalog</a>
+        <a href="https://github.com/vilniusdroid/grundnorm-catalog" rel="noopener noreferrer" data-i18n="footerGitHub">GitHub</a>
+        <a href="mailto:grundnorm.daily@gmail.com" data-i18n="footerContact">Contact</a>
       </div>
     </div>
   </footer>
+
+  <script src="./assets/site.js" defer></script>
 </body>
 </html>

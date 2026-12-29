@@ -1,554 +1,735 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#FAF9F6" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#09090B" media="(prefers-color-scheme: dark)">
-  <meta name="description" content="Terms of Service for Grundnorm Daily: independent RSS reader and podcast client, publisher rights, Wiktionary CC-BY-SA 4.0 attribution, subscriptions, and disclaimers.">
+  <meta name="description" content="Terms of Service for Grundnorm Daily: independent RSS reader and podcast player, publisher rights, Wiktionary CC-BY-SA 4.0 license, Google Play subscriptions, and EU consumer rights (Directive 2011/83/EU).">
   <title>Terms of Service — Grundnorm Daily</title>
+  <script>(function(){try{var t=localStorage.getItem('gd_theme');if(t==='light'||t==='dark'){document.documentElement.setAttribute('data-theme',t);}var m=location.search.match(/[?&]lang=(en|lt|ru)\b/i);var l=m?m[1].toLowerCase():localStorage.getItem('gd_lang');if(!l){var n=(navigator.language||'en').toLowerCase().slice(0,2);if(n==='lt'||n==='ru')l=n;}if(l==='en'||l==='lt'||l==='ru'){document.documentElement.setAttribute('data-lang',l);document.documentElement.setAttribute('lang',l);}}catch(_){}})();</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      color-scheme: light dark;
-      --bg: #FAF9F6;
-      --surface: #F3F1EC;
-      --fg: #18181B;
-      --muted: #52525B;
-      --border: #E2DFD7;
-      --accent: #1E3A5F;
-      --accent-hover: #142945;
-      --serif: "Newsreader", Georgia, "Times New Roman", serif;
-      --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      --measure: 680px;
-    }
-
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #09090B;
-        --surface: #121216;
-        --fg: #F4F4F5;
-        --muted: #A1A1AA;
-        --border: #27272A;
-        --accent: #7DA3D1;
-        --accent-hover: #A4C1E3;
-      }
-    }
-
-    *, *::before, *::after {
-      box-sizing: border-box;
-    }
-
-    html {
-      -webkit-text-size-adjust: 100%;
-    }
-
-    body {
-      margin: 0;
-      background-color: var(--bg);
-      color: var(--fg);
-      font-family: var(--sans);
-      font-size: 16px;
-      line-height: 1.72;
-      text-rendering: optimizeLegibility;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    .container {
-      max-width: var(--measure);
-      margin: 0 auto;
-      padding: 0 1.5rem;
-    }
-
-    a {
-      color: var(--accent);
-      text-decoration: underline;
-      text-decoration-thickness: 1px;
-      text-underline-offset: 0.2em;
-      transition: color 0.15s ease;
-    }
-
-    a:hover {
-      color: var(--accent-hover);
-    }
-
-    a:focus-visible {
-      outline: 2px solid var(--accent);
-      outline-offset: 3px;
-      border-radius: 2px;
-    }
-
-    /* Header & Navigation */
-    .site-header {
-      border-bottom: 1px solid var(--border);
-    }
-
-    .header-inner {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: baseline;
-      justify-content: space-between;
-      gap: 0.75rem 1.5rem;
-      padding: 1.35rem 0;
-    }
-
-    .brand {
-      font-family: var(--serif);
-      font-size: 1.25rem;
-      font-weight: 600;
-      letter-spacing: -0.01em;
-      color: var(--fg);
-      text-decoration: none;
-    }
-
-    .brand:hover {
-      color: var(--accent);
-    }
-
-    .site-nav {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 0.35rem 0.65rem;
-      font-size: 0.9rem;
-      font-weight: 500;
-    }
-
-    .site-nav a {
-      color: var(--muted);
-      text-decoration: none;
-      padding-bottom: 0.1rem;
-      border-bottom: 1px solid transparent;
-    }
-
-    .site-nav a:hover {
-      color: var(--fg);
-    }
-
-    .site-nav a[aria-current="page"] {
-      color: var(--accent);
-      border-bottom-color: var(--accent);
-    }
-
-    .nav-sep {
-      color: var(--border);
-      user-select: none;
-    }
-
-    /* Document Header */
-    main {
-      padding: 3.25rem 0 4rem;
-    }
-
-    .eyebrow {
-      font-size: 0.78rem;
-      font-weight: 600;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin: 0 0 0.75rem;
-    }
-
-    h1 {
-      font-family: var(--serif);
-      font-size: clamp(2rem, 4.5vw, 2.5rem);
-      font-weight: 500;
-      line-height: 1.18;
-      letter-spacing: -0.02em;
-      margin: 0 0 1rem;
-      color: var(--fg);
-    }
-
-    .doc-meta {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.4rem 1.5rem;
-      padding: 0.95rem 0;
-      margin-bottom: 2rem;
-      border-top: 1px solid var(--border);
-      border-bottom: 1px solid var(--border);
-      font-size: 0.875rem;
-      color: var(--muted);
-    }
-
-    .doc-meta strong {
-      color: var(--fg);
-      font-weight: 500;
-    }
-
-    /* Notice Box */
-    .notice-box {
-      background-color: var(--surface);
-      border: 1px solid var(--border);
-      border-left: 3px solid var(--accent);
-      padding: 1.2rem 1.4rem;
-      border-radius: 2px;
-      margin: 1.25rem 0;
-    }
-
-    .notice-box p {
-      font-size: 0.94rem;
-      margin: 0;
-    }
-
-    /* Sections */
-    article section {
-      padding: 1.85rem 0;
-      border-top: 1px solid var(--border);
-    }
-
-    article section:first-of-type {
-      border-top: none;
-      padding-top: 0;
-    }
-
-    h2 {
-      font-family: var(--serif);
-      font-size: 1.4rem;
-      font-weight: 500;
-      letter-spacing: -0.015em;
-      line-height: 1.3;
-      margin: 0 0 0.85rem;
-      color: var(--fg);
-    }
-
-    p {
-      margin: 0 0 1rem;
-    }
-
-    p:last-child {
-      margin-bottom: 0;
-    }
-
-    ul {
-      margin: 0 0 1rem;
-      padding-left: 1.25rem;
-    }
-
-    ul:last-child {
-      margin-bottom: 0;
-    }
-
-    li {
-      margin-bottom: 0.45rem;
-    }
-
-    li:last-child {
-      margin-bottom: 0;
-    }
-
-    .pricing-table {
-      width: 100%;
-      border-collapse: collapse;
-      margin: 1.1rem 0 1.25rem;
-      font-size: 0.93rem;
-    }
-
-    .pricing-table th,
-    .pricing-table td {
-      text-align: left;
-      padding: 0.7rem 0.75rem 0.7rem 0;
-      border-bottom: 1px solid var(--border);
-      vertical-align: top;
-    }
-
-    .pricing-table th {
-      font-weight: 600;
-      color: var(--fg);
-      border-bottom-color: var(--fg);
-    }
-
-    .pricing-table td {
-      color: var(--muted);
-    }
-
-    .pricing-table td:first-child {
-      color: var(--fg);
-      font-weight: 500;
-    }
-
-    .pricing-table td:nth-child(2) {
-      color: var(--fg);
-      white-space: nowrap;
-      font-weight: 500;
-    }
-
-    /* Footer */
-    .site-footer {
-      border-top: 1px solid var(--border);
-      padding: 2rem 0 3rem;
-      font-size: 0.85rem;
-      color: var(--muted);
-    }
-
-    .footer-inner {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: baseline;
-      gap: 0.75rem 1.5rem;
-    }
-
-    .footer-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.5rem 1.15rem;
-    }
-
-    .footer-links a {
-      color: var(--muted);
-      text-decoration: none;
-    }
-
-    .footer-links a:hover {
-      color: var(--fg);
-      text-decoration: underline;
-    }
-
-    @media (max-width: 560px) {
-      main {
-        padding: 2.25rem 0 3rem;
-      }
-
-      .pricing-table td:nth-child(2) {
-        white-space: normal;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="./assets/site.css">
 </head>
-<body>
+<body data-page="terms">
+  <a class="skip-link" href="#main-content" data-i18n="skipToContent">Skip to content</a>
+
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="index.html">Grundnorm Daily</a>
+      <a class="brand" href="./index.html">
+        <span class="brand-monogram" aria-hidden="true">GD</span>
+        <span class="brand-name">Grundnorm Daily</span>
+      </a>
+
       <nav class="site-nav" aria-label="Primary navigation">
-        <a href="index.html">Home</a>
+        <a href="./index.html" data-i18n="navHome">Home</a>
         <span class="nav-sep" aria-hidden="true">&middot;</span>
-        <a href="privacy.html">Privacy</a>
+        <a href="./privacy.html" data-i18n="navPrivacy">Privacy</a>
         <span class="nav-sep" aria-hidden="true">&middot;</span>
-        <a href="terms.html" aria-current="page">Terms</a>
+        <a href="./terms.html" aria-current="page" data-i18n="navTerms">Terms</a>
         <span class="nav-sep" aria-hidden="true">&middot;</span>
-        <a href="catalog.json">Catalog</a>
+        <a href="./catalog.json" data-i18n="navCatalog">Catalog</a>
       </nav>
+
+      <div class="header-controls">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-set-lang="lt" aria-pressed="false">LT</button>
+          <button type="button" class="lang-btn" data-set-lang="ru" aria-pressed="false">RU</button>
+        </div>
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
     </div>
   </header>
 
-  <main>
-    <div class="container">
-      <p class="eyebrow">Legal &amp; Licensing</p>
-      <h1>Terms of Service</h1>
-      <div class="doc-meta">
-        <span><strong>Effective Date:</strong> December 29, 2026</span>
-        <span><strong>Last Updated:</strong> December 29, 2026</span>
-        <span><strong>Contact:</strong> <a href="mailto:grundnorm.daily@gmail.com">grundnorm.daily@gmail.com</a></span>
-      </div>
+  <main id="main-content">
+    <!-- ENGLISH -->
+    <div class="lang-pane" data-lang="en">
+      <div class="prose-container">
+        <p class="eyebrow">Legal, Licensing &amp; EU Consumer Terms</p>
+        <h1>Terms of Service</h1>
+        <div class="doc-meta">
+          <span><strong>Effective Date:</strong> December 29, 2026</span>
+          <span><strong>Governing Law:</strong> Republic of Lithuania &amp; EU Law</span>
+          <span><strong>Contact:</strong> <a href="mailto:grundnorm.daily@gmail.com">grundnorm.daily@gmail.com</a> &middot; <a href="tel:+37066388185">+370 663 88185</a></span>
+        </div>
 
-      <article>
-        <section aria-labelledby="service-description">
-          <h2 id="service-description">1. Service Description</h2>
-          <p>
-            By downloading or using <strong>Grundnorm Daily</strong>, you agree to these Terms
-            of Service. Grundnorm Daily is an independent Android RSS/Atom feed reader, podcast
-            player, and personal vocabulary study utility.
-          </p>
-          <p>
-            Grundnorm Daily functions strictly as a reader client that connects your device
-            directly to publicly published feeds and audio enclosures. Grundnorm Daily does
-            <strong>not</strong> author, edit, host, verify, endorse, or claim ownership over
-            any third-party news articles, commentary, academic posts, or podcasts displayed or
-            played within the application.
-          </p>
-        </section>
+        <nav class="toc-box" aria-label="Table of contents">
+          <p class="toc-title">Contents</p>
+          <ol class="toc-list">
+            <li><a href="#en-1">Nature of the Service</a></li>
+            <li><a href="#en-2">Intellectual Property &amp; Publisher Attribution</a></li>
+            <li><a href="#en-3">Dictionary &amp; Open Content Licenses</a></li>
+            <li><a href="#en-4">Subscriptions, Free Trial, Pricing &amp; Auto-Renewal</a></li>
+            <li><a href="#en-5">EU Consumer Rights, 14-Day Right of Withdrawal &amp; Refunds</a></li>
+            <li><a href="#en-6">No Professional Advice Disclaimer</a></li>
+            <li><a href="#en-7">Service Availability, Liability Limits &amp; Governing Law</a></li>
+          </ol>
+        </nav>
 
-        <section aria-labelledby="publisher-rights">
-          <h2 id="publisher-rights">2. Publisher Rights, Attribution &amp; Paywalls</h2>
-          <p>
-            All articles, headlines, excerpts, images, and podcast episodes remain the sole
-            intellectual property and copyright of their respective publishers, journalists, and
-            creators. Every feed item in Grundnorm Daily is attributed to its original source
-            with direct links to the publisher&rsquo;s website.
-          </p>
-          <ul>
-            <li>
-              <strong>Official feeds only:</strong> The curated catalog references official
-              RSS and Atom endpoints published by their respective organizations.
-            </li>
-            <li>
-              <strong>No paywall bypassing:</strong> Grundnorm Daily never circumvents,
-              removes, or bypasses publisher paywalls or access controls. Paywalled sources are
-              clearly labeled and open directly on the publisher&rsquo;s official website via
-              Chrome Custom Tabs so you can sign in or subscribe directly with the publisher.
-            </li>
-            <li>
-              <strong>Publisher requests:</strong> Any publisher or rights holder wishing to
-              update a feed URL, adjust metadata, or request removal from the curated catalog
-              may contact
-              <a href="mailto:grundnorm.daily@gmail.com">grundnorm.daily@gmail.com</a>.
-            </li>
-          </ul>
-        </section>
-
-        <section aria-labelledby="dictionary-attribution">
-          <h2 id="dictionary-attribution">3. Dictionary &amp; Reference Attribution</h2>
-          <p>
-            In-app word lookups retrieve definitions directly from third-party linguistic
-            references:
-          </p>
-          <ul>
-            <li>
-              <strong>Wiktionary:</strong> Definitions and lexical data retrieved from
-              Wiktionary (a project of the Wikimedia Foundation) are licensed under the
-              <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener noreferrer">Creative Commons Attribution-ShareAlike 4.0 International License (CC-BY-SA 4.0)</a>.
-            </li>
-            <li>
-              <strong>Free Dictionary API:</strong> English fallback definitions may also be
-              retrieved from the Free Dictionary API, subject to its upstream licensing and
-              availability.
-            </li>
-            <li>
-              <strong>External dictionary links:</strong> Optional links to external reference
-              websites (such as Cambridge Dictionary, eKalba, DWDS, and Gramota.ru) open
-              outside the app and are governed by those websites&rsquo; own terms.
-            </li>
-          </ul>
-        </section>
-
-        <section aria-labelledby="subscriptions">
-          <h2 id="subscriptions">4. Subscriptions, 7-Day Free Trial &amp; Lifetime Unlock</h2>
-          <p>
-            Grundnorm Daily offers optional paid plans processed exclusively through
-            <strong>Google Play Billing</strong>:
-          </p>
-
-          <table class="pricing-table" aria-label="Grundnorm Daily pricing plans">
-            <thead>
-              <tr>
-                <th>Plan</th>
-                <th>Price</th>
-                <th>Billing Terms</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>Monthly</td>
-                <td>&euro;1.99 / month</td>
-                <td>Auto-renewing monthly subscription; eligible new subscribers may start with a 7-day free trial.</td>
-              </tr>
-              <tr>
-                <td>Annual</td>
-                <td>&euro;14.99 / year</td>
-                <td>Auto-renewing yearly subscription; eligible new subscribers may start with a 7-day free trial.</td>
-              </tr>
-              <tr>
-                <td>Lifetime Unlock</td>
-                <td>&euro;29.99 one-time</td>
-                <td>Single non-renewing purchase granting permanent access to unlocked features.</td>
-              </tr>
-            </tbody>
-          </table>
-
-          <p>
-            <em>Prices are stated in EUR; exact local currency pricing and applicable taxes are
-            confirmed on the Google Play checkout screen before purchase.</em>
-          </p>
-          <ul>
-            <li>
-              <strong>Free trial &amp; auto-renewal:</strong> If you start a 7-day free trial,
-              your subscription will automatically convert into a paid, auto-renewing
-              subscription at the end of the trial period unless you cancel at least
-              <strong>24 hours before renewal</strong>. Paid subscriptions renew automatically
-              for the same period unless cancelled at least 24 hours before the end of the
-              current billing cycle.
-            </li>
-            <li>
-              <strong>Managing or cancelling:</strong> You can manage or cancel your
-              subscription at any time in <strong>Google Play Store &rarr; Profile &rarr;
-              Payments &amp; subscriptions &rarr; Subscriptions</strong>. Uninstalling the app
-              does not cancel an active Google Play subscription.
-            </li>
-            <li>
-              <strong>Refunds:</strong> All payments and refund requests are handled by Google
-              LLC in accordance with
-              <a href="https://support.google.com/googleplay/answer/2479637" rel="noopener noreferrer">Google Play&rsquo;s refund policies</a>,
-              without limiting any mandatory statutory consumer rights under applicable law.
-            </li>
-          </ul>
-        </section>
-
-        <section aria-labelledby="no-advice">
-          <h2 id="no-advice">5. No Professional Advice Disclaimer</h2>
-          <div class="notice-box">
+        <article class="legal-article">
+          <section id="en-1">
+            <h2>1. Nature of the Service</h2>
             <p>
-              Content accessed through Grundnorm Daily across <strong>Law, Politics &amp;
-              Global Affairs, Medicine, Natural Sciences, and Tech &amp; Engineering</strong>&mdash;as
-              well as dictionary definitions and personal flashcards&mdash;is provided strictly
-              for <strong>general informational, educational, and language-study
-              purposes</strong>. Nothing in the app constitutes legal advice, medical advice,
-              clinical guidance, financial advice, or any other regulated professional advice.
-              Always consult a qualified lawyer, physician, or licensed professional regarding
-              specific legal, medical, or financial questions.
+              By installing or using <strong>Grundnorm Daily</strong>, you agree to these Terms of
+              Service. Grundnorm Daily is an independent RSS/Atom feed reader, podcast player, and
+              personal vocabulary study utility for Android.
             </p>
-          </div>
-        </section>
+            <p>
+              Grundnorm Daily is <strong>not</strong> a news agency or publisher. It acts strictly
+              as a local client connecting your device to publicly available publisher feeds and
+              audio enclosures, and does not author, edit, verify, or endorse third-party
+              journalism, research, or commentary.
+            </p>
+          </section>
 
-        <section aria-labelledby="acceptable-use">
-          <h2 id="acceptable-use">6. User Responsibilities &amp; Custom Feeds</h2>
-          <p>
-            You are responsible for any custom RSS/Atom feed URLs you manually add to the
-            application and for respecting applicable copyright and publisher terms when
-            saving, quoting, or exporting your personal highlights and notes.
-          </p>
-        </section>
+          <section id="en-2">
+            <h2>2. Intellectual Property &amp; Publisher Attribution</h2>
+            <p>
+              All articles, headlines, summaries, images, and podcast audio remain the exclusive
+              intellectual property of their respective publishers and authors. Every item in
+              Grundnorm Daily clearly attributes its original source and links directly to the
+              publisher&rsquo;s website.
+            </p>
+            <ul>
+              <li>
+                <strong>No paywall bypassing:</strong> Grundnorm Daily never circumvents, strips,
+                or bypasses publisher paywalls. Paywalled publications are clearly labeled and open
+                directly on the publisher&rsquo;s official website in Chrome Custom Tabs using your
+                own browser session or publisher subscription.
+              </li>
+              <li>
+                <strong>Publisher inquiries:</strong> Publishers wishing to update, correct, or
+                remove a feed URL from the curated catalog may contact
+                <a href="mailto:grundnorm.daily@gmail.com">grundnorm.daily@gmail.com</a> or call
+                <a href="tel:+37066388185">+370 663 88185</a>.
+              </li>
+            </ul>
+          </section>
 
-        <section aria-labelledby="disclaimers">
-          <h2 id="disclaimers">7. Availability &amp; Limitation of Liability</h2>
-          <p>
-            Grundnorm Daily is provided on an &ldquo;as is&rdquo; and &ldquo;as available&rdquo;
-            basis. Because external RSS feeds, podcast hosts, and dictionary APIs are operated by
-            independent third parties, we cannot guarantee uninterrupted availability, accuracy,
-            or continued operation of any third-party source.
-          </p>
-          <p>
-            To the maximum extent permitted by applicable law, the developer of Grundnorm Daily
-            shall not be liable for any indirect, incidental, or consequential damages arising
-            from your use of the app or reliance on third-party content. Nothing in these Terms
-            excludes or limits liability that cannot legally be excluded or limited under
-            applicable EU or national consumer protection law.
-          </p>
-        </section>
+          <section id="en-3">
+            <h2>3. Dictionary &amp; Open Content Licenses</h2>
+            <p>
+              In-app word lookups retrieve definitions directly from open linguistic references:
+            </p>
+            <ul>
+              <li>
+                <strong>Wiktionary:</strong> Definitions and lexical data retrieved from
+                Wiktionary (Wikimedia Foundation) are licensed under the
+                <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener noreferrer">Creative Commons Attribution-ShareAlike 4.0 International License (CC-BY-SA 4.0)</a>.
+              </li>
+              <li>
+                <strong>Free Dictionary API:</strong> Additional English definitions may be
+                retrieved from the Free Dictionary API under its upstream open license.
+              </li>
+              <li>
+                <strong>External dictionaries:</strong> Shortcuts to external websites (such as
+                Cambridge Dictionary, eKalba, DWDS, and Gramota.ru) open outside the app under
+                those providers&rsquo; own terms.
+              </li>
+            </ul>
+          </section>
 
-        <section aria-labelledby="changes-contact">
-          <h2 id="changes-contact">8. Changes to These Terms &amp; Contact</h2>
-          <p>
-            We may revise these Terms of Service from time to time. Updated terms will be posted
-            on this page with a new effective date. Continued use of the application after
-            changes take effect constitutes acceptance of the revised Terms.
-          </p>
-          <p>
-            For questions, publisher inquiries, or support, contact:<br>
-            <strong>Grundnorm Daily</strong> &mdash;
-            <a href="mailto:grundnorm.daily@gmail.com">grundnorm.daily@gmail.com</a>
-          </p>
-        </section>
-      </article>
+          <section id="en-4">
+            <h2>4. Subscriptions, Free Trial, Pricing &amp; Auto-Renewal</h2>
+            <p>
+              Grundnorm Daily offers optional paid plans billed securely through
+              <strong>Google Play</strong>. Prices below are inclusive of applicable EU VAT as
+              displayed in Google Play at checkout:
+            </p>
+
+            <table class="data-table tabular" aria-label="Pricing and billing terms">
+              <thead>
+                <tr>
+                  <th>Plan</th>
+                  <th>Price (incl. EU VAT)</th>
+                  <th>Billing &amp; Trial Terms</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Monthly</td>
+                  <td>&euro;1.99 / month</td>
+                  <td>7-day free trial for eligible new subscribers, then auto-renews monthly.</td>
+                </tr>
+                <tr>
+                  <td>Annual</td>
+                  <td>&euro;14.99 / year</td>
+                  <td>7-day free trial for eligible new subscribers, then auto-renews annually.</td>
+                </tr>
+                <tr>
+                  <td>Lifetime Unlock</td>
+                  <td>&euro;29.99 one-time</td>
+                  <td>Single non-renewing purchase granting permanent access to paid features.</td>
+                </tr>
+              </tbody>
+            </table>
+
+            <ul>
+              <li>
+                <strong>Auto-renewal &amp; cancellation:</strong> Subscriptions renew automatically
+                via Google Play unless cancelled at least <strong>24 hours before the end of the
+                7-day free trial or current billing period</strong>.
+              </li>
+              <li>
+                <strong>How to cancel:</strong> Manage or cancel anytime in
+                <strong>Google Play &rarr; Payments &amp; subscriptions &rarr; Subscriptions</strong>.
+                <strong>Uninstalling the app does not cancel a subscription.</strong>
+              </li>
+            </ul>
+          </section>
+
+          <section id="en-5">
+            <h2>5. EU Consumer Rights, 14-Day Right of Withdrawal &amp; Refunds (Directive 2011/83/EU)</h2>
+            <p>
+              We respect all mandatory European Union consumer protection rules under
+              <strong>Directive 2011/83/EU</strong>:
+            </p>
+            <ul>
+              <li>
+                <strong>7-Day Free Trial:</strong> You can cancel anytime during the 7-day free
+                trial with <strong>&euro;0 charged</strong>.
+              </li>
+              <li>
+                <strong>Google Play Refunds (within 48 hours):</strong> Within 48 hours of a
+                charge, you can request a refund directly through Google Play&rsquo;s order history
+                at
+                <a href="https://play.google.com/store/account/orderhistory" rel="noopener noreferrer">play.google.com/store/account/orderhistory</a>.
+              </li>
+              <li>
+                <strong>EU 14-Day Right of Withdrawal:</strong> Under EU consumer law, consumers
+                generally have a 14-day right of withdrawal for digital services. Where immediate
+                access to digital content or features is requested upon checkout, Google
+                Play&rsquo;s checkout disclosure regarding waiver of the statutory withdrawal
+                period applies. Regardless, for any billing error, accidental renewal, or defective
+                service, please contact us at
+                <a href="mailto:grundnorm.daily@gmail.com">grundnorm.daily@gmail.com</a> or
+                <a href="tel:+37066388185">+370 663 88185</a> (including your Google Play order
+                <span class="mono">GPA.</span> number) for prompt review and assistance.
+              </li>
+              <li>
+                <strong>Consumer Dispute Resolution:</strong> If a dispute cannot be resolved
+                directly with us, EU consumers may contact the
+                <strong>State Consumer Rights Protection Authority in Lithuania</strong>
+                (<em>Valstybinė vartotojų teisių apsaugos tarnyba</em>,
+                <a href="https://vvtat.lrv.lt/" rel="noopener noreferrer">vvtat.lrv.lt</a>) or
+                their local national consumer protection authority.
+              </li>
+            </ul>
+          </section>
+
+          <section id="en-6">
+            <h2>6. No Professional Advice Disclaimer</h2>
+            <div class="notice-box">
+              <p>
+                Content displayed from third-party sources across <strong>Law, Politics &amp;
+                Global Affairs, Medicine, Natural Sciences, and Tech &amp; Engineering</strong>, as
+                well as dictionary definitions and personal study flashcards, is provided strictly
+                for <strong>informational and educational study purposes</strong>. Nothing in
+                Grundnorm Daily constitutes legal, medical, clinical, financial, or other
+                professional advice. Always consult a qualified lawyer, physician, or licensed
+                professional regarding specific legal, medical, or financial matters.
+              </p>
+            </div>
+          </section>
+
+          <section id="en-7">
+            <h2>7. Service Availability, Liability Limits &amp; Governing Law</h2>
+            <p>
+              <strong>Availability:</strong> Grundnorm Daily is provided &ldquo;as is&rdquo; and
+              &ldquo;as available.&rdquo; Because external RSS feeds, podcast hosts, and dictionary
+              APIs are operated by independent third parties, we cannot guarantee uninterrupted
+              availability of any external source.
+            </p>
+            <p>
+              <strong>Liability limits:</strong> To the maximum extent permitted by law, the
+              developer shall not be liable for indirect or consequential damages arising from
+              third-party content or feed interruptions. Nothing in these Terms limits liability
+              for intent, gross negligence, or any mandatory statutory consumer rights under EU or
+              Lithuanian law.
+            </p>
+            <p>
+              <strong>Governing law:</strong> These Terms are governed by the laws of the
+              <strong>Republic of Lithuania</strong> and mandatory <strong>European Union consumer
+              protection laws</strong>, which are never limited by these Terms.
+            </p>
+            <p>
+              <strong>Contact:</strong><br>
+              Grundnorm Daily (Lithuania, EU)<br>
+              Email: <a href="mailto:grundnorm.daily@gmail.com">grundnorm.daily@gmail.com</a> &middot;
+              Phone: <a href="tel:+37066388185">+370 663 88185</a>
+            </p>
+          </section>
+        </article>
+      </div>
+    </div>
+
+    <!-- LITHUANIAN -->
+    <div class="lang-pane" data-lang="lt">
+      <div class="prose-container">
+        <p class="eyebrow">Teisinė informacija, licencijos ir ES vartotojų teisės</p>
+        <h1>Naudojimosi sąlygos</h1>
+        <div class="doc-meta">
+          <span><strong>Įsigaliojimo data:</strong> 2026 m. gruodžio 29 d.</span>
+          <span><strong>Taikytina teisė:</strong> Lietuvos Respublikos ir ES teisė</span>
+          <span><strong>Kontaktai:</strong> <a href="mailto:grundnorm.daily@gmail.com">grundnorm.daily@gmail.com</a> &middot; <a href="tel:+37066388185">+370 663 88185</a></span>
+        </div>
+
+        <nav class="toc-box" aria-label="Turinys">
+          <p class="toc-title">Turinys</p>
+          <ol class="toc-list">
+            <li><a href="#lt-1">Paslaugos pobūdis</a></li>
+            <li><a href="#lt-2">Intelektinė nuosavybė ir leidėjų nurodymas</a></li>
+            <li><a href="#lt-3">Žodynų ir atvirojo turinio licencijos</a></li>
+            <li><a href="#lt-4">Prenumeratos, nemokamas bandymas, kainos ir automatinis pratęsimas</a></li>
+            <li><a href="#lt-5">ES vartotojų teisės, 14 dienų atsisakymo teisė ir pinigų grąžinimas</a></li>
+            <li><a href="#lt-6">Atsisakymas dėl profesinių konsultacijų</a></li>
+            <li><a href="#lt-7">Paslaugos prieinamumas, atsakomybės ribos ir taikytina teisė</a></li>
+          </ol>
+        </nav>
+
+        <article class="legal-article">
+          <section id="lt-1">
+            <h2>1. Paslaugos pobūdis</h2>
+            <p>
+              Įsidiegdami ar naudodamiesi <strong>„Grundnorm Daily“</strong>, sutinkate su šiomis
+              Naudojimosi sąlygomis. „Grundnorm Daily“ yra nepriklausoma RSS/Atom srautų skaityklė,
+              tinklalaidžių grotuvas ir asmeninio žodyno mokymosi priemonė „Android“ įrenginiams.
+            </p>
+            <p>
+              „Grundnorm Daily“ <strong>nėra</strong> naujienų agentūra ar leidėjas. Programėlė
+              veikia tik kaip kliento programa, tiesiogiai jungianti jūsų įrenginį prie viešai
+              skelbiamų leidėjų srautų ir garso įrašų, ir nekuria, neredaguoja bei netvirtina
+              trečiųjų šalių žurnalistinio ar mokslinio turinio.
+            </p>
+          </section>
+
+          <section id="lt-2">
+            <h2>2. Intelektinė nuosavybė ir leidėjų nurodymas</h2>
+            <p>
+              Visi straipsniai, antraštės, santraukos, nuotraukos ir tinklalaidžių garso įrašai
+              lieka išskirtinė atitinkamų leidėjų ir autorių intelektinė nuosavybė. Kiekvienas
+              įrašas programėlėje aiškiai nurodo originalų šaltinį ir veda tiesiogiai į leidėjo
+              svetainę.
+            </p>
+            <ul>
+              <li>
+                <strong>Mokamo turinio ribojimai neapeinami:</strong> „Grundnorm Daily“ niekada
+                neapeina ir nešalina leidėjų mokamo turinio užtvarų (<em>paywall</em>). Mokami
+                leidiniai yra aiškiai pažymėti ir atveriami tiesiogiai leidėjo svetainėje per
+                „Chrome Custom Tabs“, naudojant jūsų pačių naršyklės sesiją ar prenumeratą.
+              </li>
+              <li>
+                <strong>Leidėjų užklausos:</strong> Leidėjai, norintys atnaujinti, patikslinti ar
+                pašalinti srauto nuorodą iš katalogo, gali susisiekti el. paštu
+                <a href="mailto:grundnorm.daily@gmail.com">grundnorm.daily@gmail.com</a> arba
+                telefonu <a href="tel:+37066388185">+370 663 88185</a>.
+              </li>
+            </ul>
+          </section>
+
+          <section id="lt-3">
+            <h2>3. Žodynų ir atvirojo turinio licencijos</h2>
+            <p>
+              Programėlėje integruota žodžių paieška naudoja atvirus kalbinius šaltinius:
+            </p>
+            <ul>
+              <li>
+                <strong>„Wiktionary“:</strong> Iš „Wiktionary“ („Wikimedia Foundation“) gaunamos
+                apibrėžtys licencijuojamos pagal
+                <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener noreferrer">„Creative Commons Attribution-ShareAlike 4.0 International“ (CC-BY-SA 4.0)</a>
+                licenciją.
+              </li>
+              <li>
+                <strong>„Free Dictionary API“:</strong> Papildomos anglų kalbos apibrėžtys gali
+                būti gaunamos iš „Free Dictionary API“ pagal jos atvirąją licenciją.
+              </li>
+              <li>
+                <strong>Išoriniai žodynai:</strong> Nuorodos į „Cambridge Dictionary“, „eKalba“,
+                „DWDS“ ar „Gramota.ru“ atveriamos už programėlės ribų pagal tų svetainių sąlygas.
+              </li>
+            </ul>
+          </section>
+
+          <section id="lt-4">
+            <h2>4. Prenumeratos, nemokamas bandymas, kainos ir automatinis pratęsimas</h2>
+            <p>
+              „Grundnorm Daily“ siūlo pasirenkamus mokamus planus, apmokamus per
+              <strong>„Google Play“</strong>. Nurodytos kainos apima taikomą ES PVM, kaip pateikiama
+              „Google Play“ atsiskaitymo lange:
+            </p>
+
+            <table class="data-table tabular" aria-label="Kainos ir atsiskaitymo sąlygos">
+              <thead>
+                <tr>
+                  <th>Planas</th>
+                  <th>Kaina (su ES PVM)</th>
+                  <th>Atsiskaitymo ir bandymo sąlygos</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Mėnesinė</td>
+                  <td>1,99 &euro; / mėn.</td>
+                  <td>7 dienų nemokamas bandymas naujiems prenumeratoriams, vėliau pratęsiama kas mėnesį.</td>
+                </tr>
+                <tr>
+                  <td>Metinė</td>
+                  <td>14,99 &euro; / metus</td>
+                  <td>7 dienų nemokamas bandymas naujiems prenumeratoriams, vėliau pratęsiama kas metus.</td>
+                </tr>
+                <tr>
+                  <td>Neribota prieiga</td>
+                  <td>29,99 &euro; vienkartinis</td>
+                  <td>Vienkartinis neatsinaujinantis mokėjimas už nuolatinę prieigą.</td>
+                </tr>
+              </tbody>
+            </table>
+
+            <ul>
+              <li>
+                <strong>Automatinis pratęsimas ir atšaukimas:</strong> Prenumeratos automatiškai
+                pratęsiamos per „Google Play“, nebent atšaukiamos likus ne mažiau kaip
+                <strong>24 valandoms iki 7 dienų bandomojo ar einamojo mokėjimo laikotarpio
+                pabaigos</strong>.
+              </li>
+              <li>
+                <strong>Kaip atšaukti:</strong> Prenumeratą bet kada galite valdyti ar atšaukti
+                skiltyje <strong>„Google Play“ &rarr; Mokėjimai ir prenumeratos &rarr;
+                Prenumeratos</strong>. <strong>Programėlės išdiegimas prenumeratos
+                neatšaukia.</strong>
+              </li>
+            </ul>
+          </section>
+
+          <section id="lt-5">
+            <h2>5. ES vartotojų teisės, 14 dienų atsisakymo teisė ir pinigų grąžinimas (Direktyva 2011/83/ES)</h2>
+            <p>
+              Gerbiame visas privalomas Europos Sąjungos vartotojų apsaugos taisykles pagal
+              <strong>Direktyvą 2011/83/ES</strong>:
+            </p>
+            <ul>
+              <li>
+                <strong>7 dienų nemokamas bandymas:</strong> Galite atšaukti bet kada per 7 dienų
+                bandomąjį laikotarpį &ndash; bus nuskaičiuota <strong>0 &euro;</strong>.
+              </li>
+              <li>
+                <strong>„Google Play“ grąžinimai (per 48 val.):</strong> Per 48 valandas nuo
+                pirkimo pinigų grąžinimo galite prašyti tiesiogiai „Google Play“ užsakymų
+                istorijoje adresu
+                <a href="https://play.google.com/store/account/orderhistory" rel="noopener noreferrer">play.google.com/store/account/orderhistory</a>.
+              </li>
+              <li>
+                <strong>14 dienų ES sutarties atsisakymo teisė:</strong> Pagal ES vartotojų teisę
+                skaitmeninėms paslaugoms taikoma 14 dienų atsisakymo teisė. Kai pirkimo metu
+                prašoma nedelsiant suteikti skaitmeninę prieigą, taikomas „Google Play“
+                atsiskaitymo lange pateikiamas pranešimas dėl atsisakymo teisės. Bet kokiu atveju,
+                įvykus mokėjimo klaidai, netyčiniam pratęsimui ar paslaugos trikdžiui, susisiekite
+                su mumis el. paštu
+                <a href="mailto:grundnorm.daily@gmail.com">grundnorm.daily@gmail.com</a> arba
+                telefonu <a href="tel:+37066388185">+370 663 88185</a> (nurodydami „Google Play“
+                užsakymo <span class="mono">GPA.</span> numerį) dėl skubios peržiūros ir pagalbos.
+              </li>
+              <li>
+                <strong>Vartotojų ginčų sprendimas:</strong> Jei ginčo nepavyksta išspręsti
+                tiesiogiai su mumis, vartotojai gali kreiptis į
+                <strong>Valstybinę vartotojų teisių apsaugos tarnybą</strong>
+                (<a href="https://vvtat.lrv.lt/" rel="noopener noreferrer">vvtat.lrv.lt</a>) arba
+                savo šalies nacionalinę vartotojų teisių apsaugos instituciją.
+              </li>
+            </ul>
+          </section>
+
+          <section id="lt-6">
+            <h2>6. Atsisakymas dėl profesinių konsultacijų</h2>
+            <div class="notice-box">
+              <p>
+                Trečiųjų šalių šaltinių turinys <strong>teisės, politikos, medicinos, gamtos mokslų
+                ir technologijų</strong> srityse, taip pat žodyno apibrėžtys bei mokymosi kortelės
+                pateikiami tik <strong>informaciniais ir švietimo tikslais</strong>. Niekas
+                programėlėje „Grundnorm Daily“ nelaikoma teisine, medicinine, finansine ar kita
+                profesine konsultacija. Dėl konkrečių teisinių, sveikatos ar finansinių klausimų
+                visada kreipkitės į kvalifikuotą teisininką, gydytoją ar kitą specialistą.
+              </p>
+            </div>
+          </section>
+
+          <section id="lt-7">
+            <h2>7. Paslaugos prieinamumas, atsakomybės ribos ir taikytina teisė</h2>
+            <p>
+              <strong>Prieinamumas:</strong> „Grundnorm Daily“ teikiama tokia, kokia yra
+              (<em>„as is“</em>). Kadangi išorinius RSS srautus, tinklalaidžių serverius ir žodynų
+              API valdo nepriklausomos trečiosios šalys, negalime garantuoti nepertraukiamo jų
+              veikimo.
+            </p>
+            <p>
+              <strong>Atsakomybės ribos:</strong> Kiek leidžia įstatymai, kūrėjas neatsako už
+              netiesioginius nuostolius dėl trečiųjų šalių turinio ar išorinių srautų sutrikimų.
+              Šios Sąlygos jokiu būdu neriboja atsakomybės už tyčią, didelį neatsargumą ar
+              privalomų vartotojų teisių pagal Lietuvos ir ES teisę.
+            </p>
+            <p>
+              <strong>Taikytina teisė:</strong> Šioms Sąlygoms taikoma <strong>Lietuvos
+              Respublikos teisė</strong> ir privalomos <strong>Europos Sąjungos vartotojų apsaugos
+              normos</strong>, kurių šios Sąlygos niekada neapriboja.
+            </p>
+            <p>
+              <strong>Kontaktai:</strong><br>
+              „Grundnorm Daily“ (Lietuva, ES)<br>
+              El. paštas: <a href="mailto:grundnorm.daily@gmail.com">grundnorm.daily@gmail.com</a> &middot;
+              Telefonas: <a href="tel:+37066388185">+370 663 88185</a>
+            </p>
+          </section>
+        </article>
+      </div>
+    </div>
+
+    <!-- RUSSIAN -->
+    <div class="lang-pane" data-lang="ru">
+      <div class="prose-container">
+        <p class="eyebrow">Правовая информация, лицензии и права потребителей ЕС</p>
+        <h1>Условия использования</h1>
+        <div class="doc-meta">
+          <span><strong>Дата вступления в силу:</strong> 29 декабря 2026 г.</span>
+          <span><strong>Применимое право:</strong> Литовская Республика и право ЕС</span>
+          <span><strong>Контакты:</strong> <a href="mailto:grundnorm.daily@gmail.com">grundnorm.daily@gmail.com</a> &middot; <a href="tel:+37066388185">+370 663 88185</a></span>
+        </div>
+
+        <nav class="toc-box" aria-label="Содержание">
+          <p class="toc-title">Содержание</p>
+          <ol class="toc-list">
+            <li><a href="#ru-1">Характер сервиса</a></li>
+            <li><a href="#ru-2">Интеллектуальная собственность и указание издателей</a></li>
+            <li><a href="#ru-3">Лицензии словарей и открытого контента</a></li>
+            <li><a href="#ru-4">Подписки, пробный период, цены и автопродление</a></li>
+            <li><a href="#ru-5">Права потребителей ЕС, 14-дневное право отказа и возвраты</a></li>
+            <li><a href="#ru-6">Отказ от профессиональных консультаций</a></li>
+            <li><a href="#ru-7">Доступность сервиса, ограничение ответственности и применимое право</a></li>
+          </ol>
+        </nav>
+
+        <article class="legal-article">
+          <section id="ru-1">
+            <h2>1. Характер сервиса</h2>
+            <p>
+              Устанавливая или используя <strong>Grundnorm Daily</strong>, вы соглашаетесь с
+              настоящими Условиями использования. Grundnorm Daily &mdash; независимый клиент для
+              чтения RSS/Atom-лент, прослушивания подкастов и ведения личного словаря на Android.
+            </p>
+            <p>
+              Grundnorm Daily <strong>не</strong> является информационным агентством или
+              издательством. Приложение выступает исключительно в роли локального клиента,
+              подключающего ваше устройство к публично доступным фидам издателей, и не создаёт, не
+              редактирует и не одобряет материалы третьих сторон.
+            </p>
+          </section>
+
+          <section id="ru-2">
+            <h2>2. Интеллектуальная собственность и указание издателей</h2>
+            <p>
+              Все статьи, заголовки, краткие описания, изображения и аудиозаписи подкастов остаются
+              исключительной интеллектуальной собственностью соответствующих издателей и авторов.
+              Каждая публикация в Grundnorm Daily содержит указание первоисточника и прямую ссылку
+              на сайт издателя.
+            </p>
+            <ul>
+              <li>
+                <strong>Никакого обхода пейволлов:</strong> Grundnorm Daily никогда не обходит и не
+                снимает ограничения платного доступа. Издания с платной подпиской чётко отмечены и
+                открываются напрямую на официальном сайте издателя через Chrome Custom Tabs с вашей
+                собственной браузерной сессией или подпиской.
+              </li>
+              <li>
+                <strong>Запросы издателей:</strong> Издатели, желающие обновить, уточнить или
+                удалить URL своей ленты из каталога, могут обратиться на
+                <a href="mailto:grundnorm.daily@gmail.com">grundnorm.daily@gmail.com</a> или по
+                телефону <a href="tel:+37066388185">+370 663 88185</a>.
+              </li>
+            </ul>
+          </section>
+
+          <section id="ru-3">
+            <h2>3. Лицензии словарей и открытого контента</h2>
+            <p>
+              Встроенный поиск слов обращается к открытым лингвистическим ресурсам:
+            </p>
+            <ul>
+              <li>
+                <strong>Wiktionary:</strong> Определения, загружаемые из Wiktionary (Wikimedia
+                Foundation), распространяются по лицензии
+                <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener noreferrer">Creative Commons Attribution-ShareAlike 4.0 International (CC-BY-SA 4.0)</a>.
+              </li>
+              <li>
+                <strong>Free Dictionary API:</strong> Дополнительные определения на английском
+                языке могут поступать из Free Dictionary API на условиях его открытой лицензии.
+              </li>
+              <li>
+                <strong>Внешние словари:</strong> Переходы в Cambridge Dictionary, eKalba, DWDS или
+                Грамота.ру открываются вне приложения по правилам соответствующих сайтов.
+              </li>
+            </ul>
+          </section>
+
+          <section id="ru-4">
+            <h2>4. Подписки, пробный период, цены и автопродление</h2>
+            <p>
+              Grundnorm Daily предлагает необязательные платные тарифы через
+              <strong>Google Play</strong>. Указанные цены включают применимый НДС ЕС, как
+              отображается в Google Play при оформлении покупки:
+            </p>
+
+            <table class="data-table tabular" aria-label="Тарифы и условия оплаты">
+              <thead>
+                <tr>
+                  <th>Тариф</th>
+                  <th>Цена (вкл. НДС ЕС)</th>
+                  <th>Условия оплаты и пробного периода</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Месячная</td>
+                  <td>&euro;1,99 / мес.</td>
+                  <td>7-дневный бесплатный период для новых подписчиков, затем автопродление каждый месяц.</td>
+                </tr>
+                <tr>
+                  <td>Годовая</td>
+                  <td>&euro;14,99 / год</td>
+                  <td>7-дневный бесплатный период для новых подписчиков, затем автопродление раз в год.</td>
+                </tr>
+                <tr>
+                  <td>Пожизненный доступ</td>
+                  <td>&euro;29,99 разово</td>
+                  <td>Единоразовая невозобновляемая покупка постоянного доступа к функциям.</td>
+                </tr>
+              </tbody>
+            </table>
+
+            <ul>
+              <li>
+                <strong>Автопродление и отмена:</strong> Подписки продлеваются автоматически через
+                Google Play, если не отменены не менее чем за <strong>24 часа до окончания
+                7-дневного пробного или текущего расчётного периода</strong>.
+              </li>
+              <li>
+                <strong>Как отменить:</strong> Управляйте подпиской в разделе
+                <strong>Google Play &rarr; Платежи и подписки &rarr; Подписки</strong>.
+                <strong>Удаление приложения не отменяет подписку.</strong>
+              </li>
+            </ul>
+          </section>
+
+          <section id="ru-5">
+            <h2>5. Права потребителей ЕС, 14-дневное право отказа и возвраты (Директива 2011/83/ЕС)</h2>
+            <p>
+              Мы соблюдаем все обязательные нормы защиты прав потребителей Европейского союза в
+              соответствии с <strong>Директивой 2011/83/ЕС</strong>:
+            </p>
+            <ul>
+              <li>
+                <strong>7-дневный бесплатный период:</strong> Вы можете отменить подписку в любой
+                момент в течение 7 дней при списании <strong>&euro;0</strong>.
+              </li>
+              <li>
+                <strong>Возвраты Google Play (в течение 48 часов):</strong> В течение 48 часов с
+                момента покупки возврат можно запросить напрямую в истории заказов Google Play:
+                <a href="https://play.google.com/store/account/orderhistory" rel="noopener noreferrer">play.google.com/store/account/orderhistory</a>.
+              </li>
+              <li>
+                <strong>14-дневное право отказа в ЕС:</strong> По законодательству ЕС о защите прав
+                потребителей для цифровых услуг действует 14-дневное право на отказ от договора.
+                Если при оформлении покупки запрашивается немедленный доступ к цифровому контенту,
+                применяется уведомление Google Play на экране оплаты. В любом случае при ошибке
+                списания, случайном продлении или неисправности сервиса напишите нам на
+                <a href="mailto:grundnorm.daily@gmail.com">grundnorm.daily@gmail.com</a> или
+                позвоните по телефону <a href="tel:+37066388185">+370 663 88185</a> (указав номер
+                заказа Google Play <span class="mono">GPA.</span>) для оперативного рассмотрения и
+                помощи.
+              </li>
+              <li>
+                <strong>Урегулирование споров:</strong> Если спор не удаётся урегулировать напрямую
+                с нами, потребители из ЕС вправе обратиться в
+                <strong>Государственную службу по защите прав потребителей Литвы</strong>
+                (<em>Valstybinė vartotojų teisių apsaugos tarnyba</em>,
+                <a href="https://vvtat.lrv.lt/" rel="noopener noreferrer">vvtat.lrv.lt</a>) или в
+                национальный орган по защите прав потребителей своей страны.
+              </li>
+            </ul>
+          </section>
+
+          <section id="ru-6">
+            <h2>6. Отказ от профессиональных консультаций</h2>
+            <div class="notice-box">
+              <p>
+                Материалы сторонних источников по <strong>праву, политике, медицине, естественным
+                наукам и технологиям</strong>, а также словарные определения и личные карточки
+                предоставляются исключительно в <strong>информационных и учебных целях</strong>.
+                Никакая информация в Grundnorm Daily не является юридической, медицинской,
+                финансовой или иной профессиональной консультацией. По конкретным правовым,
+                медицинским или финансовым вопросам всегда обращайтесь к квалифицированным
+                специалистам.
+              </p>
+            </div>
+          </section>
+
+          <section id="ru-7">
+            <h2>7. Доступность сервиса, ограничение ответственности и применимое право</h2>
+            <p>
+              <strong>Доступность:</strong> Grundnorm Daily предоставляется «как есть»
+              (<em>as is</em>) и «по мере доступности». Поскольку внешние RSS-ленты, подкаст-хосты
+              и словарные API управляются независимыми третьими сторонами, мы не гарантируем
+              бесперебойную доступность сторонних источников.
+            </p>
+            <p>
+              <strong>Ограничение ответственности:</strong> В максимальной степени, допускаемой
+              законом, разработчик не несёт ответственности за косвенные убытки, связанные со
+              сторонним контентом или перебоями внешних лент. Настоящие Условия не ограничивают
+              ответственность за умысел, грубую неосторожность и обязательные права потребителей по
+              праву ЕС и Литвы.
+            </p>
+            <p>
+              <strong>Применимое право:</strong> Настоящие Условия регулируются законодательством
+              <strong>Литовской Республики</strong> и обязательными нормами <strong>права ЕС о
+              защите прав потребителей</strong>, которые ни при каких обстоятельствах не
+              ограничиваются настоящими Условиями.
+            </p>
+            <p>
+              <strong>Контакты:</strong><br>
+              Grundnorm Daily (Литва, ЕС)<br>
+              Эл. почта: <a href="mailto:grundnorm.daily@gmail.com">grundnorm.daily@gmail.com</a> &middot;
+              Телефон: <a href="tel:+37066388185">+370 663 88185</a>
+            </p>
+          </section>
+        </article>
+      </div>
     </div>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>&copy; 2026 Grundnorm Daily</span>
+      <span data-i18n="footerCopy">&copy; 2026 Grundnorm Daily &middot; Lithuania, EU</span>
       <div class="footer-links">
-        <a href="index.html">Home</a>
-        <a href="privacy.html">Privacy</a>
-        <a href="terms.html">Terms</a>
-        <a href="catalog.json">Catalog</a>
-        <a href="https://github.com/vilniusdroid/grundnorm-catalog">GitHub</a>
-        <a href="mailto:grundnorm.daily@gmail.com">Contact</a>
+        <a href="./index.html" data-i18n="navHome">Home</a>
+        <a href="./privacy.html" data-i18n="navPrivacy">Privacy</a>
+        <a href="./terms.html" data-i18n="navTerms">Terms</a>
+        <a href="./catalog.json" data-i18n="navCatalog">Catalog</a>
+        <a href="https://github.com/vilniusdroid/grundnorm-catalog" rel="noopener noreferrer" data-i18n="footerGitHub">GitHub</a>
+        <a href="mailto:grundnorm.daily@gmail.com" data-i18n="footerContact">Contact</a>
       </div>
     </div>
   </footer>
+
+  <script src="./assets/site.js" defer></script>
 </body>
 </html>
