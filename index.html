@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grundnorm Daily — Source Catalog</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #faf9f6;
+      --fg: #1b1b18;
+      --muted: #5a5953;
+      --border: #dfddd6;
+      --accent: #1d4e89;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #141413;
+        --fg: #ecebe6;
+        --muted: #9f9d95;
+        --border: #2c2c28;
+        --accent: #7aa7e0;
+      }
+    }
+    body {
+      margin: 0;
+      padding: 3rem 1.5rem;
+      background: var(--bg);
+      color: var(--fg);
+      font: 16px/1.65 Georgia, "Times New Roman", serif;
+    }
+    main {
+      max-width: 38rem;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: 1.75rem;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      margin: 0 0 0.75rem;
+    }
+    p {
+      margin: 0 0 1.15rem;
+    }
+    .meta {
+      margin-top: 2rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.875rem;
+      color: var(--muted);
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      border-bottom: 1px solid currentColor;
+    }
+    a:hover {
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Grundnorm Daily</h1>
+    <p>
+      This repository hosts the curated, public RSS and podcast catalog for
+      <strong>Grundnorm Daily</strong>, an Android reader and briefing app covering
+      law, politics, medicine, natural sciences, and technology across European and
+      international publications.
+    </p>
+    <p>
+      All entries reference official publisher feeds and are checked daily for
+      availability and valid RSS/Atom XML.
+    </p>
+    <p>
+      Machine-readable catalog:
+      <a href="./catalog.json">catalog.json</a>
+    </p>
+    <div class="meta">
+      Source &amp; automated health checks:
+      <a href="https://github.com/vilniusdroid/grundnorm-catalog">github.com/vilniusdroid/grundnorm-catalog</a>
+    </div>
+  </main>
+</body>
+</html>
