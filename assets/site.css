@@ -744,6 +744,65 @@ html[data-theme="dark"] .btn-primary:hover {
   color: var(--muted);
 }
 
+.pricing-gift-note {
+  margin-top: 0.65rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+  font-style: italic;
+}
+
+/* Included in All Plans Checklist */
+.included-card {
+  margin-top: 1.15rem;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.2rem 1.35rem;
+}
+
+.included-title {
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 0.8rem;
+}
+
+.included-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem 1.5rem;
+}
+
+.included-list li {
+  position: relative;
+  padding-left: 1.35rem;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--ink);
+}
+
+.included-list li::before {
+  content: "\2713";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.legal-article h3 {
+  font-family: var(--serif);
+  font-size: 1.16rem;
+  font-weight: 500;
+  margin: 1.35rem 0 0.55rem;
+  color: var(--ink);
+}
+
 /* Contact & Support Card */
 .contact-card {
   background-color: var(--surface);
@@ -993,6 +1052,10 @@ html[data-theme="dark"] .btn-primary:hover {
   }
 
   .pricing-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .included-list {
     grid-template-columns: 1fr;
   }
 
