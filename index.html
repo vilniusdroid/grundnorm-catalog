@@ -8,6 +8,11 @@
   <meta name="theme-color" content="#09090B" media="(prefers-color-scheme: dark)">
   <meta name="description" content="Grundnorm Daily is an independent, local-first Android RSS reader, podcast player, and multilingual vocabulary study desk covering Law, Politics, Medicine, Natural Sciences, and Tech & Engineering.">
   <title>Grundnorm Daily — Calm Multilingual Reader, Podcast Hub &amp; Study Desk</title>
+  <link rel="icon" type="image/png" sizes="64x64" href="./assets/favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/apple-touch-icon.png">
+  <meta property="og:title" content="Grundnorm Daily">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="./assets/logo.png">
   <script>(function(){try{var t=localStorage.getItem('gd_theme');if(t==='light'||t==='dark'){document.documentElement.setAttribute('data-theme',t);}var m=location.search.match(/[?&]lang=(en|lt|ru)\b/i);var l=m?m[1].toLowerCase():localStorage.getItem('gd_lang');if(!l){var n=(navigator.language||'en').toLowerCase().slice(0,2);if(n==='lt'||n==='ru')l=n;}if(l==='en'||l==='lt'||l==='ru'){document.documentElement.setAttribute('data-lang',l);document.documentElement.setAttribute('lang',l);}}catch(_){}})();</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,7 +25,7 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="./index.html">
-        <span class="brand-monogram" aria-hidden="true">GD</span>
+        <img class="brand-logo" src="./assets/logo.png" alt="Grundnorm Daily" width="32" height="32">
         <span class="brand-name">Grundnorm Daily</span>
       </a>
 
@@ -58,7 +63,13 @@
     <div class="lang-pane" data-lang="en">
       <div class="container">
         <section class="section-first" aria-labelledby="en-hero-title">
-          <p class="eyebrow">Independent Android Reader &middot; Lithuania, EU</p>
+          <div class="hero-brand-row">
+            <img class="hero-logo" src="./assets/logo.png" alt="Grundnorm Daily app icon" width="56" height="56">
+            <div class="hero-brand-meta">
+              <p class="eyebrow">Independent Android Reader &middot; Lithuania, EU</p>
+              <span class="hero-app-label">Grundnorm Daily</span>
+            </div>
+          </div>
           <h1 id="en-hero-title">Calm multilingual reading, listening, and study.</h1>
           <p class="lead">
             <strong>Grundnorm Daily</strong> is an independent, local-first Android news reader,
@@ -238,7 +249,13 @@
     <div class="lang-pane" data-lang="lt">
       <div class="container">
         <section class="section-first" aria-labelledby="lt-hero-title">
-          <p class="eyebrow">Nepriklausoma „Android“ skaityklė &middot; Lietuva, ES</p>
+          <div class="hero-brand-row">
+            <img class="hero-logo" src="./assets/logo.png" alt="„Grundnorm Daily“ programėlės logotipas" width="56" height="56">
+            <div class="hero-brand-meta">
+              <p class="eyebrow">Nepriklausoma „Android“ skaityklė &middot; Lietuva, ES</p>
+              <span class="hero-app-label">Grundnorm Daily</span>
+            </div>
+          </div>
           <h1 id="lt-hero-title">Ramus daugiakalbis skaitymas, klausymasis ir mokymasis.</h1>
           <p class="lead">
             <strong>„Grundnorm Daily“</strong> &ndash; nepriklausoma, lokaliai jūsų įrenginyje
@@ -418,7 +435,13 @@
     <div class="lang-pane" data-lang="ru">
       <div class="container">
         <section class="section-first" aria-labelledby="ru-hero-title">
-          <p class="eyebrow">Независимый ридер для Android &middot; Литва, ЕС</p>
+          <div class="hero-brand-row">
+            <img class="hero-logo" src="./assets/logo.png" alt="Логотип приложения Grundnorm Daily" width="56" height="56">
+            <div class="hero-brand-meta">
+              <p class="eyebrow">Независимый ридер для Android &middot; Литва, ЕС</p>
+              <span class="hero-app-label">Grundnorm Daily</span>
+            </div>
+          </div>
           <h1 id="ru-hero-title">Спокойное многоязычное чтение, подкасты и словарь.</h1>
           <p class="lead">
             <strong>Grundnorm Daily</strong> &mdash; независимый локальный RSS-ридер,
