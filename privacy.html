@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#FAF9F6" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#09090B" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="Privacy Policy for Grundnorm Daily: local-first storage, no accounts, no ads, no analytics SDKs, direct publisher connections, and Google Play Billing disclosures.">
+  <title>Privacy Policy — Grundnorm Daily</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #FAF9F6;
+      --surface: #F3F1EC;
+      --fg: #18181B;
+      --muted: #52525B;
+      --border: #E2DFD7;
+      --accent: #1E3A5F;
+      --accent-hover: #142945;
+      --serif: "Newsreader", Georgia, "Times New Roman", serif;
+      --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      --measure: 680px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #09090B;
+        --surface: #121216;
+        --fg: #F4F4F5;
+        --muted: #A1A1AA;
+        --border: #27272A;
+        --accent: #7DA3D1;
+        --accent-hover: #A4C1E3;
+      }
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--bg);
+      color: var(--fg);
+      font-family: var(--sans);
+      font-size: 16px;
+      line-height: 1.72;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: var(--measure);
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 0.2em;
+      transition: color 0.15s ease;
+    }
+
+    a:hover {
+      color: var(--accent-hover);
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+      border-radius: 2px;
+    }
+
+    /* Header & Navigation */
+    .site-header {
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 0.75rem 1.5rem;
+      padding: 1.35rem 0;
+    }
+
+    .brand {
+      font-family: var(--serif);
+      font-size: 1.25rem;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      color: var(--fg);
+      text-decoration: none;
+    }
+
+    .brand:hover {
+      color: var(--accent);
+    }
+
+    .site-nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.35rem 0.65rem;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+
+    .site-nav a {
+      color: var(--muted);
+      text-decoration: none;
+      padding-bottom: 0.1rem;
+      border-bottom: 1px solid transparent;
+    }
+
+    .site-nav a:hover {
+      color: var(--fg);
+    }
+
+    .site-nav a[aria-current="page"] {
+      color: var(--accent);
+      border-bottom-color: var(--accent);
+    }
+
+    .nav-sep {
+      color: var(--border);
+      user-select: none;
+    }
+
+    /* Document Header */
+    main {
+      padding: 3.25rem 0 4rem;
+    }
+
+    .eyebrow {
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin: 0 0 0.75rem;
+    }
+
+    h1 {
+      font-family: var(--serif);
+      font-size: clamp(2rem, 4.5vw, 2.5rem);
+      font-weight: 500;
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+      margin: 0 0 1rem;
+      color: var(--fg);
+    }
+
+    .doc-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem 1.5rem;
+      padding: 0.95rem 0;
+      margin-bottom: 2rem;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      font-size: 0.875rem;
+      color: var(--muted);
+    }
+
+    .doc-meta strong {
+      color: var(--fg);
+      font-weight: 500;
+    }
+
+    /* Summary Callout */
+    .summary-box {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      padding: 1.25rem 1.4rem;
+      border-radius: 2px;
+      margin: 0 0 2.5rem;
+    }
+
+    .summary-box-title {
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin: 0 0 0.6rem;
+    }
+
+    .summary-box ul {
+      margin: 0;
+      padding-left: 1.15rem;
+    }
+
+    .summary-box li {
+      margin-bottom: 0.35rem;
+      font-size: 0.95rem;
+    }
+
+    .summary-box li:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Sections */
+    article section {
+      padding: 1.85rem 0;
+      border-top: 1px solid var(--border);
+    }
+
+    article section:first-of-type {
+      border-top: none;
+      padding-top: 0;
+    }
+
+    h2 {
+      font-family: var(--serif);
+      font-size: 1.4rem;
+      font-weight: 500;
+      letter-spacing: -0.015em;
+      line-height: 1.3;
+      margin: 0 0 0.85rem;
+      color: var(--fg);
+    }
+
+    p {
+      margin: 0 0 1rem;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 0 0 1rem;
+      padding-left: 1.25rem;
+    }
+
+    ul:last-child {
+      margin-bottom: 0;
+    }
+
+    li {
+      margin-bottom: 0.45rem;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1rem 0;
+      font-size: 0.92rem;
+    }
+
+    .data-table th,
+    .data-table td {
+      text-align: left;
+      padding: 0.65rem 0.75rem 0.65rem 0;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    .data-table th {
+      font-weight: 600;
+      color: var(--fg);
+      border-bottom-color: var(--fg);
+    }
+
+    .data-table td {
+      color: var(--muted);
+    }
+
+    .data-table td:first-child {
+      color: var(--fg);
+      font-weight: 500;
+      white-space: nowrap;
+      padding-right: 1.25rem;
+    }
+
+    .mono {
+      font-family: var(--mono);
+      font-size: 0.88em;
+    }
+
+    /* Footer */
+    .site-footer {
+      border-top: 1px solid var(--border);
+      padding: 2rem 0 3rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.75rem 1.5rem;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1.15rem;
+    }
+
+    .footer-links a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    .footer-links a:hover {
+      color: var(--fg);
+      text-decoration: underline;
+    }
+
+    @media (max-width: 560px) {
+      main {
+        padding: 2.25rem 0 3rem;
+      }
+
+      .data-table td:first-child {
+        white-space: normal;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Grundnorm Daily</a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <span class="nav-sep" aria-hidden="true">&middot;</span>
+        <a href="privacy.html" aria-current="page">Privacy</a>
+        <span class="nav-sep" aria-hidden="true">&middot;</span>
+        <a href="terms.html">Terms</a>
+        <span class="nav-sep" aria-hidden="true">&middot;</span>
+        <a href="catalog.json">Catalog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <p class="eyebrow">Legal &amp; Data Protection</p>
+      <h1>Privacy Policy</h1>
+      <div class="doc-meta">
+        <span><strong>Effective Date:</strong> December 29, 2026</span>
+        <span><strong>Last Updated:</strong> December 29, 2026</span>
+        <span><strong>Controller Contact:</strong> <a href="mailto:grundnorm.daily@gmail.com">grundnorm.daily@gmail.com</a></span>
+      </div>
+
+      <div class="summary-box" role="region" aria-label="Privacy summary">
+        <p class="summary-box-title">At a Glance</p>
+        <ul>
+          <li><strong>No accounts:</strong> You never have to register, sign in, or share personal details to use Grundnorm Daily.</li>
+          <li><strong>No ads or tracking:</strong> The app contains zero advertisements, zero analytics SDKs, and zero third-party behavioral tracking.</li>
+          <li><strong>Local-first storage:</strong> Reading history, bookmarks, underlines, flashcards, podcast progress, and settings stay strictly on your device.</li>
+          <li><strong>No developer backend:</strong> Feed refreshes, podcast streams, and dictionary lookups connect directly from your device to the relevant publisher or API.</li>
+        </ul>
+      </div>
+
+      <article>
+        <section aria-labelledby="controller">
+          <h2 id="controller">1. Who We Are &amp; Scope</h2>
+          <p>
+            This Privacy Policy describes how <strong>Grundnorm Daily</strong> (the Android
+            application and its companion public catalog website) handles information in
+            accordance with the EU General Data Protection Regulation (GDPR, Regulation (EU)
+            2016/679) and Google Play Data Safety requirements.
+          </p>
+          <p>
+            The data controller responsible for Grundnorm Daily is the independent developer of
+            Grundnorm Daily, reachable at
+            <a href="mailto:grundnorm.daily@gmail.com">grundnorm.daily@gmail.com</a>.
+          </p>
+        </section>
+
+        <section aria-labelledby="no-collection">
+          <h2 id="no-collection">2. Data We Do Not Collect</h2>
+          <p>
+            Grundnorm Daily is engineered so that the developer does not collect, access, sell,
+            or share your personal data. Specifically, the application does <strong>not</strong>
+            include:
+          </p>
+          <ul>
+            <li>User account registration, cloud profile syncing, or login credentials;</li>
+            <li>Advertising networks, ad identifiers (AAID), or marketing attribution SDKs;</li>
+            <li>Third-party analytics, telemetry, session replay, or crash-tracking SDKs;</li>
+            <li>Location tracking, contacts access, microphone, or camera collection.</li>
+          </ul>
+
+          <table class="data-table" aria-label="Google Play Data Safety summary">
+            <thead>
+              <tr>
+                <th>Category</th>
+                <th>Status in Grundnorm Daily</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Data collected by developer</td>
+                <td>None. The app sends no personal or usage data to the developer.</td>
+              </tr>
+              <tr>
+                <td>Data shared with third parties</td>
+                <td>None by the developer. Direct network requests are initiated solely by your device as described in Section 4.</td>
+              </tr>
+              <tr>
+                <td>App data storage</td>
+                <td>Stored locally on your device only.</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <p>
+            <strong>Support emails:</strong> If you choose to email us at
+            <a href="mailto:grundnorm.daily@gmail.com">grundnorm.daily@gmail.com</a>, we process
+            your email address and the contents of your message solely to respond to your inquiry
+            (GDPR Art. 6(1)(b) and Art. 6(1)(f)). We do not use support correspondence for
+            marketing and delete emails once resolved or upon your request.
+          </p>
+        </section>
+
+        <section aria-labelledby="local-storage">
+          <h2 id="local-storage">3. Local-First Storage &amp; User Exports</h2>
+          <p>
+            All personal study and reading data created while using Grundnorm Daily is stored
+            exclusively in private local storage on your Android device, including:
+          </p>
+          <ul>
+            <li>Reading history, read/unread states, and custom feed selections;</li>
+            <li>Saved bookmarks, article underlines, and contextual excerpts;</li>
+            <li>Vocabulary desk entries, saved definitions, flashcards, and review progress;</li>
+            <li>Podcast playback positions, queues, and locally downloaded audio episodes;</li>
+            <li>Language, region, typography, and app preferences.</li>
+          </ul>
+          <p>
+            <strong>Optional export:</strong> You may initiate a local <strong>JSON or CSV
+            export</strong> of your data at any time and save or share the resulting file using
+            Android&rsquo;s system storage picker. You control where exported files are stored.
+          </p>
+          <p>
+            <strong>Deletion:</strong> Clearing the app&rsquo;s storage in Android Settings or
+            uninstalling Grundnorm Daily permanently removes all locally stored app data from
+            your device.
+          </p>
+        </section>
+
+        <section aria-labelledby="direct-requests">
+          <h2 id="direct-requests">4. Direct Network Requests &amp; External Services</h2>
+          <p>
+            Grundnorm Daily operates <strong>no backend server</strong> and never logs, proxies,
+            or inspects your browsing, listening, or dictionary history. When you trigger
+            network features, your device connects directly to independent external servers,
+            which necessarily receive standard network metadata (such as your IP address and
+            HTTP request headers) under their own privacy policies:
+          </p>
+          <ul>
+            <li>
+              <strong>Public Source Catalog:</strong> Periodically fetching
+              <span class="mono">catalog.json</span> hosted on GitHub Pages
+              (<span class="mono">vilniusdroid.github.io/grundnorm-catalog</span>) to refresh
+              verified feed metadata.
+            </li>
+            <li>
+              <strong>Publishers &amp; Podcast Hosts:</strong> Refreshing RSS/Atom feeds,
+              loading article thumbnails, and streaming or downloading podcast audio directly
+              from each publisher&rsquo;s server.
+            </li>
+            <li>
+              <strong>Chrome Custom Tabs:</strong> Opening full articles or paywalled content
+              launches Chrome Custom Tabs (or your default Android browser) directly on the
+              publisher&rsquo;s website. Cookies, logins, and browsing sessions inside Custom
+              Tabs are controlled by your browser and the respective publisher.
+            </li>
+            <li>
+              <strong>Dictionary Lookups:</strong> Looking up a word queries
+              <strong>Wiktionary</strong> (Wikimedia Foundation) and/or the
+              <strong>Free Dictionary API</strong> directly from your device. If you tap an
+              external dictionary shortcut (such as Cambridge Dictionary, eKalba, DWDS, or
+              Gramota.ru), that site opens directly in your browser.
+            </li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="billing">
+          <h2 id="billing">5. Subscriptions, Trials &amp; Purchases</h2>
+          <p>
+            All subscriptions (Monthly and Annual), 7-day free trials, and one-time Lifetime
+            Unlocks are processed solely by <strong>Google LLC</strong> through
+            <strong>Google Play Billing</strong>.
+          </p>
+          <p>
+            Grundnorm Daily never receives, processes, or stores your credit card details, bank
+            information, or billing address. The app communicates with the Google Play Billing
+            client on your device solely to verify your active entitlement and unlock paid
+            features. Your payment relationship is governed by the
+            <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google Privacy Policy</a>
+            and Google Play Terms of Service.
+          </p>
+        </section>
+
+        <section aria-labelledby="gdpr-rights">
+          <h2 id="gdpr-rights">6. Your Rights Under GDPR</h2>
+          <p>
+            If you are located in the European Economic Area (EEA), the United Kingdom, or
+            Switzerland, you have rights under data protection law including access,
+            rectification, erasure, restriction of processing, data portability, objection, and
+            the right to lodge a complaint with your local data protection supervisory authority.
+          </p>
+          <p>
+            Because Grundnorm Daily stores all reading and study data solely on your device, you
+            can exercise direct access, portability (via JSON/CSV export), and erasure (via
+            in-app deletion or uninstalling) at any time without needing to submit a request. For
+            any personal data contained in support emails you have sent us, write to
+            <a href="mailto:grundnorm.daily@gmail.com">grundnorm.daily@gmail.com</a> and we will
+            respond without undue delay.
+          </p>
+        </section>
+
+        <section aria-labelledby="children">
+          <h2 id="children">7. Children&rsquo;s Privacy</h2>
+          <p>
+            Grundnorm Daily is a general-audience news, academic, and language-study reader and
+            is not directed to children under the age of 13 (or under 16 where required by EU
+            member-state law). Because the application requires no account and collects no
+            personal information, we do not knowingly collect personal data from children. If you
+            are a parent or guardian and believe a child has contacted us by email with personal
+            information, please write to
+            <a href="mailto:grundnorm.daily@gmail.com">grundnorm.daily@gmail.com</a> so we can
+            delete it immediately.
+          </p>
+        </section>
+
+        <section aria-labelledby="updates">
+          <h2 id="updates">8. Changes to This Policy</h2>
+          <p>
+            We may update this Privacy Policy if the app&rsquo;s functionality or applicable
+            legal requirements change. Any update will be published on this page with a revised
+            effective date and tracked publicly in our
+            <a href="https://github.com/vilniusdroid/grundnorm-catalog">GitHub repository</a>.
+          </p>
+        </section>
+
+        <section aria-labelledby="contact">
+          <h2 id="contact">9. Contact</h2>
+          <p>
+            Questions, privacy inquiries, or data deletion requests regarding support
+            correspondence may be directed to:
+          </p>
+          <p>
+            <strong>Grundnorm Daily</strong><br>
+            Email: <a href="mailto:grundnorm.daily@gmail.com">grundnorm.daily@gmail.com</a>
+          </p>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Grundnorm Daily</span>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="catalog.json">Catalog</a>
+        <a href="https://github.com/vilniusdroid/grundnorm-catalog">GitHub</a>
+        <a href="mailto:grundnorm.daily@gmail.com">Contact</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T08:00:00Z",
+  "updatedAt": "2026-12-29T17:10:00Z",
   "languages": [
     {
       "code": "en",
@@ -51,7 +51,7 @@
     {
       "id": "EU_PAN",
       "names": {
-        "en": "Pan-European & EU",
+        "en": "Europe & EU",
         "lt": "Europa ir ES",
         "de": "Europa & EU",
         "ru": "Европа и ЕС"
