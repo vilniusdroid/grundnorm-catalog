@@ -13,6 +13,11 @@
       navPrivacy: "Privacy",
       navTerms: "Terms",
       navCatalog: "Catalog",
+      drawerPrivacy: "Privacy Policy",
+      drawerTerms: "Terms of Service",
+      drawerCatalog: "Source Catalog (catalog.json)",
+      menuOpen: "Open navigation menu",
+      menuClose: "Close navigation menu",
       skipToContent: "Skip to content",
       toggleToDark: "Switch to dark theme",
       toggleToLight: "Switch to light theme",
@@ -38,6 +43,11 @@
       navPrivacy: "Privatumas",
       navTerms: "Sąlygos",
       navCatalog: "Katalogas",
+      drawerPrivacy: "Privatumo politika",
+      drawerTerms: "Naudojimosi sąlygos",
+      drawerCatalog: "Šaltinių katalogas (catalog.json)",
+      menuOpen: "Atidaryti navigacijos meniu",
+      menuClose: "Uždaryti navigacijos meniu",
       skipToContent: "Pereiti prie turinio",
       toggleToDark: "Perjungti į tamsiąją temą",
       toggleToLight: "Perjungti į šviesiąją temą",
@@ -63,6 +73,11 @@
       navPrivacy: "Приватность",
       navTerms: "Условия",
       navCatalog: "Каталог",
+      drawerPrivacy: "Политика конфиденциальности",
+      drawerTerms: "Условия использования",
+      drawerCatalog: "Каталог источников (catalog.json)",
+      menuOpen: "Открыть меню навигации",
+      menuClose: "Закрыть меню навигации",
       skipToContent: "Перейти к содержанию",
       toggleToDark: "Переключить на тёмную тему",
       toggleToLight: "Переключить на светлую тему",
@@ -174,6 +189,18 @@
     }
     updateThemeMeta(theme);
     updateThemeButtonLabel();
+    updateMenuButtonLabel();
+  }
+
+  function updateMenuButtonLabel() {
+    var btn = document.getElementById("menu-toggle");
+    if (!btn) return;
+    var lang = document.documentElement.getAttribute("data-lang") || "en";
+    var strings = UI_STRINGS[lang] || UI_STRINGS.en;
+    var expanded = btn.getAttribute("aria-expanded") === "true";
+    var label = expanded ? strings.menuClose : strings.menuOpen;
+    btn.setAttribute("aria-label", label);
+    btn.setAttribute("title", label);
   }
 
   function applyLanguage(lang, persist) {
@@ -206,6 +233,18 @@
     }
 
     updateThemeButtonLabel();
+    updateMenuButtonLabel();
+  }
+
+  function updateMenuButtonLabel() {
+    var btn = document.getElementById("menu-toggle");
+    if (!btn) return;
+    var lang = document.documentElement.getAttribute("data-lang") || "en";
+    var strings = UI_STRINGS[lang] || UI_STRINGS.en;
+    var expanded = btn.getAttribute("aria-expanded") === "true";
+    var label = expanded ? strings.menuClose : strings.menuOpen;
+    btn.setAttribute("aria-label", label);
+    btn.setAttribute("title", label);
   }
 
   function formatDateForLang(isoString, lang) {
@@ -391,6 +430,55 @@
 
     loadCatalogIfPresent();
     initHelpSearch();
+    initMobileDrawer();
+  }
+
+  function initMobileDrawer() {
+    var btn = document.getElementById("menu-toggle");
+    var drawer = document.getElementById("mobile-nav");
+    if (!btn || !drawer) return;
+
+    function setOpen(open) {
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+      drawer.classList.toggle("open", open);
+      updateMenuButtonLabel();
+    }
+
+    btn.addEventListener("click", function () {
+      var isOpen = btn.getAttribute("aria-expanded") === "true";
+      setOpen(!isOpen);
+    });
+
+    var links = drawer.querySelectorAll("a");
+    for (var i = 0; i < links.length; i++) {
+      links[i].addEventListener("click", function () {
+        setOpen(false);
+      });
+    }
+
+    document.addEventListener("keydown", function (ev) {
+      if (ev.key === "Escape" && btn.getAttribute("aria-expanded") === "true") {
+        setOpen(false);
+        btn.focus();
+      }
+    });
+
+    document.addEventListener("click", function (ev) {
+      if (btn.getAttribute("aria-expanded") !== "true") return;
+      var header = btn.closest(".site-header");
+      if (header && !header.contains(ev.target)) {
+        setOpen(false);
+      }
+    });
+
+    if (window.matchMedia) {
+      var mqDesktop = window.matchMedia("(min-width: 769px)");
+      if (mqDesktop.addEventListener) {
+        mqDesktop.addEventListener("change", function (ev) {
+          if (ev.matches) setOpen(false);
+        });
+      }
+    }
   }
 
   function initHelpSearch() {

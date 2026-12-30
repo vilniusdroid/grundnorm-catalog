@@ -57,7 +57,24 @@
             <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
           </svg>
         </button>
+        <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open navigation menu">
+          <svg class="icon-menu" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6 6l12 12M18 6l-12 12"></path>
+          </svg>
+        </button>
       </div>
+    </div>
+    <div id="mobile-nav" class="mobile-drawer">
+      <nav class="container mobile-drawer-nav" aria-label="Mobile navigation">
+        <a href="./index.html" aria-current="page" data-i18n="navHome">Home</a>
+        <a href="./help.html" data-i18n="navHelp">Manual &amp; Q&amp;A</a>
+        <a href="./privacy.html" data-i18n="drawerPrivacy">Privacy Policy</a>
+        <a href="./terms.html" data-i18n="drawerTerms">Terms of Service</a>
+        <a href="./catalog.json" data-i18n="drawerCatalog">Source Catalog (catalog.json)</a>
+      </nav>
     </div>
   </header>
 
@@ -285,15 +302,15 @@
           <div class="stat-bar" aria-label="Aktualūs katalogo rodikliai">
             <div class="stat-item">
               <span class="stat-value" data-live="articles">&mdash;</span>
-              <span class="stat-label">Leidinių</span>
+              <span class="stat-label">Leidiniai</span>
             </div>
             <div class="stat-item">
               <span class="stat-value" data-live="podcasts">&mdash;</span>
-              <span class="stat-label">Tinklalaidžių</span>
+              <span class="stat-label">Tinklalaidės</span>
             </div>
             <div class="stat-item">
               <span class="stat-value" data-live="disciplines">&mdash;</span>
-              <span class="stat-label">Sritis</span>
+              <span class="stat-label">Sritys</span>
             </div>
             <div class="stat-item">
               <span class="stat-value" data-live="languages">&mdash;</span>
@@ -369,8 +386,8 @@
             <div class="manual-banner-copy">
               <h3>Išsamus naudotojo vadovas ir DUK</h3>
               <p>
-                Žingsnis po žingsnio gidas apie švarią skaityklę, žodyną, tinklalaides
-                neprisijungus, JSON kopijas ir ES grąžinimus.
+                Žingsnis po žingsnio gidas apie švarią skaityklę, žodyną, parsisiųstas tinklalaides
+                be interneto ryšio, JSON kopijas ir ES grąžinimus.
               </p>
             </div>
             <a class="btn-secondary" href="./help.html">Skaityti vadovą ir DUK &rarr;</a>
@@ -406,7 +423,7 @@
             <ul class="included-list">
               <li>Visos 5 atrinktos sritys ir 4 kalbos su automatiniu šaltinių katalogo atnaujinimu</li>
               <li>Švarus skaitymo režimas (Clean Reader View), „Chrome Custom Tabs“ integracija ir išsaugoma skaitymo pažanga</li>
-              <li>Tinklalaidžių atsisiuntimas klausymui neprisijungus, atkūrimo greičio keitimas ir miego laikmatis</li>
+              <li>Tinklalaidžių parsisiuntimas klausymuisi be interneto ryšio, atkūrimo greičio keitimas ir miego laikmatis</li>
               <li>Momentinis „Wiktionary“ žodynas palietus žodį, rankinis žodžių fiksavimas, mokymosi kortelės ir „Anki“/JSON eksportas</li>
               <li>Pradžios ekrano valdiklis ir 100 % lokalus privatumas (jokių reklamų, jokio sekimo, jokių paskyrų)</li>
             </ul>
@@ -482,19 +499,19 @@
           <div class="stat-bar" aria-label="Актуальная статистика каталога">
             <div class="stat-item">
               <span class="stat-value" data-live="articles">&mdash;</span>
-              <span class="stat-label">Изданий</span>
+              <span class="stat-label">Издания</span>
             </div>
             <div class="stat-item">
               <span class="stat-value" data-live="podcasts">&mdash;</span>
-              <span class="stat-label">Подкастов</span>
+              <span class="stat-label">Подкасты</span>
             </div>
             <div class="stat-item">
               <span class="stat-value" data-live="disciplines">&mdash;</span>
-              <span class="stat-label">Дисциплин</span>
+              <span class="stat-label">Дисциплины</span>
             </div>
             <div class="stat-item">
               <span class="stat-value" data-live="languages">&mdash;</span>
-              <span class="stat-label">Языка</span>
+              <span class="stat-label">Языки</span>
             </div>
           </div>
 

@@ -57,7 +57,24 @@
             <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
           </svg>
         </button>
+        <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open navigation menu">
+          <svg class="icon-menu" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6 6l12 12M18 6l-12 12"></path>
+          </svg>
+        </button>
       </div>
+    </div>
+    <div id="mobile-nav" class="mobile-drawer">
+      <nav class="container mobile-drawer-nav" aria-label="Mobile navigation">
+        <a href="./index.html" data-i18n="navHome">Home</a>
+        <a href="./help.html" aria-current="page" data-i18n="navHelp">Manual &amp; Q&amp;A</a>
+        <a href="./privacy.html" data-i18n="drawerPrivacy">Privacy Policy</a>
+        <a href="./terms.html" data-i18n="drawerTerms">Terms of Service</a>
+        <a href="./catalog.json" data-i18n="drawerCatalog">Source Catalog (catalog.json)</a>
+      </nav>
     </div>
   </header>
 
@@ -450,8 +467,8 @@
           <h1 id="lt-help-title">Naudotojo vadovas ir DUK</h1>
           <p class="lead">
             Išsamus internetinis <strong>„Grundnorm Daily“</strong> gidas &ndash; nuo daugiakalbio
-            srauto ir švarios skaityklės nustatymo iki tinklalaidžių neprisijungus, „Wiktionary“
-            kortelių, atsarginių kopijų ir „Google Play“ planų.
+            srauto ir švarios skaityklės nustatymo iki parsisiųstų tinklalaidžių be interneto
+            ryšio, „Wiktionary“ kortelių, atsarginių kopijų ir „Google Play“ planų.
           </p>
 
           <div class="help-search-wrap">
@@ -519,12 +536,13 @@
 
             <article class="manual-card" data-searchable="manual">
               <span class="manual-num">04</span>
-              <h3>Tinklalaidės ir klausymas neprisijungus</h3>
+              <h3>Tinklalaidės ir klausymasis be interneto ryšio</h3>
               <p>
                 Filtruokite laidas pagal <strong>Apžvalgas (Briefings)</strong> arba <strong>Išsamius
-                pokalbius (Deep Dives)</strong>. Atsisiųskite epizodus fone kelionėms, keiskite
-                <strong>atkūrimo greitį</strong>, nustatykite <strong>miego laikmatį</strong> ir bet
-                kada išvalykite garso podėlį Nustatymuose neprarasdami žodyno.
+                pokalbius (Deep Dives)</strong>. Parsisiųskite epizodus fone kelionėms ir klausymuisi
+                be interneto ryšio, keiskite <strong>atkūrimo greitį</strong>, nustatykite
+                <strong>miego laikmatį</strong> ir bet kada išvalykite garso podėlį Nustatymuose
+                neprarasdami žodyno.
               </p>
             </article>
 
@@ -650,7 +668,7 @@
           </div>
 
           <div class="qa-group">
-            <h3 class="qa-group-title">Tinklalaidės ir darbas neprisijungus</h3>
+            <h3 class="qa-group-title">Tinklalaidės be interneto ryšio</h3>
             <div class="qa-list">
               <details class="qa-item" data-searchable="qa">
                 <summary>
@@ -751,8 +769,9 @@
                   <p>
                     <strong>1. 7 dienų nemokamas bandymas (0 &euro;):</strong> Atidarykite
                     <strong>„Google Play“ &rarr; Prenumeratos</strong> ir atšaukite iki bandomojo
-                    laikotarpio pabaigos (likus bent 24 val. iki pratęsimo), kad nebūtų nuskaičiuota
-                    <strong>0 &euro;</strong>. Programėlės išdiegimas prenumeratos neatšaukia.
+                    laikotarpio pabaigos (likus bent 24 val. iki pratęsimo), kad nebūtų nuskaičiuotas
+                    joks mokestis (<strong>0 &euro;</strong>). Programėlės išdiegimas prenumeratos
+                    neatšaukia.
                   </p>
                   <p>
                     <strong>2. Standartinis 48 val. „Google Play“ grąžinimas:</strong> Per 48 val.
