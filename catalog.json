@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T16:36:00Z",
+  "updatedAt": "2026-12-30T17:38:00Z",
   "languages": [
     {
       "code": "en",
@@ -447,7 +447,7 @@
       "regionGroup": "NORTH_AMERICA",
       "accessType": "FREE",
       "rssDeliveryMode": "EXCERPT_ONLY",
-      "feedUrl": "https://opiniojuris.org/feed/",
+      "feedUrl": "https://feeds.feedburner.com/opiniojurisfeed",
       "siteUrl": "https://opiniojuris.org/",
       "isDefault": true
     },
@@ -547,7 +547,8 @@
       "rssDeliveryMode": "EXCERPT_ONLY",
       "feedUrl": "https://eng.lsm.lv/rss/",
       "siteUrl": "https://eng.lsm.lv/",
-      "isDefault": true
+      "isDefault": true,
+      "openInBrowserOnly": true
     },
     {
       "id": "art_pol_eu_dw_en",
@@ -575,7 +576,8 @@
       "rssDeliveryMode": "EXCERPT_ONLY",
       "feedUrl": "https://www.euractiv.com/feed/",
       "siteUrl": "https://www.euractiv.com/",
-      "isDefault": true
+      "isDefault": true,
+      "openInBrowserOnly": true
     },
     {
       "id": "art_pol_eu_euobserver",
@@ -659,7 +661,8 @@
       "rssDeliveryMode": "EXCERPT_ONLY",
       "feedUrl": "https://www.derstandard.at/rss/inland",
       "siteUrl": "https://www.derstandard.at/",
-      "isDefault": true
+      "isDefault": true,
+      "openInBrowserOnly": true
     },
     {
       "id": "art_pol_ch_srf",
@@ -911,7 +914,8 @@
       "rssDeliveryMode": "EXCERPT_ONLY",
       "feedUrl": "https://news.zerkalo.io/rss/all.rss",
       "siteUrl": "https://news.zerkalo.io/",
-      "isDefault": true
+      "isDefault": true,
+      "openInBrowserOnly": true
     },
     {
       "id": "art_pol_ru_moscowtimes",
@@ -953,7 +957,8 @@
       "rssDeliveryMode": "EXCERPT_ONLY",
       "feedUrl": "https://www.nejm.org/action/showFeed?jc=nejm&type=etoc&feed=rss",
       "siteUrl": "https://www.nejm.org/",
-      "isDefault": true
+      "isDefault": true,
+      "openInBrowserOnly": true
     },
     {
       "id": "art_med_en_bmj",
@@ -981,7 +986,8 @@
       "rssDeliveryMode": "EXCERPT_ONLY",
       "feedUrl": "https://www.thelancet.com/rssfeed/lancet_current.xml",
       "siteUrl": "https://www.thelancet.com/",
-      "isDefault": true
+      "isDefault": true,
+      "openInBrowserOnly": true
     },
     {
       "id": "art_med_en_statnews",
@@ -1121,7 +1127,8 @@
       "rssDeliveryMode": "EXCERPT_ONLY",
       "feedUrl": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
       "siteUrl": "https://www.science.org/",
-      "isDefault": true
+      "isDefault": true,
+      "openInBrowserOnly": true
     },
     {
       "id": "art_sci_en_physorg",
@@ -1135,7 +1142,8 @@
       "rssDeliveryMode": "EXCERPT_ONLY",
       "feedUrl": "https://phys.org/rss-feed/",
       "siteUrl": "https://phys.org/",
-      "isDefault": true
+      "isDefault": true,
+      "openInBrowserOnly": true
     },
     {
       "id": "art_sci_uk_newscientist",
@@ -1167,7 +1175,7 @@
     },
     {
       "id": "art_sci_au_conversation",
-      "name": "The Conversation – Science",
+      "name": "The Conversation – Environment & Science",
       "type": "article",
       "trackId": "natural_sciences",
       "languageCode": "en",
@@ -1175,8 +1183,8 @@
       "regionGroup": "ANZ",
       "accessType": "FREE",
       "rssDeliveryMode": "FULL_TEXT_RSS",
-      "feedUrl": "https://theconversation.com/global/topics/science-15/articles.atom",
-      "siteUrl": "https://theconversation.com/",
+      "feedUrl": "https://theconversation.com/au/environment/articles.atom",
+      "siteUrl": "https://theconversation.com/au/environment",
       "isDefault": true
     },
     {
@@ -1191,7 +1199,8 @@
       "rssDeliveryMode": "EXCERPT_ONLY",
       "feedUrl": "https://www.spektrum.de/alias/rss/spektrum-de-rss-feed/996406",
       "siteUrl": "https://www.spektrum.de/",
-      "isDefault": true
+      "isDefault": true,
+      "openInBrowserOnly": true
     },
     {
       "id": "art_sci_de_scinexx",
@@ -1331,7 +1340,8 @@
       "rssDeliveryMode": "EXCERPT_ONLY",
       "feedUrl": "https://rss.golem.de/rss.php?feed=ATOM1.0",
       "siteUrl": "https://www.golem.de/",
-      "isDefault": true
+      "isDefault": true,
+      "openInBrowserOnly": true
     },
     {
       "id": "art_tech_de_netzpolitik",
@@ -1569,7 +1579,8 @@
       "rssDeliveryMode": "EXCERPT_ONLY",
       "feedUrl": "https://www.derstandard.at/rss/gesundheit",
       "siteUrl": "https://www.derstandard.at/gesundheit",
-      "isDefault": true
+      "isDefault": true,
+      "openInBrowserOnly": true
     },
     {
       "id": "art_med_de_zeit",
@@ -1611,7 +1622,8 @@
       "rssDeliveryMode": "EXCERPT_ONLY",
       "feedUrl": "https://wissenschaft.de/feed.xml",
       "siteUrl": "https://www.wissenschaft.de/",
-      "isDefault": true
+      "isDefault": true,
+      "openInBrowserOnly": true
     },
     {
       "id": "art_sci_de_tagesschau",
@@ -1639,7 +1651,8 @@
       "rssDeliveryMode": "EXCERPT_ONLY",
       "feedUrl": "https://www.derstandard.at/rss/wissenschaft",
       "siteUrl": "https://www.derstandard.at/wissenschaft",
-      "isDefault": true
+      "isDefault": true,
+      "openInBrowserOnly": true
     },
     {
       "id": "art_sci_ch_nzz",
@@ -1835,7 +1848,8 @@
       "rssDeliveryMode": "EXCERPT_ONLY",
       "feedUrl": "https://nplus1.ru/rss",
       "siteUrl": "https://nplus1.ru/",
-      "isDefault": true
+      "isDefault": true,
+      "openInBrowserOnly": true
     },
     {
       "id": "art_sci_ru_elementy",
@@ -2059,7 +2073,8 @@
       "rssDeliveryMode": "EXCERPT_ONLY",
       "feedUrl": "https://elifesciences.org/rss/recent.xml",
       "siteUrl": "https://elifesciences.org/",
-      "isDefault": true
+      "isDefault": true,
+      "openInBrowserOnly": true
     },
     {
       "id": "art_sci_uk_bbc_science",
@@ -2115,7 +2130,8 @@
       "rssDeliveryMode": "EXCERPT_ONLY",
       "feedUrl": "https://knowablemagazine.org/rss",
       "siteUrl": "https://knowablemagazine.org/",
-      "isDefault": true
+      "isDefault": true,
+      "openInBrowserOnly": true
     },
     {
       "id": "art_sci_de_mpg",
@@ -2283,7 +2299,8 @@
       "rssDeliveryMode": "EXCERPT_ONLY",
       "feedUrl": "https://rus.lsm.lv/rss/",
       "siteUrl": "https://rus.lsm.lv/",
-      "isDefault": true
+      "isDefault": true,
+      "openInBrowserOnly": true
     },
     {
       "id": "art_pol_ee_err_ru",
@@ -2339,7 +2356,8 @@
       "rssDeliveryMode": "EXCERPT_ONLY",
       "feedUrl": "https://3dnews.ru/news/rss/",
       "siteUrl": "https://3dnews.ru/",
-      "isDefault": true
+      "isDefault": true,
+      "openInBrowserOnly": true
     },
     {
       "id": "art_tech_ru_xakep",
@@ -2381,7 +2399,8 @@
       "rssDeliveryMode": "EXCERPT_ONLY",
       "feedUrl": "https://www.securitylab.ru/_services/export/rss/news/",
       "siteUrl": "https://www.securitylab.ru/",
-      "isDefault": true
+      "isDefault": true,
+      "openInBrowserOnly": true
     },
     {
       "id": "art_tech_ru_kodru",
@@ -2479,7 +2498,8 @@
       "rssDeliveryMode": "EXCERPT_ONLY",
       "feedUrl": "https://servernews.ru/news/rss",
       "siteUrl": "https://servernews.ru/",
-      "isDefault": true
+      "isDefault": true,
+      "openInBrowserOnly": true
     },
     {
       "id": "art_pol_ru_svoboda",
@@ -2591,7 +2611,8 @@
       "rssDeliveryMode": "EXCERPT_ONLY",
       "feedUrl": "https://www.proekt.media/feed/",
       "siteUrl": "https://www.proekt.media/",
-      "isDefault": true
+      "isDefault": true,
+      "openInBrowserOnly": true
     },
     {
       "id": "art_pol_ru_agents",
