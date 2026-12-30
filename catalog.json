@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T20:42:00Z",
+  "updatedAt": "2026-12-30T22:00:00Z",
   "languages": [
     {
       "code": "en",
@@ -1975,7 +1975,8 @@
       "rssDeliveryMode": "EXCERPT_ONLY",
       "feedUrl": "https://www.opennet.ru/opennews/opennews_all_utf.rss",
       "siteUrl": "https://www.opennet.ru/",
-      "isDefault": true
+      "isDefault": true,
+      "openInBrowserOnly": true
     },
     {
       "id": "art_tech_by_devby",
@@ -2537,11 +2538,12 @@
       "languageCode": "ru",
       "countryCode": "RU",
       "regionGroup": "RU_BY_EXILE",
-      "accessType": "FREE",
+      "accessType": "PAYWALLED",
       "rssDeliveryMode": "EXCERPT_ONLY",
       "feedUrl": "https://thebell.io/feed",
       "siteUrl": "https://thebell.io/",
-      "isDefault": true
+      "isDefault": false,
+      "openInBrowserOnly": true
     },
     {
       "id": "art_pol_by_reform",
@@ -2836,7 +2838,8 @@
       "rssDeliveryMode": "EXCERPT_ONLY",
       "feedUrl": "https://www.ogh.gv.at/rss/",
       "siteUrl": "https://www.ogh.gv.at/",
-      "isDefault": true
+      "isDefault": true,
+      "openInBrowserOnly": true
     },
     {
       "id": "art_law_at_derstandard",
@@ -4181,20 +4184,6 @@
       "podcastFormat": "DEEP_DIVE",
       "feedUrl": "https://dubitai.com/feed/",
       "siteUrl": "https://dubitai.com/",
-      "isDefault": true
-    },
-    {
-      "id": "pod_pol_by_euroradio",
-      "name": "Еврорадио (Euroradio)",
-      "type": "podcast",
-      "trackId": "politics",
-      "languageCode": "ru",
-      "countryCode": "BY",
-      "regionGroup": "RU_BY_EXILE",
-      "accessType": "FREE",
-      "podcastFormat": "BRIEFING",
-      "feedUrl": "https://feeds.soundcloud.com/users/soundcloud:users:2630432/sounds.rss",
-      "siteUrl": "https://euroradio.fm/",
       "isDefault": true
     },
     {
