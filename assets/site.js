@@ -9,6 +9,7 @@
   var UI_STRINGS = {
     en: {
       navHome: "Home",
+      navHelp: "Manual & Q&A",
       navPrivacy: "Privacy",
       navTerms: "Terms",
       navCatalog: "Catalog",
@@ -22,14 +23,18 @@
       podWord: "podcasts",
       totalWord: "total",
       catalogError: "Unable to load live catalog counts. View catalog.json directly.",
+      searchMatches: "{n} matching topics",
+      searchMatchOne: "1 matching topic",
       titles: {
         home: "Grundnorm Daily — Calm Multilingual Reader, Podcast Hub & Study Desk",
+        help: "User Manual & Q&A — Grundnorm Daily",
         privacy: "Privacy Policy — Grundnorm Daily",
         terms: "Terms of Service — Grundnorm Daily"
       }
     },
     lt: {
       navHome: "Pradžia",
+      navHelp: "Vadovas ir DUK",
       navPrivacy: "Privatumas",
       navTerms: "Sąlygos",
       navCatalog: "Katalogas",
@@ -43,14 +48,18 @@
       podWord: "tinklalaidžių",
       totalWord: "iš viso",
       catalogError: "Nepavyko įkelti katalogo skaičių. Atidarykite catalog.json tiesiogiai.",
+      searchMatches: "Rasta temų: {n}",
+      searchMatchOne: "Rasta 1 tema",
       titles: {
         home: "Grundnorm Daily — Daugiakalbė skaityklė, tinklalaidės ir žodyno stalas",
+        help: "Naudotojo vadovas ir DUK — Grundnorm Daily",
         privacy: "Privatumo politika — Grundnorm Daily",
         terms: "Naudojimosi sąlygos — Grundnorm Daily"
       }
     },
     ru: {
       navHome: "Главная",
+      navHelp: "Руководство и FAQ",
       navPrivacy: "Приватность",
       navTerms: "Условия",
       navCatalog: "Каталог",
@@ -64,8 +73,11 @@
       podWord: "подкастов",
       totalWord: "всего",
       catalogError: "Не удалось загрузить статистику каталога. Откройте catalog.json напрямую.",
+      searchMatches: "Найдено тем: {n}",
+      searchMatchOne: "Найдена 1 тема",
       titles: {
         home: "Grundnorm Daily — Многоязычный ридер, подкасты и словарь",
+        help: "Руководство и вопросы — Grundnorm Daily",
         privacy: "Политика конфиденциальности — Grundnorm Daily",
         terms: "Условия использования — Grundnorm Daily"
       }
@@ -378,6 +390,113 @@
     }
 
     loadCatalogIfPresent();
+    initHelpSearch();
+  }
+
+  function initHelpSearch() {
+    var panes = document.querySelectorAll(".lang-pane[data-lang]");
+    if (!panes.length) return;
+
+    for (var i = 0; i < panes.length; i++) {
+      (function (pane) {
+        var input = pane.querySelector(".help-search-input");
+        if (!input) return;
+        var clearBtn = pane.querySelector(".help-search-clear");
+        var metaEl = pane.querySelector(".help-search-meta");
+        var emptyEl = pane.querySelector(".help-empty-state");
+        var emptyResetBtn = pane.querySelector(".help-empty-reset");
+        var manualSection = pane.querySelector("[data-help-manual-section]");
+        var qaSection = pane.querySelector("[data-help-qa-section]");
+        var manualItems = pane.querySelectorAll('[data-searchable="manual"]');
+        var qaGroups = pane.querySelectorAll(".qa-group");
+        var lang = pane.getAttribute("data-lang") || "en";
+
+        function runFilter() {
+          var raw = input.value || "";
+          var q = raw.trim().toLowerCase();
+          var tokens = q ? q.split(/\s+/) : [];
+          var strings = UI_STRINGS[lang] || UI_STRINGS.en;
+
+          if (clearBtn) {
+            clearBtn.classList.toggle("visible", raw.length > 0);
+          }
+
+          var manualMatches = 0;
+          for (var m = 0; m < manualItems.length; m++) {
+            var card = manualItems[m];
+            var hay = (card.textContent || "").toLowerCase();
+            var ok = !tokens.length || tokens.every(function (tok) { return hay.indexOf(tok) !== -1; });
+            card.classList.toggle("is-hidden", !ok);
+            if (ok) manualMatches++;
+          }
+          if (manualSection) {
+            manualSection.classList.toggle("is-hidden", tokens.length > 0 && manualMatches === 0);
+          }
+
+          var qaMatches = 0;
+          for (var g = 0; g < qaGroups.length; g++) {
+            var group = qaGroups[g];
+            var items = group.querySelectorAll('[data-searchable="qa"]');
+            var groupVisible = 0;
+            for (var k = 0; k < items.length; k++) {
+              var det = items[k];
+              var text = (det.textContent || "").toLowerCase();
+              var matched = !tokens.length || tokens.every(function (tok) { return text.indexOf(tok) !== -1; });
+              det.classList.toggle("is-hidden", !matched);
+              if (matched) {
+                groupVisible++;
+                qaMatches++;
+                if (tokens.length > 0) {
+                  det.setAttribute("open", "");
+                }
+              }
+            }
+            group.classList.toggle("is-hidden", tokens.length > 0 && groupVisible === 0);
+          }
+          if (qaSection) {
+            qaSection.classList.toggle("is-hidden", tokens.length > 0 && qaMatches === 0);
+          }
+
+          var totalMatches = manualMatches + qaMatches;
+          if (emptyEl) {
+            emptyEl.classList.toggle("visible", tokens.length > 0 && totalMatches === 0);
+          }
+          if (metaEl) {
+            if (!tokens.length) {
+              metaEl.textContent = "";
+            } else if (totalMatches === 1) {
+              metaEl.textContent = strings.searchMatchOne;
+            } else {
+              metaEl.textContent = strings.searchMatches.replace("{n}", String(totalMatches));
+            }
+          }
+        }
+
+        function resetSearch() {
+          input.value = "";
+          var allDet = pane.querySelectorAll('[data-searchable="qa"]');
+          for (var d = 0; d < allDet.length; d++) {
+            allDet[d].removeAttribute("open");
+          }
+          runFilter();
+          input.focus();
+        }
+
+        input.addEventListener("input", runFilter);
+        if (clearBtn) clearBtn.addEventListener("click", resetSearch);
+        if (emptyResetBtn) emptyResetBtn.addEventListener("click", resetSearch);
+
+        try {
+          var qParam = new URLSearchParams(window.location.search).get("q");
+          if (qParam) {
+            input.value = qParam;
+            runFilter();
+          }
+        } catch (_) {
+          // Ignore URLSearchParams errors
+        }
+      })(panes[i]);
+    }
   }
 
   if (document.readyState === "loading") {

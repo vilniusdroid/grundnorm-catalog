@@ -1,0 +1,1099 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#FAF9F6" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#09090B" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="Complete User Manual and searchable Q&A Center for Grundnorm Daily: feeds, Clean Reader, Wiktionary dictionary, offline podcasts, JSON backups, plans, EU refunds, and local-first privacy.">
+  <title>User Manual &amp; Q&amp;A — Grundnorm Daily</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/logo.svg">
+  <link rel="icon" type="image/png" sizes="64x64" href="./assets/favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/apple-touch-icon.png">
+  <meta property="og:title" content="User Manual &amp; Q&amp;A — Grundnorm Daily">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="./assets/logo.png">
+  <script>(function(){try{var t=localStorage.getItem('gd_theme');if(t==='light'||t==='dark'){document.documentElement.setAttribute('data-theme',t);}var m=location.search.match(/[?&]lang=(en|lt|ru)\b/i);var l=m?m[1].toLowerCase():localStorage.getItem('gd_lang');if(!l){var n=(navigator.language||'en').toLowerCase().slice(0,2);if(n==='lt'||n==='ru')l=n;}if(l==='en'||l==='lt'||l==='ru'){document.documentElement.setAttribute('data-lang',l);document.documentElement.setAttribute('lang',l);}}catch(_){}})();</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/site.css">
+</head>
+<body data-page="help">
+  <a class="skip-link" href="#main-content" data-i18n="skipToContent">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html">
+        <img class="brand-logo" src="./assets/logo.svg" alt="Grundnorm Daily" width="32" height="32">
+        <span class="brand-name">Grundnorm Daily</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="./index.html" data-i18n="navHome">Home</a>
+        <span class="nav-sep" aria-hidden="true">&middot;</span>
+        <a href="./help.html" aria-current="page" data-i18n="navHelp">Manual &amp; Q&amp;A</a>
+        <span class="nav-sep" aria-hidden="true">&middot;</span>
+        <a href="./privacy.html" data-i18n="navPrivacy">Privacy</a>
+        <span class="nav-sep" aria-hidden="true">&middot;</span>
+        <a href="./terms.html" data-i18n="navTerms">Terms</a>
+        <span class="nav-sep" aria-hidden="true">&middot;</span>
+        <a href="./catalog.json" data-i18n="navCatalog">Catalog</a>
+      </nav>
+
+      <div class="header-controls">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-set-lang="lt" aria-pressed="false">LT</button>
+          <button type="button" class="lang-btn" data-set-lang="ru" aria-pressed="false">RU</button>
+        </div>
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ENGLISH -->
+    <div class="lang-pane" data-lang="en">
+      <div class="container">
+        <section class="section-first" aria-labelledby="en-help-title">
+          <p class="eyebrow">Documentation &amp; Help Center</p>
+          <h1 id="en-help-title">User Manual &amp; Q&amp;A</h1>
+          <p class="lead">
+            The complete online guide to <strong>Grundnorm Daily</strong>&mdash;from setting up
+            your multilingual feed and Clean Reader to offline podcasts, Wiktionary flashcards,
+            backups, and Google Play plans.
+          </p>
+
+          <div class="help-search-wrap">
+            <div class="help-search-box">
+              <svg class="help-search-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="11" cy="11" r="7"></circle>
+                <path d="M21 21l-4.35-4.35"></path>
+              </svg>
+              <input
+                type="search"
+                class="help-search-input"
+                placeholder="Search manual chapters &amp; Q&amp;A (e.g. Anki, RSS, paywall, refund, widget)…"
+                aria-label="Search User Manual and Q&A">
+              <button type="button" class="help-search-clear" aria-label="Clear search">&times;</button>
+            </div>
+            <div class="help-search-meta" aria-live="polite"></div>
+          </div>
+
+          <div class="help-empty-state" role="status">
+            <p>No matching topics found in the manual or Q&amp;A.</p>
+            <button type="button" class="btn-secondary help-empty-reset">Clear search</button>
+          </div>
+        </section>
+
+        <section class="section" data-help-manual-section aria-labelledby="en-manual-heading">
+          <p class="help-part-label">Part 1 &middot; Quick-Start Manual</p>
+          <h2 id="en-manual-heading">Six Chapters to Master Grundnorm Daily</h2>
+          <div class="manual-grid">
+            <article class="manual-card" data-searchable="manual">
+              <span class="manual-num">01</span>
+              <h3>Setting Up Your Feed</h3>
+              <p>
+                Choose any combination of the <strong>4 languages</strong> (English, Lithuanian,
+                German, Russian), <strong>5 disciplines</strong> (Law, Politics &amp; Global
+                Affairs, Medicine, Natural Sciences, Tech &amp; Engineering), and <strong>7
+                regions</strong>. Each discipline carries a calm accent dot, and you can switch
+                topic accents anytime in Settings to match your reading focus.
+              </p>
+            </article>
+
+            <article class="manual-card" data-searchable="manual">
+              <span class="manual-num">02</span>
+              <h3>Clean Reader vs. Publisher Browser</h3>
+              <p>
+                Full-text RSS feeds and supported free articles open in <strong>Clean Reader
+                View</strong> with serif typography, distraction-free spacing, and automatic reading
+                progress saving. Paywalled articles are clearly labeled and open directly in
+                <strong>Chrome Custom Tabs</strong> so your own publisher login and subscription
+                work seamlessly without bypassing paywalls.
+              </p>
+            </article>
+
+            <article class="manual-card" data-searchable="manual">
+              <span class="manual-num">03</span>
+              <h3>Dictionary, Underlining &amp; Flashcards</h3>
+              <p>
+                Tap any word in Clean Reader for an instant <strong>Wiktionary / Free Dictionary</strong>
+                definition and save underlined passages straight to your Vocabulary Desk. While
+                reading in Chrome Custom Tabs, select a word and choose <strong>&ldquo;Define in
+                Grundnorm&rdquo;</strong> from the Android context menu. You can also log words
+                manually while listening to podcasts, review built-in flashcards, and export to
+                <strong>Anki (CSV) or JSON</strong>.
+              </p>
+            </article>
+
+            <article class="manual-card" data-searchable="manual">
+              <span class="manual-num">04</span>
+              <h3>Podcasts &amp; Offline Listening</h3>
+              <p>
+                Filter audio shows by <strong>Briefings</strong> (short daily updates) or
+                <strong>Deep Dives</strong> (long-form interviews and lectures). Download episodes
+                in the background for flights or commutes, adjust <strong>playback speed</strong>,
+                set a <strong>sleep timer</strong>, and clear downloaded audio cache anytime from
+                Settings without touching your bookmarks or vocabulary.
+              </p>
+            </article>
+
+            <article class="manual-card" data-searchable="manual">
+              <span class="manual-num">05</span>
+              <h3>Managing Sources &amp; Fixing Failed Feeds</h3>
+              <p>
+                Enable or disable individual built-in outlets under <strong>Sources</strong>, or tap
+                <strong>+ RSS</strong> to subscribe to any website, Substack, journal, or podcast
+                RSS URL. If a publisher changes its feed URL, tap <strong>Update Catalog</strong> in
+                Settings to pull the latest verified endpoints. Persistent feed errors can be
+                reported straight to our support email.
+              </p>
+            </article>
+
+            <article class="manual-card" data-searchable="manual">
+              <span class="manual-num">06</span>
+              <h3>Backups, Home-Screen Widget &amp; Privacy</h3>
+              <p>
+                All reading history, underlines, flashcards, and settings stay strictly on your
+                device (Android Room &amp; DataStore). Export a complete <strong>JSON backup</strong>
+                anytime and import it on a new phone in seconds. Add the Grundnorm Daily
+                <strong>home-screen widget</strong> and pick between <strong>Paper</strong> and
+                <strong>Frosted</strong> styles for a calm glance at today&rsquo;s headlines.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section" data-help-qa-section aria-labelledby="en-qa-heading">
+          <p class="help-part-label">Part 2 &middot; Frequently Asked Questions</p>
+          <h2 id="en-qa-heading">Categorized Q&amp;A</h2>
+
+          <div class="qa-group">
+            <h3 class="qa-group-title">Sources &amp; Sync</h3>
+            <div class="qa-list">
+              <details class="qa-item" data-searchable="qa">
+                <summary>
+                  <span>Why did a news outlet or podcast fail to update, and what should I do?</span>
+                  <span class="qa-chevron" aria-hidden="true">&#9662;</span>
+                </summary>
+                <div class="qa-answer">
+                  <p>
+                    Because Grundnorm Daily connects directly from your device to each
+                    publisher&rsquo;s server (with no middleman), temporary outages, rate limits,
+                    or changed publisher RSS URLs can occasionally cause a feed to fail.
+                  </p>
+                  <p>
+                    First, open <strong>Settings &rarr; Update Catalog</strong> to download the
+                    latest daily-verified feed URLs from our public repository. If a single outlet
+                    still fails after updating, wait a few minutes and refresh, or email us at
+                    <a href="mailto:grundnorm.daily@gmail.com">grundnorm.daily@gmail.com</a> so we
+                    can inspect and patch the catalog for everyone.
+                  </p>
+                </div>
+              </details>
+
+              <details class="qa-item" data-searchable="qa">
+                <summary>
+                  <span>How do I add my own website or RSS feed?</span>
+                  <span class="qa-chevron" aria-hidden="true">&#9662;</span>
+                </summary>
+                <div class="qa-answer">
+                  <p>
+                    Open the <strong>Sources</strong> screen and tap <strong>+ RSS</strong>. Paste
+                    either a direct RSS/Atom/Podcast XML URL or a regular website URL&mdash;Grundnorm
+                    Daily validates the feed, detects whether it is an article publication or
+                    podcast, and lets you assign it to your preferred discipline and language.
+                  </p>
+                </div>
+              </details>
+            </div>
+          </div>
+
+          <div class="qa-group">
+            <h3 class="qa-group-title">Reading &amp; Dictionary</h3>
+            <div class="qa-list">
+              <details class="qa-item" data-searchable="qa">
+                <summary>
+                  <span>Why do some articles open in the browser or ask for a publisher subscription?</span>
+                  <span class="qa-chevron" aria-hidden="true">&#9662;</span>
+                </summary>
+                <div class="qa-answer">
+                  <p>
+                    Some publishers distribute only short excerpts in their official RSS feeds or
+                    protect full journalism behind a subscriber paywall. Grundnorm Daily strictly
+                    respects publisher copyrights and <strong>never bypasses paywalls</strong>.
+                  </p>
+                  <p>
+                    Opening these articles in <strong>Chrome Custom Tabs</strong> lets you read
+                    directly on the publisher&rsquo;s site using your own existing browser session
+                    and subscription while keeping instant access to <em>Define in Grundnorm</em>.
+                  </p>
+                </div>
+              </details>
+
+              <details class="qa-item" data-searchable="qa">
+                <summary>
+                  <span>How do I look up words from articles, browser pages, or podcasts?</span>
+                  <span class="qa-chevron" aria-hidden="true">&#9662;</span>
+                </summary>
+                <div class="qa-answer">
+                  <p>
+                    <strong>In Clean Reader:</strong> Tap any word to see instant Wiktionary / Free
+                    Dictionary definitions and save it with its context sentence.
+                  </p>
+                  <p>
+                    <strong>In Chrome Custom Tabs / Browser:</strong> Long-press to highlight a
+                    word and tap <strong>&ldquo;Define in Grundnorm&rdquo;</strong> in the Android
+                    text selection menu.
+                  </p>
+                  <p>
+                    <strong>While listening to Podcasts:</strong> Open the Vocabulary Desk or tap
+                    the quick-add button to type and define a word manually and save it straight to
+                    your flashcards.
+                  </p>
+                </div>
+              </details>
+            </div>
+          </div>
+
+          <div class="qa-group">
+            <h3 class="qa-group-title">Podcasts &amp; Offline</h3>
+            <div class="qa-list">
+              <details class="qa-item" data-searchable="qa">
+                <summary>
+                  <span>How do I save space or clear downloaded podcasts without losing my dictionary?</span>
+                  <span class="qa-chevron" aria-hidden="true">&#9662;</span>
+                </summary>
+                <div class="qa-answer">
+                  <p>
+                    Downloaded podcast audio files are stored separately from your local Room
+                    database. You can delete individual episodes from the Downloads view or use
+                    <strong>Settings &rarr; Clear Audio Cache</strong> to reclaim storage
+                    immediately&mdash;your saved vocabulary, flashcards, bookmarks, underlines, and
+                    custom feeds remain completely untouched.
+                  </p>
+                </div>
+              </details>
+
+              <details class="qa-item" data-searchable="qa">
+                <summary>
+                  <span>How do I transfer my dictionary and bookmarks to a new phone?</span>
+                  <span class="qa-chevron" aria-hidden="true">&#9662;</span>
+                </summary>
+                <div class="qa-answer">
+                  <p>
+                    Because Grundnorm Daily stores everything locally with no cloud account, go to
+                    <strong>Settings &rarr; Backup &amp; Export</strong> on your current phone and
+                    export a <strong>JSON backup</strong> file (you can save it to Google Drive,
+                    email it to yourself, or copy it via USB). On your new phone, install Grundnorm
+                    Daily and tap <strong>Import JSON Backup</strong> to restore your dictionary,
+                    flashcards, bookmarks, and preferences.
+                  </p>
+                </div>
+              </details>
+            </div>
+          </div>
+
+          <div class="qa-group">
+            <h3 class="qa-group-title">Plans, Refunds &amp; Privacy</h3>
+            <div class="qa-list">
+              <details class="qa-item" data-searchable="qa">
+                <summary>
+                  <span>What is included in Monthly (&euro;1.99), Annual (&euro;14.99), and Lifetime (&euro;29.99) plans?</span>
+                  <span class="qa-chevron" aria-hidden="true">&#9662;</span>
+                </summary>
+                <div class="qa-answer">
+                  <p>
+                    Every plan unlocks the exact same full feature set: all 5 curated disciplines
+                    and 4 languages with automatic catalog updates, Clean Reader View, Chrome Custom
+                    Tabs integration, offline podcast downloads with playback speed and sleep timer,
+                    Wiktionary tap-to-define dictionary, manual word logging, flashcards, Anki/JSON
+                    export, home-screen widgets, and 100% local-first privacy.
+                  </p>
+                  <p>
+                    <strong>Lifetime Unlock (&euro;29.99 one-time)</strong> covers permanent access
+                    to all <strong>local, on-device core features</strong> and ongoing core app
+                    updates with no recurring fees. It expressly excludes optional future
+                    cloud-hosted, server-synced, or AI-powered add-ons (if ever introduced) as well
+                    as separate third-party publisher subscriptions.
+                  </p>
+                </div>
+              </details>
+
+              <details class="qa-item" data-searchable="qa">
+                <summary>
+                  <span>How do I cancel a 7-day free trial, manage subscriptions, or request an EU refund?</span>
+                  <span class="qa-chevron" aria-hidden="true">&#9662;</span>
+                </summary>
+                <div class="qa-answer">
+                  <p>
+                    <strong>Cancelling trials &amp; subscriptions:</strong> Open the <strong>Google
+                    Play Store &rarr; Profile &rarr; Payments &amp; subscriptions &rarr;
+                    Subscriptions</strong> and cancel at least 24 hours before renewal. Cancelling
+                    during the 7-day free trial costs <strong>&euro;0</strong>. Note that
+                    uninstalling the app does not cancel a Google Play subscription.
+                  </p>
+                  <p>
+                    <strong>Refunds &amp; 14-day EU consumer rights:</strong> Within 48 hours of
+                    purchase, you can request a refund directly at
+                    <a href="https://play.google.com/store/account/orderhistory" rel="noopener noreferrer">play.google.com/store/account/orderhistory</a>.
+                    Under EU consumer law (Directive 2011/83/EU), if you experienced a billing
+                    error, accidental renewal, or defective service, email
+                    <a href="mailto:grundnorm.daily@gmail.com">grundnorm.daily@gmail.com</a> or call
+                    <a href="tel:+37066388185">+370 663 88185</a> with your Google Play order
+                    <span class="mono">GPA.</span> number for prompt assistance. Full details are in
+                    our <a href="./terms.html">Terms of Service</a>.
+                  </p>
+                </div>
+              </details>
+
+              <details class="qa-item" data-searchable="qa">
+                <summary>
+                  <span>Does Grundnorm Daily track my reading, show ads, or require an account?</span>
+                  <span class="qa-chevron" aria-hidden="true">&#9662;</span>
+                </summary>
+                <div class="qa-answer">
+                  <p>
+                    <strong>No.</strong> Grundnorm Daily requires no account, displays zero ads,
+                    contains zero analytics or tracking SDKs, and operates no user backend server.
+                    Everything you read, save, or underline stays privately on your device. Read our
+                    full GDPR disclosures in the <a href="./privacy.html">Privacy Policy</a>.
+                  </p>
+                </div>
+              </details>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" aria-labelledby="en-support-heading">
+          <h2 id="en-support-heading">Still Need Help? Contact Us Directly</h2>
+          <div class="contact-card">
+            <p>
+              Can&rsquo;t find an answer, spotted a broken feed, or need billing assistance? Reach
+              the developer directly:
+            </p>
+            <ul class="contact-list">
+              <li>
+                <span class="contact-key">Email</span>
+                <span class="contact-val"><a href="mailto:grundnorm.daily@gmail.com">grundnorm.daily@gmail.com</a></span>
+              </li>
+              <li>
+                <span class="contact-key">Phone</span>
+                <span class="contact-val"><a href="tel:+37066388185">+370 663 88185</a></span>
+              </li>
+              <li>
+                <span class="contact-key">Legal &amp; Catalog Links</span>
+                <span class="contact-val">
+                  <a href="./privacy.html">Privacy Policy</a> &middot;
+                  <a href="./terms.html">Terms of Service</a> &middot;
+                  <a href="./catalog.json" class="mono">catalog.json</a>
+                </span>
+              </li>
+            </ul>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <!-- LITHUANIAN -->
+    <div class="lang-pane" data-lang="lt">
+      <div class="container">
+        <section class="section-first" aria-labelledby="lt-help-title">
+          <p class="eyebrow">Dokumentacija ir pagalbos centras</p>
+          <h1 id="lt-help-title">Naudotojo vadovas ir DUK</h1>
+          <p class="lead">
+            Išsamus internetinis <strong>„Grundnorm Daily“</strong> gidas &ndash; nuo daugiakalbio
+            srauto ir švarios skaityklės nustatymo iki tinklalaidžių neprisijungus, „Wiktionary“
+            kortelių, atsarginių kopijų ir „Google Play“ planų.
+          </p>
+
+          <div class="help-search-wrap">
+            <div class="help-search-box">
+              <svg class="help-search-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="11" cy="11" r="7"></circle>
+                <path d="M21 21l-4.35-4.35"></path>
+              </svg>
+              <input
+                type="search"
+                class="help-search-input"
+                placeholder="Ieškoti vadove ir DUK (pvz., Anki, RSS, žodynas, grąžinimas, valdiklis)…"
+                aria-label="Ieškoti naudotojo vadove ir DUK">
+              <button type="button" class="help-search-clear" aria-label="Išvalyti paiešką">&times;</button>
+            </div>
+            <div class="help-search-meta" aria-live="polite"></div>
+          </div>
+
+          <div class="help-empty-state" role="status">
+            <p>Atitinkančių temų vadove ar DUK nerasta.</p>
+            <button type="button" class="btn-secondary help-empty-reset">Išvalyti paiešką</button>
+          </div>
+        </section>
+
+        <section class="section" data-help-manual-section aria-labelledby="lt-manual-heading">
+          <p class="help-part-label">1 dalis &middot; Greitos pradžios vadovas</p>
+          <h2 id="lt-manual-heading">Šeši skyriai darbui su „Grundnorm Daily“</h2>
+          <div class="manual-grid">
+            <article class="manual-card" data-searchable="manual">
+              <span class="manual-num">01</span>
+              <h3>Srauto nustatymas</h3>
+              <p>
+                Pasirinkite norimą <strong>4 kalbų</strong> (anglų, lietuvių, vokiečių, rusų),
+                <strong>5 sričių</strong> (Teisė, Politika ir pasaulis, Medicina, Gamtos mokslai,
+                Technologijos ir inžinerija) bei <strong>7 regionų</strong> derinį. Kiekviena sritis
+                turi savitą spalvinį akcentą, kurį galite keisti Nustatymuose.
+              </p>
+            </article>
+
+            <article class="manual-card" data-searchable="manual">
+              <span class="manual-num">02</span>
+              <h3>Švari skaityklė ir leidėjo naršyklė</h3>
+              <p>
+                Viso teksto RSS ir nemokami straipsniai atveriami <strong>švariame skaitymo režime
+                (Clean Reader View)</strong> su automatiniu skaitymo pažangos išsaugojimu. Mokami
+                straipsniai yra aiškiai pažymėti ir atveriami tiesiogiai <strong>„Chrome Custom
+                Tabs“</strong>, kad veiktų jūsų pačių leidėjo prisijungimas neapeinant mokamo
+                turinio užtvarų.
+              </p>
+            </article>
+
+            <article class="manual-card" data-searchable="manual">
+              <span class="manual-num">03</span>
+              <h3>Žodynas, pabraukimai ir mokymosi kortelės</h3>
+              <p>
+                Palietę žodį švarioje skaityklėje iškart matysite <strong>„Wiktionary“ / „Free
+                Dictionary“</strong> apibrėžtį ir galėsite išsaugoti pabrauktą sakinį. Naršyklėje
+                pažymėkite žodį ir pasirinkite <strong>„Define in Grundnorm“</strong> „Android“
+                kontekstiniame meniu. Žodžius iš tinklalaidžių galima įrašyti rankiniu būdu, o
+                korteles eksportuoti į <strong>„Anki“ (CSV) arba JSON</strong>.
+              </p>
+            </article>
+
+            <article class="manual-card" data-searchable="manual">
+              <span class="manual-num">04</span>
+              <h3>Tinklalaidės ir klausymas neprisijungus</h3>
+              <p>
+                Filtruokite laidas pagal <strong>Apžvalgas (Briefings)</strong> arba <strong>Išsamius
+                pokalbius (Deep Dives)</strong>. Atsisiųskite epizodus fone kelionėms, keiskite
+                <strong>atkūrimo greitį</strong>, nustatykite <strong>miego laikmatį</strong> ir bet
+                kada išvalykite garso podėlį Nustatymuose neprarasdami žodyno.
+              </p>
+            </article>
+
+            <article class="manual-card" data-searchable="manual">
+              <span class="manual-num">05</span>
+              <h3>Šaltinių valdymas ir neveikiančių srautų tvarkymas</h3>
+              <p>
+                Įjunkite ar išjunkite integruotus leidinius skiltyje <strong>Šaltiniai</strong> arba
+                spauskite <strong>+ RSS</strong> norėdami pridėti savo svetainę ar tinklalaidę. Jei
+                leidėjas pakeitė RSS adresą, Nustatymuose pasirinkite <strong>Atnaujinti katalogą
+                (Update Catalog)</strong>. Apie pasikartojančias klaidas praneškite mums el. paštu.
+              </p>
+            </article>
+
+            <article class="manual-card" data-searchable="manual">
+              <span class="manual-num">06</span>
+              <h3>Atsarginės kopijos, valdiklis ir privatumas</h3>
+              <p>
+                Visa skaitymo istorija, žymės, žodyno kortelės ir nustatymai lieka tik jūsų
+                įrenginyje („Android Room“ ir „DataStore“). Bet kada eksportuokite <strong>JSON
+                atsarginę kopiją</strong> ir perkelkite ją į naują telefoną. Pridėkite pradžios
+                ekrano <strong>valdiklį</strong> pasirinkdami <strong>Paper</strong> arba
+                <strong>Frosted</strong> stilių.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section" data-help-qa-section aria-labelledby="lt-qa-heading">
+          <p class="help-part-label">2 dalis &middot; Dažniausiai užduodami klausimai</p>
+          <h2 id="lt-qa-heading">Kategorizuoti DUK</h2>
+
+          <div class="qa-group">
+            <h3 class="qa-group-title">Šaltiniai ir sinchronizavimas</h3>
+            <div class="qa-list">
+              <details class="qa-item" data-searchable="qa">
+                <summary>
+                  <span>Kodėl nepavyko atnaujinti naujienų šaltinio ar tinklalaidės ir ką daryti?</span>
+                  <span class="qa-chevron" aria-hidden="true">&#9662;</span>
+                </summary>
+                <div class="qa-answer">
+                  <p>
+                    „Grundnorm Daily“ jungiasi tiesiogiai iš jūsų įrenginio prie leidėjo serverio be
+                    tarpinio serverio, todėl laikini leidėjo sutrikimai arba pasikeitęs RSS adresas
+                    gali sukelti klaidą.
+                  </p>
+                  <p>
+                    Pirmiausia atidarykite <strong>Nustatymai &rarr; Atnaujinti katalogą</strong>,
+                    kad atsisiųstumėte naujausias kasdien tikrinamas nuorodas. Jei klaida išlieka,
+                    parašykite mums į
+                    <a href="mailto:grundnorm.daily@gmail.com">grundnorm.daily@gmail.com</a> &ndash;
+                    patikrinsime ir atnaujinsime srautą kataloge.
+                  </p>
+                </div>
+              </details>
+
+              <details class="qa-item" data-searchable="qa">
+                <summary>
+                  <span>Kaip pridėti savo svetainę arba RSS srautą?</span>
+                  <span class="qa-chevron" aria-hidden="true">&#9662;</span>
+                </summary>
+                <div class="qa-answer">
+                  <p>
+                    Skiltyje <strong>Šaltiniai</strong> paspauskite <strong>+ RSS</strong> ir
+                    įklijuokite tiesioginį RSS/Atom/tinklalaidės XML adresą arba svetainės nuorodą.
+                    Programėlė patikrins srautą, atpažins straipsnius ar garso įrašus ir leis
+                    priskirti norimai sričiai bei kalbai.
+                  </p>
+                </div>
+              </details>
+            </div>
+          </div>
+
+          <div class="qa-group">
+            <h3 class="qa-group-title">Skaitymas ir žodynas</h3>
+            <div class="qa-list">
+              <details class="qa-item" data-searchable="qa">
+                <summary>
+                  <span>Kodėl kai kurie straipsniai atveriami naršyklėje arba prašo leidėjo prenumeratos?</span>
+                  <span class="qa-chevron" aria-hidden="true">&#9662;</span>
+                </summary>
+                <div class="qa-answer">
+                  <p>
+                    Dalis leidėjų oficialiuose RSS srautuose pateikia tik trumpą ištrauką arba
+                    saugo visą tekstą už prenumeratos užtvaros. „Grundnorm Daily“ gerbia leidėjų
+                    autorių teises ir <strong>niekada neapeina mokamo turinio ribojimų</strong>.
+                  </p>
+                  <p>
+                    Atveriant straipsnį per <strong>„Chrome Custom Tabs“</strong> galite naudotis
+                    savo leidėjo paskyra bei prenumerata ir kartu pasitelkti <em>Define in
+                    Grundnorm</em> žodyną.
+                  </p>
+                </div>
+              </details>
+
+              <details class="qa-item" data-searchable="qa">
+                <summary>
+                  <span>Kaip ieškoti žodžių straipsniuose, naršyklėje ar klausantis tinklalaidžių?</span>
+                  <span class="qa-chevron" aria-hidden="true">&#9662;</span>
+                </summary>
+                <div class="qa-answer">
+                  <p>
+                    <strong>Švarioje skaityklėje:</strong> Tiesiog palieskite bet kurį žodį &ndash;
+                    iškart matysite „Wiktionary“ / „Free Dictionary“ reikšmę ir galėsite išsaugoti
+                    su konteksto sakiniu.
+                  </p>
+                  <p>
+                    <strong>Naršyklėje („Chrome Custom Tabs“):</strong> Pažymėkite žodį ir „Android“
+                    meniu pasirinkite <strong>„Define in Grundnorm“</strong>.
+                  </p>
+                  <p>
+                    <strong>Klausantis tinklalaidžių:</strong> Žodyno skiltyje paspauskite rankinio
+                    pridėjimo mygtuką, įveskite išgirstą žodį ir išsaugokite jį mokymosi kortelėse.
+                  </p>
+                </div>
+              </details>
+            </div>
+          </div>
+
+          <div class="qa-group">
+            <h3 class="qa-group-title">Tinklalaidės ir darbas neprisijungus</h3>
+            <div class="qa-list">
+              <details class="qa-item" data-searchable="qa">
+                <summary>
+                  <span>Kaip atlaisvinti vietos ar ištrinti atsisiųstas tinklalaides neprarandant žodyno?</span>
+                  <span class="qa-chevron" aria-hidden="true">&#9662;</span>
+                </summary>
+                <div class="qa-answer">
+                  <p>
+                    Atsisiųsti garso failai saugomi atskirai nuo jūsų duomenų bazės. Galite ištrinti
+                    atskirus epizodus arba pasirinkti <strong>Nustatymai &rarr; Išvalyti garso
+                    podėlį</strong> &ndash; jūsų žodynas, kortelės, žymės ir pabraukimai išliks
+                    visiškai nepaliesti.
+                  </p>
+                </div>
+              </details>
+
+              <details class="qa-item" data-searchable="qa">
+                <summary>
+                  <span>Kaip perkelti savo žodyną ir žymes į naują telefoną?</span>
+                  <span class="qa-chevron" aria-hidden="true">&#9662;</span>
+                </summary>
+                <div class="qa-answer">
+                  <p>
+                    Kadangi programėlė nenaudoja debesijos paskyros, sename telefone atidarykite
+                    <strong>Nustatymai &rarr; Atsarginė kopija ir eksportas</strong> ir išsaugokite
+                    <strong>JSON</strong> failą. Naujame telefone įdiekite „Grundnorm Daily“ ir
+                    pasirinkite <strong>Importuoti JSON kopiją</strong> &ndash; visas žodynas,
+                    kortelės, žymės ir nustatymai bus atkurti.
+                  </p>
+                </div>
+              </details>
+            </div>
+          </div>
+
+          <div class="qa-group">
+            <h3 class="qa-group-title">Planai, grąžinimai ir privatumas</h3>
+            <div class="qa-list">
+              <details class="qa-item" data-searchable="qa">
+                <summary>
+                  <span>Kas įtraukta į Mėnesinį (1,99 &euro;), Metinį (14,99 &euro;) ir Neribotos prieigos (29,99 &euro;) planus?</span>
+                  <span class="qa-chevron" aria-hidden="true">&#9662;</span>
+                </summary>
+                <div class="qa-answer">
+                  <p>
+                    Visi planai suteikia tas pačias pilnas funkcijas: visas 5 sritis ir 4 kalbas su
+                    automatiniu katalogo atnaujinimu, švarią skaityklę, „Chrome Custom Tabs“,
+                    tinklalaidžių atsisiuntimą su greičio reguliavimu ir miego laikmačiu,
+                    „Wiktionary“ žodyną, rankinį žodžių fiksavimą, korteles, „Anki“/JSON eksportą,
+                    pradžios ekrano valdiklį ir 100 % lokalų privatumą.
+                  </p>
+                  <p>
+                    <strong>Neribota prieiga (29,99 &euro; vienkartinis mokėjimas)</strong> apima
+                    nuolatinę prieigą prie visų <strong>lokalių įrenginio pagrindinių
+                    funkcijų</strong> ir jų atnaujinimų be pasikartojančių mokesčių. Ji aiškiai
+                    neapima būsimų pasirenkamų debesijos/serverio/DI priedų (jei kada nors bus
+                    pristatyti) ir atskirų mokamų leidėjų prenumeratų.
+                  </p>
+                </div>
+              </details>
+
+              <details class="qa-item" data-searchable="qa">
+                <summary>
+                  <span>Kaip atšaukti 7 dienų bandymą, valdyti prenumeratą ar prašyti ES pinigų grąžinimo?</span>
+                  <span class="qa-chevron" aria-hidden="true">&#9662;</span>
+                </summary>
+                <div class="qa-answer">
+                  <p>
+                    <strong>Atšaukimas:</strong> Atidarykite <strong>„Google Play“ &rarr; Profilis
+                    &rarr; Mokėjimai ir prenumeratos &rarr; Prenumeratos</strong> ir atšaukite likus
+                    bent 24 val. iki pratęsimo. Atšaukus per 7 dienų bandomąjį laikotarpį mokestis
+                    yra <strong>0 &euro;</strong>. Programėlės išdiegimas prenumeratos neatšaukia.
+                  </p>
+                  <p>
+                    <strong>Grąžinimai ir 14 dienų ES vartotojų teisės:</strong> Per 48 val. nuo
+                    pirkimo grąžinimo galite prašyti tiesiogiai
+                    <a href="https://play.google.com/store/account/orderhistory" rel="noopener noreferrer">play.google.com/store/account/orderhistory</a>.
+                    Pagal ES Direktyvą 2011/83/ES dėl mokėjimo klaidos, netyčinio pratęsimo ar
+                    paslaugos trikdžio rašykite
+                    <a href="mailto:grundnorm.daily@gmail.com">grundnorm.daily@gmail.com</a> arba
+                    skambinkite <a href="tel:+37066388185">+370 663 88185</a> (nurodydami
+                    <span class="mono">GPA.</span> užsakymo numerį). Išsamiau &ndash;
+                    <a href="./terms.html">Naudojimosi sąlygose</a>.
+                  </p>
+                </div>
+              </details>
+
+              <details class="qa-item" data-searchable="qa">
+                <summary>
+                  <span>Ar „Grundnorm Daily“ seka mano skaitymą, rodo reklamas ar reikalauja paskyros?</span>
+                  <span class="qa-chevron" aria-hidden="true">&#9662;</span>
+                </summary>
+                <div class="qa-answer">
+                  <p>
+                    <strong>Ne.</strong> Programėlei nereikia jokios paskyros, joje nėra reklamų,
+                    jokios analitikos ar sekimo SDK ir jokio naudotojų serverio. Viskas saugoma tik
+                    jūsų įrenginyje. Išsamūs BDAR paaiškinimai pateikti
+                    <a href="./privacy.html">Privatumo politikoje</a>.
+                  </p>
+                </div>
+              </details>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" aria-labelledby="lt-support-heading">
+          <h2 id="lt-support-heading">Vis dar reikia pagalbos? Susisiekite tiesiogiai</h2>
+          <div class="contact-card">
+            <p>
+              Neradote atsakymo, pastebėjote neveikiantį RSS srautą ar reikia pagalbos dėl
+              mokėjimo? Rašykite arba skambinkite kūrėjui:
+            </p>
+            <ul class="contact-list">
+              <li>
+                <span class="contact-key">El. paštas</span>
+                <span class="contact-val"><a href="mailto:grundnorm.daily@gmail.com">grundnorm.daily@gmail.com</a></span>
+              </li>
+              <li>
+                <span class="contact-key">Telefonas</span>
+                <span class="contact-val"><a href="tel:+37066388185">+370 663 88185</a></span>
+              </li>
+              <li>
+                <span class="contact-key">Teisinė informacija ir katalogas</span>
+                <span class="contact-val">
+                  <a href="./privacy.html">Privatumo politika</a> &middot;
+                  <a href="./terms.html">Naudojimosi sąlygos</a> &middot;
+                  <a href="./catalog.json" class="mono">catalog.json</a>
+                </span>
+              </li>
+            </ul>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <!-- RUSSIAN -->
+    <div class="lang-pane" data-lang="ru">
+      <div class="container">
+        <section class="section-first" aria-labelledby="ru-help-title">
+          <p class="eyebrow">Документация и центр помощи</p>
+          <h1 id="ru-help-title">Руководство и вопросы</h1>
+          <p class="lead">
+            Полное онлайн-руководство по <strong>Grundnorm Daily</strong> &mdash; от настройки
+            многоязычной ленты и чистого режима чтения до офлайн-подкастов, словаря Wiktionary,
+            резервных копий и тарифов Google Play.
+          </p>
+
+          <div class="help-search-wrap">
+            <div class="help-search-box">
+              <svg class="help-search-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="11" cy="11" r="7"></circle>
+                <path d="M21 21l-4.35-4.35"></path>
+              </svg>
+              <input
+                type="search"
+                class="help-search-input"
+                placeholder="Поиск по руководству и вопросам (например: Anki, RSS, пейволл, возврат, виджет)…"
+                aria-label="Поиск по руководству и вопросам">
+              <button type="button" class="help-search-clear" aria-label="Очистить поиск">&times;</button>
+            </div>
+            <div class="help-search-meta" aria-live="polite"></div>
+          </div>
+
+          <div class="help-empty-state" role="status">
+            <p>Подходящих разделов в руководстве и вопросах не найдено.</p>
+            <button type="button" class="btn-secondary help-empty-reset">Сбросить поиск</button>
+          </div>
+        </section>
+
+        <section class="section" data-help-manual-section aria-labelledby="ru-manual-heading">
+          <p class="help-part-label">Часть 1 &middot; Краткое руководство</p>
+          <h2 id="ru-manual-heading">Шесть шагов к освоению Grundnorm Daily</h2>
+          <div class="manual-grid">
+            <article class="manual-card" data-searchable="manual">
+              <span class="manual-num">01</span>
+              <h3>Настройка ленты</h3>
+              <p>
+                Выберите любое сочетание <strong>4 языков</strong> (английский, литовский, немецкий,
+                русский), <strong>5 дисциплин</strong> (Право, Политика и мир, Медицина,
+                Естественные науки, Технологии и инженерия) и <strong>7 регионов</strong>. У каждой
+                дисциплины свой спокойный цветовой акцент, который можно переключить в настройках.
+              </p>
+            </article>
+
+            <article class="manual-card" data-searchable="manual">
+              <span class="manual-num">02</span>
+              <h3>Чистый ридер и браузер издателя</h3>
+              <p>
+                Полнотекстовые RSS-ленты и открытые статьи загружаются в <strong>чистом режиме
+                чтения (Clean Reader View)</strong> с автоматическим сохранением прогресса. Статьи с
+                пейволлом отмечены отдельно и открываются в <strong>Chrome Custom Tabs</strong>,
+                чтобы вы могли читать по собственной подписке без обхода пейволлов.
+              </p>
+            </article>
+
+            <article class="manual-card" data-searchable="manual">
+              <span class="manual-num">03</span>
+              <h3>Словарь, подчёркивания и карточки</h3>
+              <p>
+                Нажимайте на любое слово в чистом ридере для мгновенного определения из
+                <strong>Wiktionary / Free Dictionary</strong> и сохраняйте выделения в словарь. В
+                Chrome Custom Tabs выделите слово и выберите <strong>«Define in Grundnorm»</strong> в
+                контекстном меню Android. Слова из подкастов можно добавлять вручную, а карточки
+                экспортировать в <strong>Anki (CSV) или JSON</strong>.
+              </p>
+            </article>
+
+            <article class="manual-card" data-searchable="manual">
+              <span class="manual-num">04</span>
+              <h3>Подкасты и офлайн-прослушивание</h3>
+              <p>
+                Фильтруйте выпуски по форматам <strong>Дайджесты (Briefings)</strong> и
+                <strong>Глубокие разборы (Deep Dives)</strong>. Загружайте эпизоды в фоне для
+                поездок, настраивайте <strong>скорость воспроизведения</strong> и <strong>таймер
+                сна</strong>, а при необходимости очищайте аудиокэш в настройках, не затрагивая
+                словарь и закладки.
+              </p>
+            </article>
+
+            <article class="manual-card" data-searchable="manual">
+              <span class="manual-num">05</span>
+              <h3>Управление источниками и исправление лент</h3>
+              <p>
+                Включайте и отключайте встроенные издания в разделе <strong>Источники</strong> или
+                нажмите <strong>+ RSS</strong>, чтобы добавить любой сайт, блог или подкаст. Если
+                издатель сменил адрес ленты, нажмите <strong>Обновить каталог (Update
+                Catalog)</strong> в настройках. О постоянных ошибках лент сообщайте нам по почте.
+              </p>
+            </article>
+
+            <article class="manual-card" data-searchable="manual">
+              <span class="manual-num">06</span>
+              <h3>Резервные копии, виджет и приватность</h3>
+              <p>
+                История чтения, закладки, карточки и настройки хранятся строго локально на устройстве
+                (Android Room и DataStore). Экспортируйте полную <strong>резервную копию
+                JSON</strong> в любой момент и импортируйте её на новый телефон. Добавьте
+                <strong>виджет на главный экран</strong> в стиле <strong>Paper</strong> или
+                <strong>Frosted</strong>.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section" data-help-qa-section aria-labelledby="ru-qa-heading">
+          <p class="help-part-label">Часть 2 &middot; Частые вопросы</p>
+          <h2 id="ru-qa-heading">Ответы по категориям</h2>
+
+          <div class="qa-group">
+            <h3 class="qa-group-title">Источники и синхронизация</h3>
+            <div class="qa-list">
+              <details class="qa-item" data-searchable="qa">
+                <summary>
+                  <span>Почему издание или подкаст не обновились и что делать?</span>
+                  <span class="qa-chevron" aria-hidden="true">&#9662;</span>
+                </summary>
+                <div class="qa-answer">
+                  <p>
+                    Grundnorm Daily подключается напрямую с вашего устройства к серверу каждого
+                    издателя без посредников, поэтому временные сбои сервера или смена URL RSS-ленты
+                    могут вызывать ошибку обновления.
+                  </p>
+                  <p>
+                    Сначала откройте <strong>Настройки &rarr; Обновить каталог</strong>, чтобы
+                    загрузить свежие проверенные адреса из публичного репозитория. Если ошибка
+                    сохраняется, напишите на
+                    <a href="mailto:grundnorm.daily@gmail.com">grundnorm.daily@gmail.com</a>, и мы
+                    оперативно исправим запись в каталоге.
+                  </p>
+                </div>
+              </details>
+
+              <details class="qa-item" data-searchable="qa">
+                <summary>
+                  <span>Как добавить собственный сайт или RSS-ленту?</span>
+                  <span class="qa-chevron" aria-hidden="true">&#9662;</span>
+                </summary>
+                <div class="qa-answer">
+                  <p>
+                    Откройте раздел <strong>Источники</strong> и нажмите <strong>+ RSS</strong>.
+                    Вставьте прямую ссылку на RSS/Atom/подкаст-фид или адрес сайта &mdash;
+                    приложение проверит XML, определит тип (статьи или подкаст) и позволит выбрать
+                    дисциплину и язык.
+                  </p>
+                </div>
+              </details>
+            </div>
+          </div>
+
+          <div class="qa-group">
+            <h3 class="qa-group-title">Чтение и словарь</h3>
+            <div class="qa-list">
+              <details class="qa-item" data-searchable="qa">
+                <summary>
+                  <span>Почему некоторые статьи открываются в браузере или просят подписку издателя?</span>
+                  <span class="qa-chevron" aria-hidden="true">&#9662;</span>
+                </summary>
+                <div class="qa-answer">
+                  <p>
+                    Часть изданий публикует в официальном RSS только краткий анонс или закрывает
+                    полный текст платной подпиской. Grundnorm Daily уважает авторские права
+                    издателей и <strong>никогда не обходит пейволлы</strong>.
+                  </p>
+                  <p>
+                    Открытие таких материалов в <strong>Chrome Custom Tabs</strong> позволяет читать
+                    на сайте издателя под вашей подпиской и одновременно пользоваться поиском слов
+                    <em>Define in Grundnorm</em>.
+                  </p>
+                </div>
+              </details>
+
+              <details class="qa-item" data-searchable="qa">
+                <summary>
+                  <span>Как искать слова в статьях, браузере и во время прослушивания подкастов?</span>
+                  <span class="qa-chevron" aria-hidden="true">&#9662;</span>
+                </summary>
+                <div class="qa-answer">
+                  <p>
+                    <strong>В чистом ридере:</strong> Нажмите на слово, чтобы увидеть определение из
+                    Wiktionary / Free Dictionary и сохранить его вместе с контекстом.
+                  </p>
+                  <p>
+                    <strong>В браузере (Chrome Custom Tabs):</strong> Выделите слово и выберите
+                    <strong>«Define in Grundnorm»</strong> в системном меню Android.
+                  </p>
+                  <p>
+                    <strong>При прослушивании подкастов:</strong> Откройте Словарь и добавьте
+                    услышанное слово вручную &mdash; приложение подгрузит определение и сохранит
+                    карточку.
+                  </p>
+                </div>
+              </details>
+            </div>
+          </div>
+
+          <div class="qa-group">
+            <h3 class="qa-group-title">Подкасты и офлайн</h3>
+            <div class="qa-list">
+              <details class="qa-item" data-searchable="qa">
+                <summary>
+                  <span>Как освободить память и удалить скачанные подкасты, не потеряв словарь?</span>
+                  <span class="qa-chevron" aria-hidden="true">&#9662;</span>
+                </summary>
+                <div class="qa-answer">
+                  <p>
+                    Аудиофайлы подкастов хранятся отдельно от локальной базы данных. Вы можете
+                    удалять отдельные выпуски или нажать <strong>Настройки &rarr; Очистить
+                    аудиокэш</strong> &mdash; словарь, карточки, закладки, выделения и настройки
+                    останутся в полной сохранности.
+                  </p>
+                </div>
+              </details>
+
+              <details class="qa-item" data-searchable="qa">
+                <summary>
+                  <span>Как перенести словарь и закладки на новый телефон?</span>
+                  <span class="qa-chevron" aria-hidden="true">&#9662;</span>
+                </summary>
+                <div class="qa-answer">
+                  <p>
+                    Поскольку приложение работает локально без облачного аккаунта, откройте на
+                    старом устройстве <strong>Настройки &rarr; Резервная копия и экспорт</strong> и
+                    сохраните файл <strong>JSON</strong>. На новом телефоне установите Grundnorm
+                    Daily и выберите <strong>Импорт JSON</strong>, чтобы восстановить словарь,
+                    карточки, закладки и настройки.
+                  </p>
+                </div>
+              </details>
+            </div>
+          </div>
+
+          <div class="qa-group">
+            <h3 class="qa-group-title">Тарифы, возвраты и приватность</h3>
+            <div class="qa-list">
+              <details class="qa-item" data-searchable="qa">
+                <summary>
+                  <span>Что входит в Месячный (&euro;1,99), Годовой (&euro;14,99) и Пожизненный (&euro;29,99) тарифы?</span>
+                  <span class="qa-chevron" aria-hidden="true">&#9662;</span>
+                </summary>
+                <div class="qa-answer">
+                  <p>
+                    Все тарифы открывают одинаковый полный набор функций: 5 дисциплин и 4 языка с
+                    автоматическим обновлением каталога, чистый режим чтения, Chrome Custom Tabs,
+                    офлайн-загрузку подкастов со скоростью и таймером сна, словарь Wiktionary по
+                    нажатию, ручное добавление слов, карточки, экспорт в Anki/JSON, виджеты и 100%
+                    локальную приватность.
+                  </p>
+                  <p>
+                    <strong>Пожизненный доступ (&euro;29,99 разово)</strong> покрывает постоянный
+                    доступ ко всем <strong>базовым локальным функциям на устройстве</strong> и их
+                    обновлениям без регулярных списаний. Он прямо не включает возможные будущие
+                    облачные, серверные или ИИ-дополнения (если они появятся) и отдельные платные
+                    подписки сторонних издателей.
+                  </p>
+                </div>
+              </details>
+
+              <details class="qa-item" data-searchable="qa">
+                <summary>
+                  <span>Как отменить 7-дневный пробный период, управлять подпиской или запросить возврат в ЕС?</span>
+                  <span class="qa-chevron" aria-hidden="true">&#9662;</span>
+                </summary>
+                <div class="qa-answer">
+                  <p>
+                    <strong>Отмена:</strong> Откройте <strong>Google Play &rarr; Профиль &rarr;
+                    Платежи и подписки &rarr; Подписки</strong> и отмените подписку минимум за 24
+                    часа до продления. Отмена в течение 7-дневного пробного периода стоит
+                    <strong>&euro;0</strong>. Удаление приложения не отменяет подписку.
+                  </p>
+                  <p>
+                    <strong>Возвраты и 14-дневное право отказа в ЕС:</strong> В течение 48 часов
+                    после покупки возврат можно запросить напрямую через
+                    <a href="https://play.google.com/store/account/orderhistory" rel="noopener noreferrer">play.google.com/store/account/orderhistory</a>.
+                    В соответствии с Директивой ЕС 2011/83/ЕС при ошибке списания, случайном
+                    продлении или неисправности напишите на
+                    <a href="mailto:grundnorm.daily@gmail.com">grundnorm.daily@gmail.com</a> или
+                    позвоните по телефону <a href="tel:+37066388185">+370 663 88185</a> (указав
+                    номер заказа <span class="mono">GPA.</span>). Подробности &mdash; в
+                    <a href="./terms.html">Условиях использования</a>.
+                  </p>
+                </div>
+              </details>
+
+              <details class="qa-item" data-searchable="qa">
+                <summary>
+                  <span>Отслеживает ли Grundnorm Daily чтение, показывает ли рекламу и нужен ли аккаунт?</span>
+                  <span class="qa-chevron" aria-hidden="true">&#9662;</span>
+                </summary>
+                <div class="qa-answer">
+                  <p>
+                    <strong>Нет.</strong> Grundnorm Daily не требует регистрации, не показывает
+                    рекламу, не содержит аналитических или трекинговых SDK и не имеет серверной базы
+                    пользователей. Все данные остаются исключительно на вашем устройстве. Подробно
+                    по GDPR &mdash; в <a href="./privacy.html">Политике конфиденциальности</a>.
+                  </p>
+                </div>
+              </details>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" aria-labelledby="ru-support-heading">
+          <h2 id="ru-support-heading">Остались вопросы? Свяжитесь напрямую</h2>
+          <div class="contact-card">
+            <p>
+              Не нашли ответ, заметили сломанную RSS-ленту или нужна помощь с оплатой? Напишите или
+              позвоните разработчику:
+            </p>
+            <ul class="contact-list">
+              <li>
+                <span class="contact-key">Эл. почта</span>
+                <span class="contact-val"><a href="mailto:grundnorm.daily@gmail.com">grundnorm.daily@gmail.com</a></span>
+              </li>
+              <li>
+                <span class="contact-key">Телефон</span>
+                <span class="contact-val"><a href="tel:+37066388185">+370 663 88185</a></span>
+              </li>
+              <li>
+                <span class="contact-key">Документы и каталог</span>
+                <span class="contact-val">
+                  <a href="./privacy.html">Политика конфиденциальности</a> &middot;
+                  <a href="./terms.html">Условия использования</a> &middot;
+                  <a href="./catalog.json" class="mono">catalog.json</a>
+                </span>
+              </li>
+            </ul>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span data-i18n="footerCopy">&copy; 2026 Grundnorm Daily &middot; Lithuania, EU</span>
+      <div class="footer-links">
+        <a href="./index.html" data-i18n="navHome">Home</a>
+        <a href="./help.html" data-i18n="navHelp">Manual &amp; Q&amp;A</a>
+        <a href="./privacy.html" data-i18n="navPrivacy">Privacy</a>
+        <a href="./terms.html" data-i18n="navTerms">Terms</a>
+        <a href="./catalog.json" data-i18n="navCatalog">Catalog</a>
+        <a href="https://github.com/vilniusdroid/grundnorm-catalog" rel="noopener noreferrer" data-i18n="footerGitHub">GitHub</a>
+        <a href="mailto:grundnorm.daily@gmail.com" data-i18n="footerContact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./assets/site.js" defer></script>
+</body>
+</html>
