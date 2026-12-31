@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T08:34:56Z",
+  "updatedAt": "2026-12-31T08:55:00Z",
   "languages": [
     {
       "code": "en",
@@ -4509,48 +4509,6 @@
       "isDefault": true
     },
     {
-      "id": "art_pol_lt_delfi_politika",
-      "name": "Delfi – Politika",
-      "type": "article",
-      "trackId": "politics",
-      "languageCode": "lt",
-      "countryCode": "LT",
-      "regionGroup": "LT_BALTICS",
-      "accessType": "FREEMIUM",
-      "rssDeliveryMode": "EXCERPT_ONLY",
-      "feedUrl": "https://feed.delfi.lt/v2/articles/96604329?format=rss",
-      "siteUrl": "https://www.delfi.lt/news/daily/lithuania/",
-      "isDefault": true
-    },
-    {
-      "id": "art_pol_lt_delfi_uzsienyje",
-      "name": "Delfi – Užsienyje",
-      "type": "article",
-      "trackId": "politics",
-      "languageCode": "lt",
-      "countryCode": "LT",
-      "regionGroup": "LT_BALTICS",
-      "accessType": "FREEMIUM",
-      "rssDeliveryMode": "EXCERPT_ONLY",
-      "feedUrl": "https://feed.delfi.lt/v2/articles/96604326?format=rss",
-      "siteUrl": "https://www.delfi.lt/news/daily/world/",
-      "isDefault": true
-    },
-    {
-      "id": "art_pol_lt_delfi_verslas",
-      "name": "Delfi – Verslas",
-      "type": "article",
-      "trackId": "politics",
-      "languageCode": "lt",
-      "countryCode": "LT",
-      "regionGroup": "LT_BALTICS",
-      "accessType": "FREEMIUM",
-      "rssDeliveryMode": "EXCERPT_ONLY",
-      "feedUrl": "https://feed.delfi.lt/v2/articles/11?format=rss",
-      "siteUrl": "https://www.delfi.lt/verslas/verslas/",
-      "isDefault": true
-    },
-    {
       "id": "art_pol_lt_llri",
       "name": "Lietuvos laisvosios rinkos institutas (LLRI)",
       "type": "article",
@@ -4593,20 +4551,6 @@
       "isDefault": true
     },
     {
-      "id": "art_med_lt_delfi_sveikata",
-      "name": "Delfi – Sveikata",
-      "type": "article",
-      "trackId": "medicine",
-      "languageCode": "lt",
-      "countryCode": "LT",
-      "regionGroup": "LT_BALTICS",
-      "accessType": "FREEMIUM",
-      "rssDeliveryMode": "EXCERPT_ONLY",
-      "feedUrl": "https://feed.delfi.lt/v2/articles/66820208?format=rss",
-      "siteUrl": "https://www.delfi.lt/sveikata/sveikatos-naujienos/",
-      "isDefault": true
-    },
-    {
       "id": "art_med_lt_sveikatosmokslai",
       "name": "Sveikatos mokslai",
       "type": "article",
@@ -4635,36 +4579,6 @@
       "isDefault": true
     },
     {
-      "id": "art_sci_lt_delfi_mokslas",
-      "name": "Delfi – Mokslas",
-      "type": "article",
-      "trackId": "natural_sciences",
-      "languageCode": "lt",
-      "countryCode": "LT",
-      "regionGroup": "LT_BALTICS",
-      "accessType": "FREEMIUM",
-      "rssDeliveryMode": "EXCERPT_ONLY",
-      "feedUrl": "https://feed.delfi.lt/v2/articles/20174?format=rss",
-      "siteUrl": "https://www.delfi.lt/mokslas/mokslas/",
-      "isDefault": true,
-      "openInBrowserOnly": true
-    },
-    {
-      "id": "art_sci_lt_delfi_grynas",
-      "name": "Delfi – Grynas (Gamta)",
-      "type": "article",
-      "trackId": "natural_sciences",
-      "languageCode": "lt",
-      "countryCode": "LT",
-      "regionGroup": "LT_BALTICS",
-      "accessType": "FREEMIUM",
-      "rssDeliveryMode": "EXCERPT_ONLY",
-      "feedUrl": "https://feed.delfi.lt/v2/articles/37101235?format=rss",
-      "siteUrl": "https://www.delfi.lt/grynas/gamta/",
-      "isDefault": true,
-      "openInBrowserOnly": true
-    },
-    {
       "id": "art_sci_lt_birdlife",
       "name": "Lietuvos ornitologų draugija (BirdLife LT)",
       "type": "article",
@@ -4677,21 +4591,6 @@
       "feedUrl": "https://birdlife.lt/feed/",
       "siteUrl": "https://birdlife.lt/",
       "isDefault": true
-    },
-    {
-      "id": "art_tech_lt_delfi_tech",
-      "name": "Delfi – Technologijos",
-      "type": "article",
-      "trackId": "tech_engineering",
-      "languageCode": "lt",
-      "countryCode": "LT",
-      "regionGroup": "LT_BALTICS",
-      "accessType": "FREEMIUM",
-      "rssDeliveryMode": "EXCERPT_ONLY",
-      "feedUrl": "https://feed.delfi.lt/v2/articles/20172?format=rss",
-      "siteUrl": "https://www.delfi.lt/mokslas/technologijos/",
-      "isDefault": true,
-      "openInBrowserOnly": true
     },
     {
       "id": "art_tech_lt_infobalt",
@@ -4719,6 +4618,35 @@
       "rssDeliveryMode": "FULL_TEXT_RSS",
       "feedUrl": "https://itbaze.lt/feed/",
       "siteUrl": "https://itbaze.lt/",
+      "isDefault": true
+    },
+    {
+      "id": "art_pol_lt_lb",
+      "name": "Lietuvos bankas",
+      "type": "article",
+      "trackId": "politics",
+      "languageCode": "lt",
+      "countryCode": "LT",
+      "regionGroup": "LT_BALTICS",
+      "accessType": "FREE",
+      "rssDeliveryMode": "EXCERPT_ONLY",
+      "openInBrowserOnly": true,
+      "feedUrl": "https://www.lb.lt/lt/naujienos/rss",
+      "siteUrl": "https://www.lb.lt/lt/naujienos",
+      "isDefault": true
+    },
+    {
+      "id": "art_sci_lt_meteo",
+      "name": "Lietuvos hidrometeorologijos tarnyba (Meteo.lt)",
+      "type": "article",
+      "trackId": "natural_sciences",
+      "languageCode": "lt",
+      "countryCode": "LT",
+      "regionGroup": "LT_BALTICS",
+      "accessType": "FREE",
+      "rssDeliveryMode": "FULL_TEXT_RSS",
+      "feedUrl": "https://www.meteo.lt/feed/",
+      "siteUrl": "https://www.meteo.lt/",
       "isDefault": true
     }
   ]
