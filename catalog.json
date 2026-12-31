@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T08:55:00Z",
+  "updatedAt": "2026-12-31T15:20:51Z",
   "languages": [
     {
       "code": "en",
@@ -1523,20 +1523,6 @@
       "rssDeliveryMode": "EXCERPT_ONLY",
       "feedUrl": "https://www.lrt.lt/tema/kibernetinis-saugumas?rss",
       "siteUrl": "https://www.lrt.lt/tema/kibernetinis-saugumas",
-      "isDefault": true
-    },
-    {
-      "id": "art_tech_lt_madeinvilnius",
-      "name": "Made in Vilnius – Technologijos",
-      "type": "article",
-      "trackId": "tech_engineering",
-      "languageCode": "lt",
-      "countryCode": "LT",
-      "regionGroup": "LT_BALTICS",
-      "accessType": "FREE",
-      "rssDeliveryMode": "EXCERPT_ONLY",
-      "feedUrl": "https://madeinvilnius.lt/verslas/technologijos/feed/",
-      "siteUrl": "https://madeinvilnius.lt/verslas/technologijos/",
       "isDefault": true
     },
     {
